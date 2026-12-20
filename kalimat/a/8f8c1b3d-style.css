@@ -1,0 +1,131 @@
+/* ==========================================================================
+   «الكلمات المتقاطعة» — سرّ | SIRR
+   صفحة ألغاز في جورنال قديم. حبر أسود، ورق كريمي، وطابع أحمر.
+   ========================================================================== */
+
+:root{
+  --paper:#efe7d6;
+  --paper-2:#e7ddc8;
+  --ink:#191512;
+  --ink-soft:#4a423a;
+  --rule:#191512;
+  --stamp:#a8322a;
+  --serif:'Amiri',Georgia,serif;
+  --sans:'Tajawal',system-ui,sans-serif;
+}
+
+body{
+  background:var(--paper);
+  background-image:
+    radial-gradient(rgba(25,21,18,.055) 1px, transparent 1px),
+    radial-gradient(rgba(25,21,18,.035) 1px, transparent 1px);
+  background-size:14px 14px, 7px 7px;
+  background-position:0 0, 3px 5px;
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.75;
+}
+
+.paper{max-width:420px;margin:0 auto;padding:34px 18px 96px}
+
+/* ------------------------------- الترويسة ------------------------------- */
+.mast{padding-bottom:14px;border-bottom:3px double var(--rule);margin-bottom:22px}
+.mast__kicker{margin:0 0 10px;font:500 10.5px/1.5 var(--sans);letter-spacing:.14em;color:var(--stamp)}
+.mast__name{margin:0;font-family:'El Messiri',var(--serif);font-weight:700;line-height:1;display:block}
+.mast__big{display:block;font-size:46px}
+.mast__small{
+  display:block;margin-top:6px;font-family:var(--sans);font-weight:500;font-size:10.5px;
+  letter-spacing:.3em;color:var(--ink-soft);
+}
+.mast__date{
+  margin:9px 0 0;font:400 11px/1.6 var(--sans);color:var(--ink-soft);
+  border-top:1px solid rgba(25,21,18,.35);padding-top:8px;
+}
+
+/* -------------------------------- العنوان -------------------------------- */
+.head{margin:0 0 22px}
+.head h2{
+  margin:0 0 10px;font-family:var(--serif);font-weight:700;font-size:27px;line-height:1.35;
+}
+.head p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+
+/* --------------------------------- الشبكة --------------------------------- */
+.grid{
+  display:grid;grid-template-columns:repeat(var(--cols),1fr);
+  gap:2px;background:none;padding:0;margin:0 0 12px;
+}
+.cell{background:none;aspect-ratio:1;position:relative}
+.cell--on{background:#fbf6ea;box-shadow:inset 0 0 0 1.4px var(--ink)}
+.cell--v{box-shadow:inset 0 0 0 1.6px rgba(168,50,42,.55)}
+.cell input{
+  width:100%;height:100%;border:0;background:none;text-align:center;
+  font-family:var(--serif);font-size:20px;font-weight:700;color:var(--ink);
+  padding:0;caret-color:var(--stamp);border-radius:0;
+}
+.cell input:focus{outline:2px solid var(--stamp);outline-offset:-2px;background:#fffdf7}
+.cell--done input{color:var(--ink);background:rgba(168,50,42,.10)}
+.cell--bad input{color:var(--stamp);animation:shake .38s}
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-3px)}
+  75%{transform:translateX(3px)}
+}
+.grid.is-done .cell--v{box-shadow:inset 0 0 0 2px var(--stamp);background:rgba(168,50,42,.14)}
+.grid.is-done .cell--v input{color:var(--stamp)}
+
+.hint{margin:0 0 24px;font-size:11.5px;color:var(--ink-soft);text-align:center}
+
+/* -------------------------------- التلميحات ------------------------------- */
+.clues{margin:0;padding:0;list-style:none;border-top:1px solid rgba(25,21,18,.35);padding-top:16px}
+.clues li{
+  display:grid;grid-template-columns:22px 1fr;gap:11px;align-items:start;
+  padding:0 0 14px;font-size:13.5px;
+}
+.clues li b{
+  display:grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  background:var(--ink);color:var(--paper);font:700 11px/1 var(--sans);margin-top:4px;
+}
+.clues li i{
+  display:block;font-style:normal;font:500 10px/1.6 var(--sans);letter-spacing:.12em;
+  color:var(--stamp);margin-bottom:2px;
+}
+.clues li.is-solved b{background:var(--stamp)}
+.clues li.is-solved span{text-decoration:line-through;text-decoration-thickness:1px;color:var(--ink-soft)}
+
+/* --------------------------------- الجواب --------------------------------- */
+.reveal{margin-top:30px;border-top:3px double var(--rule);padding-top:26px;animation:up .7s ease both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.reveal__k{
+  margin:0 0 4px;font:500 10.5px/1.6 var(--sans);letter-spacing:.16em;color:var(--stamp);text-align:center;
+}
+.reveal__name{
+  margin:0 0 22px;font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;text-align:center;
+  letter-spacing:.02em;
+}
+.letter{
+  background:#fbf6ea;border:1px solid rgba(25,21,18,.3);
+  padding:22px 20px;position:relative;
+  box-shadow:0 14px 26px rgba(25,21,18,.10);
+}
+.letter::before{
+  content:"";position:absolute;top:8px;left:8px;right:8px;bottom:8px;
+  border:1px solid rgba(168,50,42,.28);pointer-events:none;
+}
+.letter p{margin:0 0 12px;font-family:var(--serif);font-size:16px;line-height:2}
+.letter p:first-child{font-weight:700;font-size:17.5px}
+.letter p:last-child{margin-bottom:0}
+
+.shot{margin:22px 0 0;padding:9px 9px 0;background:#fffdf7;border:1px solid rgba(25,21,18,.25);transform:rotate(-1.1deg)}
+.shot img{width:100%;filter:sepia(.16) contrast(1.03)}
+.shot figcaption{
+  margin:0;padding:9px 3px 11px;font:400 11px/1.6 var(--sans);color:var(--ink-soft);text-align:center;
+}
+.sign{
+  margin:24px 0 0;font-family:var(--serif);font-size:22px;text-align:left;padding-left:6px;
+}
+.sign span{display:block;font:400 10.5px/1.6 var(--sans);color:var(--ink-soft);letter-spacing:.08em;margin-top:2px}
+
+.again{
+  display:block;margin:26px auto 0;font:500 11.5px/1 var(--sans);color:var(--ink-soft);
+  text-decoration:underline;text-underline-offset:3px;
+}

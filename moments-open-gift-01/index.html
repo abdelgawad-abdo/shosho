@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="pink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd7e6">
+<meta name="robots" content="noindex, nofollow">
+<title>حكايتنا</title>
+<link rel="stylesheet" href="a/7f2da9cc-base.css?v=2">
+<link rel="stylesheet" href="a/d7bb945a-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+<div class="hearts" aria-hidden="true"></div>
+
+<main class="app">
+
+  <!-- 1) INTRO -->
+  <section class="screen" id="intro">
+    <div class="intro__badge">✨ هدية صغيرة ✨</div>
+    <h1 class="intro__title">ينور عمري</h1>
+    <div class="divider">♥</div>
+    <p class="intro__text">
+      من أول يوم دخلتي فيه حياتي، كل حاجة بقت أحلى.<br>
+      جمعتلك هنا شوية حاجات صغيرة من حكايتنا..<br>
+      واحدة واحدة كده، زي ما بنفتكرها.
+    </p>
+    <button class="pill" id="startBtn">✨ ابدأي الحكاية ✨</button>
+    <p class="note intro__hint">خدي وقتك.. الصفحة بتفتح على مهلها</p>
+  </section>
+
+  <!-- 2) JOURNEY -->
+  <section class="screen screen--top hidden" id="journey">
+    <header class="jour__head">
+      <p class="caps">our little story</p>
+      <h2 class="jour__title">حكاياتنا في صور</h2>
+      <p class="note">كل صورة ليها يوم.. وكل يوم ليه حكاية</p>
+    </header>
+
+    <div class="stack" id="stack">
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-20.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">كان يوم تحفة</span>
+        </div>
+        <p class="mem__note">اليوم اللي حسّيت فيه إن قلبي لقى مكانه</p>
+      </article>
+
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-24.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">يوم ما عرفنا إننا بنحب بعض</span>
+        </div>
+        <p class="mem__note">الدنيا كانت وردية.. ولسه وردية</p>
+      </article>
+
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-22.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">يوم مش هنساه</span>
+        </div>
+        <p class="mem__note">مشينا والدنيا كلها كانت بتضحك معانا</p>
+      </article>
+
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-28.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">أول مرة نتكلم مع بعض</span>
+        </div>
+        <p class="mem__note">كلام مكنش بيخلص.. ولسه مبِيخلصش</p>
+      </article>
+
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-31.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">لحظة حسّيت إن الوقت وقف</span>
+        </div>
+        <p class="mem__note">لفّينا الدنيا كلها في ثانية</p>
+      </article>
+
+      <article class="mem reveal">
+        <div class="polaroid">
+          <span class="tape"></span>
+          <img src="../media/photos/memory-35.jpg" alt="صورة من ذكرياتنا" loading="lazy">
+          <span class="cap">قعدتنا المفضلة</span>
+        </div>
+        <p class="mem__note">قهوة وكلام.. وأنا مبسوط إنك قصادي</p>
+      </article>
+    </div>
+
+    <div class="jour__foot reveal" id="jourFoot">
+      <p class="note">فاضل حاجة واحدة صغيرة..</p>
+      <button class="pill" id="toClosing">خلّينا نفضل كده 🤍</button>
+    </div>
+  </section>
+
+  <!-- 3) CLOSING -->
+  <section class="screen hidden" id="closing">
+    <p class="caps">for you, always</p>
+    <h2 class="close__script">حبيبتي</h2>
+    <p class="close__big">بحبك ربنا يخليكي ليا</p>
+    <div class="close__hearts">💗 💗 💗</div>
+    <p class="close__line">وكل يوم معاكي أحلى من اللي قبله</p>
+    <button class="pill pill--ghost pill--sm" id="restart">🔁 نعيدها من الأول</button>
+    <p class="note close__foot">من أول قلبك.. لآخر يوم في عمري</p>
+  </section>
+
+</main>
+<script>
+(function () {
+  'use strict';
+
+  /* floating hearts */
+  function hearts() {
+    var host = document.querySelector('.hearts');
+    if (!host) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var n = 16;
+    for (var i = 0; i < n; i++) {
+      var el = document.createElement('i');
+      var size = 8 + Math.random() * 12;
+      el.style.left = (Math.random() * 96) + '%';
+      el.style.width = size + 'px';
+      el.style.height = size + 'px';
+      el.style.setProperty('--s', (0.7 + Math.random() * 0.9).toFixed(2));
+      el.style.animationDuration = (9 + Math.random() * 9).toFixed(1) + 's';
+      el.style.animationDelay = (-Math.random() * 12).toFixed(1) + 's';
+      el.style.opacity = (0.25 + Math.random() * 0.4).toFixed(2);
+      host.appendChild(el);
+    }
+  }
+
+  function show(id) {
+    var screens = document.querySelectorAll('.screen');
+    for (var i = 0; i < screens.length; i++) screens[i].classList.add('hidden');
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.classList.remove('hidden');
+    el.classList.add('fade-swap');
+    window.scrollTo(0, 0);
+  }
+
+  var observed = false;
+  function observeReveals() {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add('in');
+      return;
+    }
+    if (observed) return;
+    observed = true;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.16, rootMargin: '0px 0px -8% 0px' });
+    for (var j = 0; j < items.length; j++) io.observe(items[j]);
+  }
+
+  function init() {
+    hearts();
+
+    var startBtn = document.getElementById('startBtn');
+    var toClosing = document.getElementById('toClosing');
+    var restart = document.getElementById('restart');
+
+    if (startBtn) startBtn.addEventListener('click', function () {
+      show('journey');
+      setTimeout(observeReveals, 120);
+    });
+    if (toClosing) toClosing.addEventListener('click', function () { show('closing'); });
+    if (restart) restart.addEventListener('click', function () {
+      show('intro');
+      var items = document.querySelectorAll('.reveal');
+      for (var i = 0; i < items.length; i++) items[i].classList.remove('in');
+      observed = false;
+      window.scrollTo(0, 0);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

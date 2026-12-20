@@ -1,0 +1,84 @@
+/* ==========================================================================
+   «البازل» — سرّ | SIRR
+   تسع قطع على ترابيزة بنفسجي غامق، وإطار أبيض، ولمعة دهبي لما تكمّل.
+   ========================================================================== */
+
+:root{
+  --plum:#241a24;
+  --plum-2:#2e2130;
+  --cream:#f6efe4;
+  --gold:#d8b06a;
+  --muted:#b6a2b4;
+  --serif:'El Messiri',serif;
+  --body:'Tajawal',system-ui,sans-serif;
+}
+
+body{
+  background:
+    radial-gradient(90% 60% at 50% 0%, #3a2a3c 0%, transparent 65%),
+    linear-gradient(#241a24, #1b1319);
+  color:var(--cream);
+  font-family:var(--body);
+  line-height:1.8;
+  min-height:100vh;
+}
+
+.scene{max-width:420px;margin:0 auto;padding:38px 20px 100px;text-align:center}
+
+.kicker{margin:0 0 12px;font:500 10.5px/1.6 var(--body);letter-spacing:.22em;color:var(--gold)}
+h1{margin:0 0 10px;font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.45}
+.lead{margin:0 auto 26px;max-width:310px;font-size:13px;color:var(--muted)}
+
+/* --------------------------------- الإطار --------------------------------- */
+.frame{
+  margin:0;width:100%;padding:11px 11px 0;background:#fffdf8;border-radius:3px;
+  box-shadow:0 22px 40px rgba(0,0,0,.5), 0 0 0 1px rgba(0,0,0,.06);
+  transition:box-shadow .8s ease;
+}
+.frame.is-done{box-shadow:0 22px 40px rgba(0,0,0,.5), 0 0 0 2px var(--gold), 0 0 34px rgba(216,176,106,.45)}
+
+.board{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:2px;direction:ltr;
+  background:#efe7da;
+}
+.cell{
+  aspect-ratio:1;position:relative;background-repeat:no-repeat;background-size:300% 300%;
+  background-image:var(--shot);
+  cursor:pointer;transition:transform .15s ease, box-shadow .2s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.cell.is-sel{box-shadow:inset 0 0 0 3px var(--gold);z-index:2}
+.cell.is-home{cursor:default}
+.cell.is-home::after{
+  content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);
+  pointer-events:none;
+}
+.cell:not(.is-home):active{transform:scale(.97)}
+
+.frame figcaption{
+  margin:0;padding:11px 4px 13px;font:400 10.5px/1.6 var(--body);color:#6a5a66;letter-spacing:.02em;
+}
+
+.tools{margin:16px 0 0;display:flex;align-items:center;justify-content:center;gap:16px}
+.count{font:600 12.5px/1 var(--body);color:var(--cream);letter-spacing:.02em}
+.count b{color:var(--gold);font-size:15px}
+.shuffle{
+  font:500 11.5px/1 var(--body);color:var(--muted);
+  text-decoration:underline;text-underline-offset:4px;padding:6px 2px;
+}
+
+/* --------------------------------- الجواب --------------------------------- */
+.inside{margin-top:30px;text-align:right;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.done-line{
+  margin:0 0 18px;font-family:var(--serif);font-size:17px;color:var(--gold);text-align:center;
+}
+.letter{
+  background:var(--cream);color:#251b22;padding:24px 20px;border-radius:3px;
+  box-shadow:0 18px 34px rgba(0,0,0,.45);
+}
+.letter p{margin:0 0 13px;font:400 14.5px/2 var(--body)}
+.letter p:first-child{font-family:var(--serif);font-size:17px;font-weight:600}
+.letter p:last-child{margin-bottom:0}
+.sign{margin:22px 0 0;font-family:var(--serif);font-size:19px;text-align:left;padding-left:4px;color:var(--cream)}
+.sign span{display:block;font:400 10px/1.6 var(--body);color:var(--muted);letter-spacing:.1em;margin-top:2px}

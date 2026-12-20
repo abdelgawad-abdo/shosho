@@ -1,0 +1,6 @@
+.demo-badge,.wa-float{display:none!important}
+.shahd-back{position:fixed;top:10px;inset-inline-start:10px;z-index:99999;font:600 12px/1 -apple-system,"Segoe UI",system-ui,sans-serif;
+ color:#fff;background:rgba(15,10,12,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+ padding:9px 13px;border-radius:999px;text-decoration:none;border:1px solid rgba(255,255,255,.28);
+ box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.shahd-back:active{opacity:.8}

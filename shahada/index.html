@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a1418">
+<title>الشهادة</title>
+<meta name="description" content="هدية لشوشو">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a1418'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%238f1f2a'/%3E%3Cpath d='M16 10.5l1.7 3.6 3.8.5-2.8 2.7.7 3.8-3.4-1.9-3.4 1.9.7-3.8-2.8-2.7 3.8-.5z' fill='%23e8c98a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="a/f2dd4268-fonts.css?v=2">
+<link rel="stylesheet" href="a/0a21ee13-common.css?v=2">
+<link rel="stylesheet" href="a/b56527ad-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل الموسيقى</span>
+</button>
+<audio id="audio" src="../media/audio/song-06.mp3" loop preload="none"></audio>
+
+<main class="page">
+
+  <p class="intro">وصلتك شهادة رسمية.<br>الختم لسه سليم، ومحدش فتحها قبلك.</p>
+
+  <article class="cert" id="cert">
+    <span class="cert__corner cert__corner--tl" aria-hidden="true"></span>
+    <span class="cert__corner cert__corner--tr" aria-hidden="true"></span>
+    <span class="cert__corner cert__corner--bl" aria-hidden="true"></span>
+    <span class="cert__corner cert__corner--br" aria-hidden="true"></span>
+
+    <p class="cert__org">إدارة القلوب · قسم الاعتماد</p>
+    <h1 class="cert__title">شهادة تقدير</h1>
+    <p class="cert__rule" aria-hidden="true">❧</p>
+
+    <p class="cert__body">
+      تشوشو إدارة القلوب بأن السيدة <b>حبيبتي</b> قد اجتازت بنجاح كل اختبارات الحب،
+      بعد <b>١٢ شهراً</b> متواصلة من العمل بلا إجازات، و<b>٤٣ مرة</b> إنقاذ في اللحظة الأخيرة،
+      وصبر لا يقل عن <b>درجة امتياز</b>.
+    </p>
+
+    <dl class="cert__fields">
+      <div><dt>الاسم</dt><dd>حبيبتي</dd></div>
+      <div><dt>الدرجة</dt><dd>امتياز مع مرتبة الشرف</dd></div>
+      <div><dt>التاريخ</dt><dd>٢٠ ديسمبر ٢٠٢٦</dd></div>
+      <div><dt>رقم الشهادة</dt><dd>٠٠١ / ح</dd></div>
+    </dl>
+
+    <div class="cert__sign">
+      <div class="cert__sig">
+        <span class="cert__sigline" aria-hidden="true"></span>
+        <b>عبوده</b>
+        <small>المدير التنفيذي للقلب</small>
+      </div>
+      <div class="cert__sealbox">
+        <button class="seal" id="seal" type="button" aria-label="دوس على الختم عشان تفتح الجواب">
+          <span class="seal__half seal__half--r" aria-hidden="true"></span>
+          <span class="seal__half seal__half--l" aria-hidden="true"></span>
+          <span class="seal__star" aria-hidden="true">✦</span>
+        </button>
+        <span class="seal__hint">دوس على الختم</span>
+      </div>
+    </div>
+
+    <p class="cert__foot">صالحة مدى الحياة · غير قابلة للإلغاء</p>
+  </article>
+
+  <section class="letter" id="letter" hidden>
+    <p class="letter__to">لحبيبتي،</p>
+    <p class="letter__p">الشهادة دي هزار، بس اللي جواها مش هزار. أنا مش عارف أقول الكلام ده وأنا ببص في عينيكي، فكتبته وختمته.</p>
+    <p class="letter__p">إنتي الشخص اللي بتتعبي نفسك عشاني من غير ما تطلبي حاجة. اللي بتسمعيني وأنا بتكلم في نفس الموضوع للمرة الخامسة. اللي بتسألي «وصلت؟» قبل ما تسألي «إيه الأخبار؟».</p>
+    <p class="letter__p">لو الشهادات بتتقاس بالكلام، كنتي أخدتي أعلى واحدة. خديها مني، واعرفي إنها مش مجاملة.</p>
+    <p class="letter__from">— عبوده</p>
+    <p class="letter__note">في نسختك بتتغير الأسماء والدرجة والتواريخ والجواب، والشكل بيفضل زي ما هو.</p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__mark">من عبّوده <span>لشوشو</span></p>
+  </footer>
+</main>
+
+<script src="a/4eb66b2f-app.js?v=2"></script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="pink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffd7e6">
+<meta name="robots" content="noindex, nofollow">
+<title>PINK LOVE — our little world</title>
+<link rel="stylesheet" href="a/7f2da9cc-base.css?v=2">
+<link rel="stylesheet" href="a/af487abc-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+<div class="hearts" aria-hidden="true"></div>
+
+<main class="app">
+
+  <!-- 1) GIFT HERO -->
+  <section class="screen" id="gift">
+    <p class="caps">a little something for you</p>
+    <h1 class="gift__title">فيه حاجة مستنياك...</h1>
+    <p class="gift__sub">دوسي على الهدية وشوفي اللي جواها</p>
+
+    <button class="giftbox" id="boxBtn" aria-label="افتحي الهدية">
+      <span class="giftbox__lid"></span>
+      <span class="giftbox__body"></span>
+      <span class="giftbox__ribbon"></span>
+      <span class="giftbox__bow">🎀</span>
+    </button>
+
+    <p class="gift__names">شوشو <span>♥</span></p>
+  </section>
+
+  <!-- 3) THE WORLD -->
+  <div class="world hidden" id="world">
+    <header class="topbar">
+      <button class="topbar__btn" id="musicBtn" aria-label="تشغيل الأغنية">♪</button>
+      <div class="topbar__title">
+        <strong>PINK LOVE</strong>
+        <small>our little world</small>
+      </div>
+      <button class="topbar__btn" id="heartBtn" aria-label="الرسالة">♡</button>
+    </header>
+    <audio id="song" src="../media/audio/song-03.mp3" loop preload="none"></audio>
+
+    <!-- home -->
+    <section class="sec sec--home" id="home">
+      <p class="script home__script">our little world</p>
+      <h2 class="home__title">أهلاً بيكي في عالمنا الصغير</h2>
+      <p class="home__text">
+        عالم كله صورك وضحكتك وكل حاجة حلوة حصلتلي بسببك.<br>
+        خدي لفة صغيرة.. وافتحي كل حاجة بالراحة.
+      </p>
+      <button class="pill" id="toMemories">افتكري معايا 💗</button>
+      <p class="home__scroll">↓ تحت في كتير مستنيكي</p>
+    </section>
+
+    <!-- our time -->
+    <section class="sec" id="time">
+      <p class="caps">our time</p>
+      <h2 class="sec__title">كل ثانية معاكي حكاية</h2>
+      <p class="sec__sub">من أول يوم.. وإحنا بنكتب حكاية مش بنخلصها</p>
+      <div class="counter" id="counter">
+        <div class="unit"><div class="num" id="d">0</div><div class="lab">يوم</div></div>
+        <div class="unit"><div class="num" id="h">0</div><div class="lab">ساعة</div></div>
+        <div class="unit"><div class="num" id="m">0</div><div class="lab">دقيقة</div></div>
+        <div class="unit"><div class="num" id="s">0</div><div class="lab">ثانية</div></div>
+      </div>
+      <p class="time__since">من ١٠ ديسمبر ٢٠٢٦.. وكل ثانية بتزيد 💗</p>
+    </section>
+
+    <!-- memories -->
+    <section class="sec" id="memories">
+      <p class="caps">our memories</p>
+      <h2 class="sec__title">لحظات مش هتتكرر</h2>
+      <p class="sec__sub">كل صورة فيهم ليها حكاية كاملة</p>
+
+      <div class="pols">
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-23.jpg" alt="" loading="lazy"><figcaption>كان يوم تحفة</figcaption></figure>
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-27.jpg" alt="" loading="lazy"><figcaption>غروب لونه وردي</figcaption></figure>
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-34.jpg" alt="" loading="lazy"><figcaption>الدنيا ساكتة وإحنا بنلف</figcaption></figure>
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-31.jpg" alt="" loading="lazy"><figcaption>ضحكتك بتنوّر</figcaption></figure>
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-38.jpg" alt="" loading="lazy"><figcaption>قهوة وكلام مبيخلصش</figcaption></figure>
+        <figure class="pol reveal"><span class="tape"></span><img src="../media/photos/memory-28.jpg" alt="" loading="lazy"><figcaption>إيدينا رسمت قلب</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- quiz -->
+    <section class="sec" id="quiz">
+      <p class="caps">love quiz</p>
+      <h2 class="sec__title">خمس أسئلة صغيرة.. ومفاجأة على قد قلبك</h2>
+
+      <div class="quiz card" id="quizCard">
+        <div class="quiz__bar"><span id="quizBar"></span></div>
+        <p class="quiz__count" id="quizCount">سؤال ١ من ٥</p>
+        <p class="quiz__q" id="quizQ"></p>
+        <div class="quiz__opts" id="quizOpts"></div>
+      </div>
+
+      <div class="quiz-result hidden" id="quizResult">
+        <div class="quiz-result__heart">💗</div>
+        <p class="quiz-result__t">الإجابة الصح في كل سؤال..</p>
+        <p class="quiz-result__big">إنك إنتِ</p>
+        <button class="pill pill--ghost pill--sm" id="toLetter">آخر حاجة 💌</button>
+      </div>
+    </section>
+
+    <!-- letter -->
+    <section class="sec sec--letter" id="letter">
+      <p class="caps">the last thing</p>
+      <h2 class="sec__title">آخر حاجة... وقلبها من قليي</h2>
+
+      <div class="letter">
+        <p>حبيبتي،</p>
+        <p>لو الدنيا سألتني عن أحلى حاجة حصلتلي، مش هفكر.. هقول اسمك.</p>
+        <p>كل يوم معاكي بيعلّمني إن الحب مش حكاية كبيرة بتتقال، هو تفاصيل صغيرة بتتعاش..
+        في الضحكة اللي من غير سبب، وفي السكوت اللي فيه راحة، وفي إنك بتفهميني من نص كلمة.</p>
+        <p>شكراً إنك بتختاريني كل يوم.. وأنا بختارك من غير ما أفكر.</p>
+        <p>والباقي نحكيه سوا 🤍</p>
+        <p class="letter__end">بحبك ❤️</p>
+      </div>
+
+      <button class="pill" id="again">نعيش الحكاية من الأول</button>
+      <p class="letter__foot">made with love 🤍</p>
+    </section>
+
+    <nav class="nav">
+      <div class="nav__inner">
+        <button data-go="home" class="on">البيت</button>
+        <button data-go="time">وقتنا</button>
+        <button data-go="memories">ذكرياتنا</button>
+        <button data-go="quiz">الأسئلة</button>
+        <button data-go="letter">الرسالة</button>
+      </div>
+    </nav>
+  </div>
+
+</main>
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- floating hearts ---------- */
+  function hearts() {
+    var host = document.querySelector('.hearts');
+    if (!host) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    for (var i = 0; i < 16; i++) {
+      var el = document.createElement('i');
+      var size = 8 + Math.random() * 12;
+      el.style.left = (Math.random() * 96) + '%';
+      el.style.width = size + 'px';
+      el.style.height = size + 'px';
+      el.style.setProperty('--s', (0.7 + Math.random() * 0.9).toFixed(2));
+      el.style.animationDuration = (10 + Math.random() * 9).toFixed(1) + 's';
+      el.style.animationDelay = (-Math.random() * 12).toFixed(1) + 's';
+      el.style.opacity = (0.2 + Math.random() * 0.35).toFixed(2);
+      host.appendChild(el);
+    }
+  }
+
+  /* ---------- counter ---------- */
+  var START = new Date('2026-12-10T00:00:00+02:00').getTime();
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var diff = Date.now() - START;
+    if (diff < 0) diff = 0;
+    var t = Math.floor(diff / 1000);
+    var d = document.getElementById('d');
+    if (!d) return;
+    d.textContent = Math.floor(t / 86400);
+    document.getElementById('h').textContent = pad(Math.floor((t % 86400) / 3600));
+    document.getElementById('m').textContent = pad(Math.floor((t % 3600) / 60));
+    document.getElementById('s').textContent = pad(t % 60);
+  }
+
+  /* ---------- quiz ---------- */
+  var QUIZ = [
+    { q: 'أكتر حاجة بنعملها مع بعض؟',
+      o: ['نتكلم لحد الفجر', 'نتفرج على فيلم', 'ننام بدري', 'نتخانق ونصالح'] },
+    { q: 'أول حاجة لاحظتها فيّ؟',
+      o: ['ضحكتي', 'هدوئي', 'كلامي', 'عيوني'] },
+    { q: 'أحلى وقت في اليوم؟',
+      o: ['الصبح أول ما بتبعتلك', 'وقت الغدا', 'بالليل قبل ما ننام', 'أي وقت بتكلميني فيه'] },
+    { q: 'لو سافرنا بكرة، تختاري؟',
+      o: ['البحر', 'الجبل', 'مكان هادي بعيد عن الناس', 'أي مكان.. المهم معاك'] },
+    { q: 'أحلى حاجة فينا؟',
+      o: ['إننا بنفهم بعض من نص كلمة', 'إننا بنضحك على أي حاجة', 'إننا بنحكي كل حاجة', 'كل اللي فوق'] }
+  ];
+  var qi = 0;
+  var AR = ['١', '٢', '٣', '٤', '٥'];
+  var AB = ['أ', 'ب', 'ج', 'د'];
+
+  function renderQ() {
+    var q = QUIZ[qi];
+    document.getElementById('quizQ').textContent = q.q;
+    document.getElementById('quizCount').textContent = 'سؤال ' + AR[qi] + ' من ٥';
+    document.getElementById('quizBar').style.width = ((qi + 1) / QUIZ.length * 100) + '%';
+    var box = document.getElementById('quizOpts');
+    box.innerHTML = '';
+    q.o.forEach(function (text, i) {
+      var b = document.createElement('button');
+      b.className = 'opt';
+      b.innerHTML = '<b>' + AB[i] + '</b><span>' + text + '</span>';
+      b.addEventListener('click', function () {
+        b.classList.add('picked');
+        var all = box.querySelectorAll('.opt');
+        for (var k = 0; k < all.length; k++) all[k].disabled = true;
+        setTimeout(function () {
+          qi++;
+          if (qi < QUIZ.length) {
+            renderQ();
+          } else {
+            document.getElementById('quizCard').classList.add('hidden');
+            document.getElementById('quizResult').classList.remove('hidden');
+          }
+        }, 420);
+      });
+      box.appendChild(b);
+    });
+  }
+
+  /* ---------- reveal ---------- */
+  var io = null;
+  function observeReveals() {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      for (var i = 0; i < items.length; i++) items[i].classList.add('in');
+      return;
+    }
+    if (!io) {
+      io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.14 });
+    }
+    for (var j = 0; j < items.length; j++) {
+      if (!items[j].classList.contains('in')) io.observe(items[j]);
+    }
+  }
+
+  function init() {
+    hearts();
+    tick();
+    setInterval(tick, 1000);
+
+    var boxBtn = document.getElementById('boxBtn');
+    var world = document.getElementById('world');
+    var musicBtn = document.getElementById('musicBtn');
+    var song = document.getElementById('song');
+    var heartBtn = document.getElementById('heartBtn');
+    var toMemories = document.getElementById('toMemories');
+    var toLetter = document.getElementById('toLetter');
+    var again = document.getElementById('again');
+
+    if (boxBtn) boxBtn.addEventListener('click', function () {
+      document.getElementById('gift').classList.add('hidden');
+      enterWorld();
+    });
+
+    function enterWorld() {
+      world.classList.remove('hidden');
+      world.classList.add('fade-swap');
+      window.scrollTo(0, 0);
+      renderQ();
+      observeReveals();
+      try {
+        if (song) {
+          song.volume = 0.55;
+          var p = song.play();
+          if (p && p.then) p.then(function () { musicBtn.classList.add('on'); }).catch(function () {});
+        }
+      } catch (e) {}
+    }
+
+    /* music toggle */
+    if (musicBtn) musicBtn.addEventListener('click', function () {
+      if (!song) return;
+      if (song.paused) {
+        song.volume = 0.55;
+        var p = song.play();
+        if (p && p.then) p.then(function () { musicBtn.classList.add('on'); }).catch(function () {});
+        musicBtn.classList.add('on');
+      } else {
+        song.pause();
+        musicBtn.classList.remove('on');
+      }
+    });
+
+    /* nav */
+    var navBtns = document.querySelectorAll('.nav button');
+    function go(id) {
+      var el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      for (var i = 0; i < navBtns.length; i++) {
+        navBtns[i].classList.toggle('on', navBtns[i].getAttribute('data-go') === id);
+      }
+    }
+    for (var i = 0; i < navBtns.length; i++) {
+      (function (b) {
+        b.addEventListener('click', function () { go(b.getAttribute('data-go')); });
+      })(navBtns[i]);
+    }
+    if (toMemories) toMemories.addEventListener('click', function () { go('memories'); });
+    if (toLetter) toLetter.addEventListener('click', function () { go('letter'); });
+    if (heartBtn) heartBtn.addEventListener('click', function () { go('letter'); });
+
+    /* restart */
+    if (again) again.addEventListener('click', function () {
+      if (song) { song.pause(); song.currentTime = 0; }
+      if (musicBtn) musicBtn.classList.remove('on');
+      world.classList.add('hidden');
+      document.getElementById('gift').classList.remove('hidden');
+      document.getElementById('gift').classList.add('fade-swap');
+      qi = 0;
+      document.getElementById('quizCard').classList.remove('hidden');
+      document.getElementById('quizResult').classList.add('hidden');
+      window.scrollTo(0, 0);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

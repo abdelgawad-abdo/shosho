@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b18">
+<title>نجومنا</title>
+<meta name="description" content="هدية لشوشو">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070b18'/%3E%3Cpath d='M16 7l2.4 5.6L24 15l-5.6 2.4L16 23l-2.4-5.6L8 15l5.6-2.4z' fill='%23e9eefc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="a/329096a9-fonts.css?v=2">
+<link rel="stylesheet" href="a/eddce11f-common.css?v=2">
+<link rel="stylesheet" href="a/58e4eea4-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل الأغنية</span>
+</button>
+<audio id="audio" src="../media/audio/song-04.mp3" loop preload="none"></audio>
+
+<main class="page">
+
+  <header class="head">
+    <p class="head__kicker">خريطة سما · ٨ نجوم</p>
+    <h1 class="head__title">نجومنا</h1>
+    <p class="head__lead">كل نجمة هنا حاجة واحدة فيكي. دوسي عليها،<br>ولما تخلصي الثمانية هتشوفي الشكل اللي بترسموه.</p>
+  </header>
+
+  <div class="sky" id="sky">
+    <svg class="chart" id="chart" viewBox="0 0 390 430" role="img" aria-label="سما فيها ثمانية نجوم">
+      <defs>
+        <radialGradient id="nebula">
+          <stop offset="0" stop-color="#2a3f7a" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#0a0f22" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="starglow">
+          <stop offset="0" stop-color="#dfe9ff" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#9ec5ff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <rect width="390" height="430" fill="#070b18"/>
+      <ellipse cx="120" cy="120" rx="180" ry="140" fill="url(#nebula)"/>
+      <ellipse cx="300" cy="320" rx="150" ry="120" fill="url(#nebula)" opacity=".6"/>
+
+      <!-- شبكة خريطة السما -->
+      <g stroke="#1b2544" stroke-width=".7" opacity=".8">
+        <line x1="0" y1="107" x2="390" y2="107"/><line x1="0" y1="215" x2="390" y2="215"/><line x1="0" y1="323" x2="390" y2="323"/>
+        <line x1="97" y1="0" x2="97" y2="430"/><line x1="195" y1="0" x2="195" y2="430"/><line x1="293" y1="0" x2="293" y2="430"/>
+      </g>
+      <g fill="#33406b" font-family="Cairo,sans-serif" font-size="7" letter-spacing=".08em">
+        <text x="8" y="103">٣٠°</text><text x="8" y="211">٤٥°</text><text x="8" y="319">٦٠°</text>
+      </g>
+
+      <g class="bgstars" fill="#e9eefc">
+        <circle cx="46" cy="58" r=".9" opacity=".7"/><circle cx="150" cy="36" r=".7" opacity=".5"/>
+        <circle cx="250" cy="66" r="1" opacity=".6"/><circle cx="330" cy="40" r=".8" opacity=".55"/>
+        <circle cx="356" cy="150" r=".9" opacity=".5"/><circle cx="42" cy="250" r=".8" opacity=".6"/>
+        <circle cx="120" cy="390" r=".9" opacity=".5"/><circle cx="300" cy="392" r=".8" opacity=".6"/>
+        <circle cx="208" cy="330" r=".7" opacity=".45"/><circle cx="76" cy="176" r=".7" opacity=".5"/>
+      </g>
+
+      <!-- الخطوط اللي بتترسم -->
+      <g id="lines" stroke="#9ec5ff" stroke-width="1.4" stroke-linecap="round" opacity=".85"></g>
+
+      <!-- القلب اللي بيترسم في الآخر -->
+      <path id="heart" d="M195 104 Q160 100 128 146 Q106 176 100 205 Q110 240 150 266 Q172 288 195 300 Q218 288 240 266 Q280 240 290 205 Q284 176 262 146 Q230 100 195 104 Z"
+            fill="none" stroke="#cfdcff" stroke-width="1.6" stroke-linejoin="round" opacity="0"/>
+
+      <!-- النجوم -->
+      <g id="stars">
+        <g class="star" data-i="0" tabindex="0" role="button" aria-label="نجمة ١"><circle class="halo" cx="195" cy="104" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="195" cy="104" r="4.4"/></g>
+        <g class="star" data-i="1" tabindex="0" role="button" aria-label="نجمة ٢"><circle class="halo" cx="128" cy="146" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="128" cy="146" r="4"/></g>
+        <g class="star" data-i="2" tabindex="0" role="button" aria-label="نجمة ٣"><circle class="halo" cx="100" cy="205" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="100" cy="205" r="3.6"/></g>
+        <g class="star" data-i="3" tabindex="0" role="button" aria-label="نجمة ٤"><circle class="halo" cx="150" cy="266" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="150" cy="266" r="4"/></g>
+        <g class="star" data-i="4" tabindex="0" role="button" aria-label="نجمة ٥"><circle class="halo" cx="195" cy="300" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="195" cy="300" r="4.6"/></g>
+        <g class="star" data-i="5" tabindex="0" role="button" aria-label="نجمة ٦"><circle class="halo" cx="240" cy="266" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="240" cy="266" r="4"/></g>
+        <g class="star" data-i="6" tabindex="0" role="button" aria-label="نجمة ٧"><circle class="halo" cx="290" cy="205" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="290" cy="205" r="3.6"/></g>
+        <g class="star" data-i="7" tabindex="0" role="button" aria-label="نجمة ٨"><circle class="halo" cx="262" cy="146" r="18" fill="url(#starglow)" opacity="0"/><circle class="core" cx="262" cy="146" r="4"/></g>
+      </g>
+    </svg>
+
+    <p class="sky__count" id="count">٠ من ٨</p>
+    <p class="sky__line" id="line">دوسي على أي نجمة</p>
+  </div>
+
+  <section class="final" id="final" hidden>
+    <img class="final__img" src="../media/photos/memory-37.jpg" alt="صورتنا تحت السما">
+    <h2 class="final__title">الشكل اللي رسموه مع بعض</h2>
+    <p class="final__text">النجوم دي مش من السما. دي حاجات قلتها في بالي وأنا صاحي، وحبيت أكتبها قبل ما أنساها.</p>
+    <p class="final__sign">— حبيبك</p>
+    <p class="final__note">في نسختك بتتغير النجوم والكلام والصورة والأغنية، والشكل والحركة بيفضلوا زي ما هما.</p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__mark">من عبّوده <span>لشوشو</span></p>
+  </footer>
+</main>
+
+<script src="a/ae2c7e78-app.js?v=2"></script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

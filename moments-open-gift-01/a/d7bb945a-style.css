@@ -1,0 +1,41 @@
+/* ===== gift-01: memories cards ===== */
+.intro__badge{
+  display:inline-block;padding:.42rem 1.1rem;border-radius:999px;
+  background:rgba(255,255,255,.7);border:1px solid rgba(220,120,160,.35);
+  font-size:.78rem;color:var(--rose);margin-bottom:1.15rem;
+  box-shadow:0 8px 20px -14px rgba(150,50,90,.6);
+}
+.intro__title{
+  font-size:2.9rem;letter-spacing:.01em;
+  background:linear-gradient(180deg,#b63a68,#7c1f40);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:.4rem;
+}
+.intro__text{font-size:1.06rem;color:#713048;margin:1.1rem 0 1.9rem;line-height:2}
+.intro__hint{margin-top:1.1rem;font-size:.78rem;opacity:.8}
+
+.jour__head{padding:1.2rem 0 1.6rem;text-align:center}
+.jour__title{font-size:1.65rem;margin:.55rem 0 .35rem}
+
+.stack{width:100%;display:flex;flex-direction:column;gap:2.1rem;padding-bottom:1rem}
+.mem{width:100%;text-align:center}
+.mem .polaroid{transform:rotate(var(--r,0deg));transition:transform .5s ease}
+.mem:nth-child(odd) .polaroid{--r:-1.6deg}
+.mem:nth-child(even) .polaroid{--r:1.4deg}
+.mem .polaroid img{aspect-ratio:4/5;object-fit:cover}
+.mem__note{
+  font-size:.88rem;color:#8d5570;margin-top:.85rem;
+  background:rgba(255,255,255,.62);display:inline-block;
+  padding:.35rem .95rem;border-radius:999px;
+}
+.jour__foot{text-align:center;padding:2.2rem 0 3rem;display:flex;flex-direction:column;align-items:center;gap:.9rem}
+
+.close__script{font-size:2.5rem;color:var(--rose);font-weight:700;margin:.8rem 0 .2rem}
+.close__big{
+  font-size:1.9rem;line-height:1.5;color:var(--rose-deep);font-weight:700;
+  margin:.6rem 0 1.1rem;max-width:9em;
+}
+.close__hearts{font-size:1.35rem;letter-spacing:.35rem;margin-bottom:.6rem;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}45%{transform:scale(1.12)}}
+.close__line{font-size:.98rem;color:#8d5570;margin-bottom:1.9rem}
+.close__foot{margin-top:1.6rem;font-size:.78rem;opacity:.75}

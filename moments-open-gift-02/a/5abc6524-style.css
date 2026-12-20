@@ -1,0 +1,106 @@
+/* ===== gift-02: chat -> secret word -> reveal ===== */
+
+/* chat */
+.chatwrap{padding:0 0 1.5rem;justify-content:flex-start;min-height:100svh}
+.chat__bar{
+  position:sticky;top:0;z-index:5;width:100%;
+  display:flex;align-items:center;gap:.7rem;
+  padding:.85rem 1.1rem;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);border-bottom:1px solid rgba(233,167,194,.55);
+  box-shadow:0 8px 18px -16px rgba(150,50,90,.6);
+}
+.chat__avatar{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ffd0e2,#f7a8c8);font-size:1.05rem;
+}
+.chat__who{display:flex;flex-direction:column;line-height:1.35;text-align:right}
+.chat__who strong{font-size:.95rem;color:var(--rose-deep)}
+.chat__who small{font-size:.7rem;color:#c07f9b}
+.chat__dots{margin-inline-start:auto;color:#c07f9b;letter-spacing:.1em}
+.chat__body{
+  width:100%;padding:1.3rem 1rem 2rem;display:flex;flex-direction:column;gap:.7rem;
+  background-image:radial-gradient(rgba(200,120,160,.10) 1px, transparent 1px);
+  background-size:16px 16px;
+}
+.bubble{
+  max-width:82%;padding:.7rem .95rem;border-radius:16px;font-size:.96rem;
+  box-shadow:0 6px 14px -12px rgba(120,60,90,.7);
+  opacity:0;transform:translateY(10px);
+  animation:pop .5s ease forwards;
+}
+@keyframes pop{to{opacity:1;transform:none}}
+.bubble.in{
+  align-self:flex-start;background:#fff;color:#5a3a48;border-top-right-radius:5px;
+}
+.bubble.out{
+  align-self:flex-end;background:linear-gradient(135deg,#ffe3ef,#ffd2e4);
+  color:#7c2b4c;border-top-left-radius:5px;
+}
+.bubble:nth-child(1){animation-delay:.25s}
+.bubble:nth-child(2){animation-delay:.75s}
+.bubble:nth-child(3){animation-delay:1.35s}
+.bubble:nth-child(4){animation-delay:1.95s}
+.bubble:nth-child(5){animation-delay:2.5s}
+.bubble.linkcard{animation-delay:3.1s}
+.chat__time{align-self:center;font-size:.68rem;color:#c07f9b;margin-top:.4rem}
+
+.linkcard{
+  max-width:90%;padding:.8rem;display:flex;flex-direction:column;gap:.7rem;align-items:stretch;
+  border-radius:18px;background:#fff;border:1px solid rgba(233,167,194,.8);
+}
+.linkcard__top{display:flex;align-items:center;gap:.65rem;text-align:right}
+.linkcard__icon{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#ffe0ec,#ffc6dc);flex:0 0 auto;
+}
+.linkcard__top strong{display:block;font-size:.95rem;color:var(--rose-deep)}
+.linkcard__top small{display:block;font-size:.76rem;color:#a8738a;font-weight:400}
+.linkcard .pill{width:100%}
+
+/* gate */
+.gate__title{font-size:2rem;margin:.6rem 0 .5rem}
+.gate__sub{font-size:.96rem;color:#8d5570;margin-bottom:1.6rem;line-height:2}
+.gate__card{display:flex;flex-direction:column;align-items:center;gap:.85rem;padding:1.6rem 1.2rem}
+.gate__lock{font-size:1.5rem}
+.gate__label{font-size:.8rem;color:var(--muted)}
+.gate__input{
+  width:100%;padding:.9rem 1rem;border-radius:16px;border:1.5px solid rgba(220,120,160,.45);
+  background:#fff8fb;font-size:1.15rem;text-align:center;color:var(--rose-deep);
+  outline:none;transition:border-color .2s ease, box-shadow .2s ease;letter-spacing:.06em;
+}
+.gate__input:focus{border-color:#e0578d;box-shadow:0 0 0 4px rgba(224,87,141,.14)}
+.gate__card .pill{width:100%;margin-top:.2rem}
+.gate__msg{font-size:.85rem;min-height:1.4em;color:#c93368;margin:0}
+.gate__msg.ok{color:#2f9e6d}
+.gate__hint{margin-top:1rem;max-width:22em;line-height:1.9}
+.shake{animation:shake .42s ease}
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  20%{transform:translateX(-7px)}
+  40%{transform:translateX(6px)}
+  60%{transform:translateX(-4px)}
+  80%{transform:translateX(3px)}
+}
+
+/* reveal */
+.rev__head{text-align:center;padding:1.4rem 0 1.6rem}
+.rev__title{font-size:1.7rem;margin:.5rem 0 .3rem}
+.grid{
+  width:100%;display:grid;grid-template-columns:1fr 1fr;gap:1rem;
+  align-items:start;
+}
+.pol{
+  margin:0;background:#fff;border-radius:12px;padding:8px 8px 30px;position:relative;
+  box-shadow:0 14px 26px -16px rgba(140,50,90,.5);
+  transform:rotate(var(--r,0deg));
+}
+.pol:nth-child(3n+1){--r:-1.5deg}
+.pol:nth-child(3n+2){--r:1.8deg}
+.pol:nth-child(3n+3){--r:-.6deg}
+.pol img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:7px}
+.pol figcaption{
+  position:absolute;bottom:8px;left:0;right:0;text-align:center;
+  font-size:.74rem;color:#8d5570;padding:0 6px;
+}
+.rev__foot{text-align:center;padding:2.4rem 0 3rem;display:flex;flex-direction:column;align-items:center;gap:1rem}
+.rev__line{font-size:1.1rem;color:var(--rose-deep);font-weight:700}

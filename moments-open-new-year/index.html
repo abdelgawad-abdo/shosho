@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14060a">
+<meta name="robots" content="noindex, nofollow">
+<title>هدية رأس السنة</title>
+<link rel="stylesheet" href="a/2b083c0a-fonts.css?v=2">
+<link rel="stylesheet" href="a/bfe18b09-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+<!-- نجوم الخلفية -->
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ═══════════════════ الشاشة المقفولة ═══════════════════ -->
+<main id="locked" class="locked">
+  <div class="locked__inner">
+    <div class="year">2027</div>
+    <div class="kicker">عام جديد</div>
+    <h1 class="script-xl">عد تنازلي</h1>
+
+    <div class="countdown" id="countdown">
+      <div class="unit"><span class="num" id="cd-days">00</span><span class="lbl">أيام</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="num" id="cd-hours">00</span><span class="lbl">ساعات</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="num" id="cd-mins">00</span><span class="lbl">دقايق</span></div>
+      <span class="sep" aria-hidden="true">:</span>
+      <div class="unit"><span class="num" id="cd-secs">00</span><span class="lbl">ثواني</span></div>
+    </div>
+
+    <p class="hint" id="locked-hint">ارجعي ليلة ٣١ ديسمبر الساعة ١٢ بالليل</p>
+  </div>
+</main>
+
+<!-- ═══════════════════ الهدية (بعد ما تفتح) ═══════════════════ -->
+<div id="gift" class="gift" hidden>
+  <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+
+  <!-- ١ · سنة جديدة سعيدة -->
+  <section class="screen screen--hero">
+    <div class="hero">
+      <h2 class="script-hero">
+        <span class="hero__l1">سنة جديدة</span>
+        <span class="hero__l2">سعيدة</span>
+      </h2>
+      <p class="hero__sub">وأنا معاكي فيها من أولها لآخرها</p>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span>انزلي</span>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- ٢ · الرسالة + الأغنية -->
+  <section class="screen screen--letter">
+    <div class="letter-wrap">
+
+      <article class="letter reveal">
+        <svg class="ribbon" viewBox="0 0 340 330" aria-hidden="true">
+          <defs>
+            <linearGradient id="velL" x1=".1" y1="0" x2=".9" y2="1">
+              <stop offset="0" stop-color="#9c2436"/><stop offset=".35" stop-color="#701323"/>
+              <stop offset=".75" stop-color="#460812"/><stop offset="1" stop-color="#260309"/>
+            </linearGradient>
+            <linearGradient id="velR" x1=".9" y1="0" x2=".1" y2="1">
+              <stop offset="0" stop-color="#a52a3c"/><stop offset=".38" stop-color="#771626"/>
+              <stop offset=".78" stop-color="#4a0913"/><stop offset="1" stop-color="#280309"/>
+            </linearGradient>
+            <linearGradient id="velT" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#3f0711"/><stop offset=".3" stop-color="#7a1727"/>
+              <stop offset=".62" stop-color="#5c0e1b"/><stop offset="1" stop-color="#2b040a"/>
+            </linearGradient>
+            <radialGradient id="velK" cx=".38" cy=".3" r=".85">
+              <stop offset="0" stop-color="#93202f"/><stop offset=".5" stop-color="#61101d"/><stop offset="1" stop-color="#260309"/>
+            </radialGradient>
+
+            <g id="loopL">
+              <path d="M-14,2 C -21,-24 -23,-64 -14,-90 C -8,-104 8,-104 14,-90 C 23,-64 21,-24 14,2 Z" fill="url(#velL)"/>
+              <path d="M-14,2 C -20,-22 -22,-62 -14,-86 C -9,-98 2,-98 6,-88 C -3,-64 -5,-24 1,0 Z" fill="#1b0206" opacity=".28"/>
+              <path d="M-12,-8 C -18,-34 -19,-64 -12,-84 C -8,-93 -3,-95 1,-91 C -6,-70 -7,-34 -3,-8 Z" fill="#cf6274" opacity=".13"/>
+            </g>
+          </defs>
+
+          <!-- التيلز -->
+          <path d="M150,146 C 138,206 126,262 116,312 L 160,304 C 164,254 168,200 172,146 Z" fill="url(#velT)"/>
+          <path d="M180,146 C 188,200 196,250 204,296 L 244,272 C 234,230 224,190 218,144 Z" fill="url(#velL)"/>
+
+          <!-- الأربع عقد -->
+          <use href="#loopL" transform="translate(168,116) rotate(-46)"/>
+          <use href="#loopL" transform="translate(176,116) scale(-1,1) rotate(-46)"/>
+          <use href="#loopL" transform="translate(164,126) rotate(-134) scale(.9)"/>
+          <use href="#loopL" transform="translate(180,126) scale(-1,1) rotate(-134) scale(.9)"/>
+
+          <!-- العقدة -->
+          <ellipse cx="172" cy="120" rx="25" ry="20" fill="url(#velK)"/>
+          <path d="M150,112 C160,105 184,105 194,112 C184,121 160,121 150,112 Z" fill="#b6485b" opacity=".2"/>
+          <path d="M151,126 C161,132 183,132 193,126" stroke="#1b0206" stroke-width="3" fill="none" opacity=".3"/>
+        </svg>
+
+        <div class="letter__paper">
+          <span class="letter__band" aria-hidden="true"></span>
+          <p class="letter__greeting">حبيبتي،</p>
+          <div class="letter__body" id="letter-body"></div>
+          <p class="letter__sign" id="letter-sign">اللي بيحبك</p>
+        </div>
+      </article>
+
+      <div class="song reveal">
+        <div class="song__label">أغنيتنا</div>
+
+        <div class="player" id="player">
+          <div class="player__cover">
+            <img id="song-cover" alt="" src="https://sirr-gifts.github.io/moments-open/new-year/assets/img/song-cover.jpg">
+            <span class="player__pulse" aria-hidden="true"></span>
+          </div>
+
+          <div class="player__body">
+            <div class="player__meta">
+              <div class="player__title" id="song-title">أغنيتنا</div>
+              <div class="player__sub" id="song-sub">ليكي انتي</div>
+            </div>
+
+            <div class="player__track">
+              <input type="range" id="seek" class="seek" min="0" max="100" value="0" step="0.1" dir="ltr" aria-label="موضع الأغنية">
+              <div class="player__times" dir="ltr">
+                <span id="t-now">0:00</span>
+                <span id="t-dur">0:00</span>
+              </div>
+            </div>
+
+            <div class="player__controls">
+              <button class="ctrl" id="btn-restart" type="button" aria-label="من الأول">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+              </button>
+
+              <button class="ctrl ctrl--play" id="btn-play" type="button" aria-label="تشغيل">
+                <svg class="ico-play" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <svg class="ico-pause" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><rect x="7" y="5" width="3.4" height="14" rx="1"/><rect x="13.6" y="5" width="3.4" height="14" rx="1"/></svg>
+              </button>
+
+              <button class="ctrl" id="btn-mute" type="button" aria-label="كتم الصوت">
+                <svg class="ico-vol" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h3.5L13 19V5L7.5 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+                <svg class="ico-mute" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h3.5L13 19V5L7.5 9z"/><path d="M17 9.5l4 5M21 9.5l-4 5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="song__note" id="song-note" hidden>الأغنية هتتضاف هنا قريب</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ٣ · ذكريات السنة -->
+  <section class="screen screen--memories">
+    <header class="memories__head">
+      <h2 class="script-lg reveal">ذكريات السنة</h2>
+      <p class="memories__sub reveal">شهر ورا شهر، وكل شهر فيه حكاية</p>
+    </header>
+
+    <div class="rail" id="rail" tabindex="0" aria-label="صور السنة"></div>
+
+    <div class="memories__foot">
+      <div class="counter" id="counter" dir="ltr">1 / 12</div>
+      <div class="bar" aria-hidden="true"><span id="bar-fill"></span></div>
+    </div>
+  </section>
+
+  <!-- ٤ · أهلاً ٢٠٢٧ -->
+  <section class="screen screen--welcome">
+    <div class="welcome">
+      <p class="script-sm reveal">اتعمل بحب عشانك</p>
+      <div class="welcome__year reveal">2027</div>
+      <p class="welcome__sub reveal">أتمنى تكون أحلى سنة في عمرك</p>
+      <p class="welcome__heart reveal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 20s-7-4.5-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.5 12 20 12 20z"/></svg>
+      </p>
+    </div>
+  </section>
+</div>
+
+<audio id="audio" preload="metadata" playsinline></audio>
+<script>
+/* ============================================================================
+   محتوى الهدية  —  عدّل من هنا بس
+   كل النصوص والصور والأغنية بتتغير من الملف ده، ومش محتاج تلمس أي ملف تاني.
+   ============================================================================ */
+
+window.GIFT = {
+
+  /* سنة الهدية — الشاشة المقفولة بتفتح الساعة ١٢ بالليل يوم ٣١ ديسمبر من السنة اللي قبلها */
+  year: 2027,
+
+  /* لو عايز تفتحها في وقت تاني، اكتب التاريخ هنا بالشكل ده: "2026-12-31T00:00:00"
+     لو سايبها null = نص الليل ١ يناير ٢٠٢٧ بتوقيت الجهاز اللي فاتح الموقع. */
+  unlock: null,
+
+  /* ⚠️ للاختبار بس — لو خليتها true الموقع يفتح فوراً. سيبها false */
+  previewUnlock: false,
+
+  /* 🔒 وضع المعاينة: الموقع بيفتح لوحده لو اللينك فيه ?preview= والقيمة بتطابق البصمة دي.
+     البصمة دي SHA-256 لقيمة سرية طويلة، فمفيش حد يقدر يعرف القيمة من الكود.
+     عشان تعمل قيمة جديدة: اكتب أي كلام عشوائي طويل، وخُد بصمة SHA-256 بتاعته وحطها هنا. */
+  preview: {
+    hash: "ff1ae5d0eb0f9849823b80003ced3ddecb7fa9bcbe887f81063008ec3df823c4"
+  },
+
+  /* ----------------------------- شاشة القفل ----------------------------- */
+  locked: {
+    yearLabel: "عام جديد",
+    title: "عد تنازلي",
+    units: ["أيام", "ساعات", "دقايق", "ثواني"],
+    hint: "ارجعي ليلة ٣١ ديسمبر الساعة ١٢ بالليل"
+  },
+
+  /* --------------------------- أول ما تفتح --------------------------- */
+  hero: {
+    line1: "سنة جديدة",
+    line2: "سعيدة",
+    sub: "وأنا معاكي فيها من أولها لآخرها"
+  },
+
+  /* ------------------------------ الرسالة ------------------------------ */
+  /* ✍️  الرسالة النهائية — كلام المستخدم نفسه، معتمد زي ما هو. متغيّرش حرف. */
+  letter: {
+    greeting: "شوشو،",
+    lines: [
+      "السنة دي عدت بسرعة، بس كل حاجة حلوة فيها كنتِ إنتِ فيها. من أول يوم لحد دلوقتي، وأنا حامد ربنا إنك معايا.",
+      "شكرًا على كل ضحكة، وعلى كل مرة كنتِ جنبي وأنا محتاج. السنة الجديدة مش عايز منها غير حاجة واحدة: إننا نكملها مع بعض، زي ما بدأناها.",
+      "كل سنة وإنتِ طيبة، وعقبال سنين كتير معاكِ."
+    ],
+    signature: ""
+  },
+
+  /* ------------------------------- الأغنية ------------------------------- */
+  /* 🎵  الأغنية الحقيقية بقت في assets/audio/song.mp3 (مدة ٦٠ ثانية). */
+  song: {
+    title: "أغنيتنا",
+    subtitle: "ليكي انتي",
+    src: "assets/audio/song.mp3",
+    cover: "assets/img/song-cover.jpg"
+  },
+
+  /* ------------------------------ الذكريات ------------------------------ */
+  /* 📷  الصور دي هي الصور الحقيقية اللي المستخدم بعتها (١٧ صورة).
+         الترتيب هنا ترتيب بصري (نهار ← غروب ← ليل) لأن مفيش تاريخ EXIF في الصور،
+         فمش عارفين كل صورة شهرها إيه.
+         ⚠️ لما المستخدم يقول كل صورة تخص شهر إيه: حطّ اسم الشهر في label
+         (مثال: label: "مارس") وترتيب المصفوفة يبقى من يناير لديسمبر.
+         سيب label فاضي = الصورة بتظهر من غير تعليق شهر. */
+  months: [
+    { label: "", src: "assets/img/photos/memory-01.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-02.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-03.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-04.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-05.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-06.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-07.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-08.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-09.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-10.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-11.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-12.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-13.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-14.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-15.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-16.jpg", caption: "" },
+    { label: "", src: "assets/img/photos/memory-17.jpg", caption: "" }
+  ],
+
+  memories: {
+    title: "ذكريات السنة",
+    sub: "كل صورة فيها حكاية من حكاياتنا"
+  },
+
+  /* ------------------------------ الختام ------------------------------ */
+  welcome: {
+    script: "اتعمل بحب عشانك",
+    year: "2027",
+    sub: "أتمنى تكون أحلى سنة في عمرك"
+  }
+};
+
+</script>
+<script>
+/* ============================================================================
+   هدية رأس السنة — التشغيل
+   مش محتاج تعدّل هنا. كل المحتوى في assets/js/content.js
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var cfg = window.GIFT || {};
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+
+  var state = {
+    unlocked: false,
+    target: null,
+    railBuilt: false
+  };
+
+  /* ======================================================================
+     ١ · النصوص
+     ====================================================================== */
+
+  function fillText() {
+    var L = cfg.locked || {};
+    var yearEl = $(".year");
+    if (yearEl) yearEl.textContent = cfg.year || "2027";
+    var kicker = $(".kicker");
+    if (kicker && L.yearLabel) kicker.textContent = L.yearLabel;
+    var title = $(".script-xl");
+    if (title && L.title) title.textContent = L.title;
+    if (L.hint) $("#locked-hint").textContent = L.hint;
+
+    var labels = document.querySelectorAll(".countdown .lbl");
+    (L.units || []).forEach(function (t, i) {
+      if (labels[i]) labels[i].textContent = t;
+    });
+
+    var H = cfg.hero || {};
+    if (H.line1) $(".hero__l1").textContent = H.line1;
+    if (H.line2) $(".hero__l2").textContent = H.line2;
+    if (H.sub) $(".hero__sub").textContent = H.sub;
+
+    var T = cfg.letter || {};
+    if (T.greeting) $(".letter__greeting").textContent = T.greeting;
+    var body = $("#letter-body");
+    body.innerHTML = "";
+    (T.lines || []).forEach(function (line) {
+      var p = document.createElement("p");
+      p.textContent = line;
+      body.appendChild(p);
+    });
+    var signEl = $("#letter-sign");
+    if (T.signature) { signEl.textContent = T.signature; signEl.hidden = false; }
+    else { signEl.hidden = true; }
+
+    var S = cfg.song || {};
+    if (S.title) $("#song-title").textContent = S.title;
+    if (S.subtitle) $("#song-sub").textContent = S.subtitle;
+    if (S.cover) $("#song-cover").src = S.cover;
+
+    var M = cfg.memories || {};
+    if (M.title) $(".script-lg").textContent = M.title;
+    if (M.sub) $(".memories__sub").textContent = M.sub;
+
+    var W = cfg.welcome || {};
+    if (W.script) $(".script-sm").textContent = W.script;
+    if (W.year) $(".welcome__year").textContent = W.year;
+    if (W.sub) $(".welcome__sub").textContent = W.sub;
+
+    document.title = (T.greeting ? T.greeting.replace(/[،,]\s*$/, " ") : "") + "🤍";
+  }
+
+  /* ======================================================================
+     ٢ · النجوم
+     ====================================================================== */
+
+  function buildStars() {
+    var sky = $("#sky");
+    if (!sky) return;
+    var n = window.innerWidth < 500 ? 78 : 120;
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < n; i++) {
+      var s = document.createElement("span");
+      var size = Math.random() < 0.82 ? 1 + Math.random() * 1.2 : 2 + Math.random() * 1.4;
+      s.className = "star" + (Math.random() < 0.25 ? " star--warm" : "");
+      s.style.width = size.toFixed(1) + "px";
+      s.style.height = size.toFixed(1) + "px";
+      s.style.left = (Math.random() * 100).toFixed(2) + "%";
+      s.style.top = (Math.random() * 100).toFixed(2) + "%";
+      s.style.setProperty("--dur", (3 + Math.random() * 5).toFixed(2) + "s");
+      s.style.setProperty("--delay", (Math.random() * 6).toFixed(2) + "s");
+      frag.appendChild(s);
+    }
+    sky.appendChild(frag);
+  }
+
+  /* ======================================================================
+     ٣ · العد التنازلي
+     ====================================================================== */
+
+  function unlockTarget() {
+    if (cfg.unlock) {
+      var d = new Date(cfg.unlock);
+      if (!isNaN(d.getTime())) return d;
+    }
+    /* نص الليل ١ يناير من سنة الهدية، بتوقيت الجهاز اللي فاتح الموقع */
+    return new Date(cfg.year, 0, 1, 0, 0, 0, 0);
+  }
+
+  function pad(n) { return n < 10 ? "0" + n : String(n); }
+
+  var lastSecs = -1;
+
+  function tick() {
+    var now = Date.now();
+    var diff = state.target.getTime() - now;
+
+    if (diff <= 0) {
+      unlock(false);
+      return;
+    }
+
+    var secs = Math.floor(diff / 1000);
+    var d = Math.floor(secs / 86400);
+    var h = Math.floor((secs % 86400) / 3600);
+    var m = Math.floor((secs % 3600) / 60);
+    var s = secs % 60;
+
+    var elD = $("#cd-days"), elH = $("#cd-hours"), elM = $("#cd-mins"), elS = $("#cd-secs");
+    if (elD.textContent !== pad(d)) elD.textContent = pad(d);
+    if (elH.textContent !== pad(h)) elH.textContent = pad(h);
+    if (elM.textContent !== pad(m)) elM.textContent = pad(m);
+    if (elS.textContent !== pad(s)) elS.textContent = pad(s);
+
+    if (s !== lastSecs) {
+      lastSecs = s;
+      elS.style.opacity = "0.55";
+      setTimeout(function () { elS.style.opacity = "1"; }, 120);
+    }
+  }
+
+  /* بصمة SHA-256 — بنقارن بيها قيمة ?preview= من غير ما نحتفظ بالقيمة نفسها في الكود */
+  function sha256Hex(str) {
+    var enc = new TextEncoder().encode(str);
+    return window.crypto.subtle.digest("SHA-256", enc).then(function (buf) {
+      var bytes = new Uint8Array(buf), out = "";
+      for (var i = 0; i < bytes.length; i++) out += ("0" + bytes[i].toString(16)).slice(-2);
+      return out;
+    });
+  }
+
+  function previewRequested() {
+    var P = cfg.preview || {};
+    if (!P.hash) return Promise.resolve(false);
+    var val = null;
+    try { val = new URLSearchParams(window.location.search).get("preview"); } catch (e) { val = null; }
+    if (!val) return Promise.resolve(false);
+    if (!(window.crypto && window.crypto.subtle && window.TextEncoder)) return Promise.resolve(false);
+    return sha256Hex(val).then(function (h) { return h === P.hash; }).catch(function () { return false; });
+  }
+
+  function startCountdown() {
+    state.target = unlockTarget();
+    previewRequested().then(function (isPreview) {
+      if (isPreview || cfg.previewUnlock || Date.now() >= state.target.getTime()) {
+        unlock(true);
+        return;
+      }
+      document.body.classList.add("is-locked");
+      tick();
+      setInterval(tick, 1000);
+    });
+  }
+
+  /* ======================================================================
+     ٤ · فتح الهدية
+     ====================================================================== */
+
+  function unlock(instant) {
+    if (state.unlocked) return;
+    state.unlocked = true;
+
+    var locked = $("#locked");
+    var gift = $("#gift");
+
+    document.body.classList.remove("is-locked");
+    document.body.classList.add("is-unlocked");
+
+    gift.hidden = false;
+    buildRail();
+
+    if (instant) {
+      locked.style.display = "none";
+    } else {
+      locked.classList.add("is-opening");
+      setTimeout(function () { locked.style.display = "none"; }, 1200);
+    }
+
+    window.scrollTo(0, 0);
+    initReveal();
+    startConfetti();
+    tryAutoPlay();
+  }
+
+  /* ======================================================================
+     ٥ · الظهور بالتمرير
+     ====================================================================== */
+
+  function initReveal() {
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.16, rootMargin: "0px 0px -8% 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ======================================================================
+     ٦ · قصاصات الورق (confetti)
+     ====================================================================== */
+
+  function startConfetti() {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var cv = $("#confetti");
+    if (!cv) return;
+    var ctx = cv.getContext("2d");
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0;
+
+    function size() {
+      W = window.innerWidth;
+      H = window.innerHeight;
+      cv.width = Math.round(W * dpr);
+      cv.height = Math.round(H * dpr);
+      cv.style.width = W + "px";
+      cv.style.height = H + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    size();
+    window.addEventListener("resize", size);
+
+    var colors = ["#f7eddc", "#e8d3ae", "#d9b26b", "#e3a6b4", "#c2506a", "#fdf7ec"];
+    var pieces = [];
+    var count = W < 500 ? 130 : 190;
+
+    for (var i = 0; i < count; i++) {
+      pieces.push({
+        x: Math.random() * W,
+        y: -Math.random() * H * 0.9,
+        w: 3 + Math.random() * 5,
+        h: 1.4 + Math.random() * 2.6,
+        vy: 0.7 + Math.random() * 1.6,
+        vx: (Math.random() - 0.5) * 0.9,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.09,
+        color: colors[(Math.random() * colors.length) | 0],
+        sway: Math.random() * Math.PI * 2,
+        swaySpeed: 0.012 + Math.random() * 0.02,
+        round: Math.random() < 0.22
+      });
+    }
+
+    var start = performance.now();
+    var running = true;
+
+    function frame(t) {
+      if (!running) return;
+      var elapsed = t - start;
+      ctx.clearRect(0, 0, W, H);
+
+      for (var i = 0; i < pieces.length; i++) {
+        var p = pieces[i];
+        p.sway += p.swaySpeed;
+        p.x += p.vx + Math.sin(p.sway) * 0.9;
+        p.y += p.vy;
+        p.rot += p.vr;
+
+        if (p.y > H + 20) {
+          if (elapsed < 9000) {
+            p.y = -20;
+            p.x = Math.random() * W;
+          } else {
+            continue;
+          }
+        }
+
+        var alpha = 1;
+        if (elapsed > 9000) alpha = Math.max(0, 1 - (elapsed - 9000) / 3500);
+
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.color;
+        if (p.round) {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.w / 2, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        }
+        ctx.restore();
+      }
+
+      if (elapsed < 12500) {
+        requestAnimationFrame(frame);
+      } else {
+        ctx.clearRect(0, 0, W, H);
+        running = false;
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* ======================================================================
+     ٧ · شريط الذكريات
+     ====================================================================== */
+
+  function buildRail() {
+    if (state.railBuilt) return;
+    state.railBuilt = true;
+
+    var rail = $("#rail");
+    var months = (cfg.months || []).filter(function (m) { return m && m.src; });
+    rail.innerHTML = "";
+
+    months.forEach(function (m, i) {
+      var card = document.createElement("figure");
+      card.className = "polaroid";
+
+      var box = document.createElement("div");
+      box.className = "polaroid__photo";
+
+      var img = document.createElement("img");
+      img.src = m.src;
+      img.alt = m.label ? "صورة " + m.label : "ذكرى";
+      img.loading = i < 2 ? "eager" : "lazy";
+      img.decoding = "async";
+      img.addEventListener("load", function () {
+        img.classList.add("is-loaded");
+        if (img.naturalWidth && img.naturalHeight) {
+          var ar = img.naturalWidth / img.naturalHeight;
+          if (Math.abs(ar - 0.75) > 0.06) {
+            box.style.aspectRatio = ar.toFixed(4);
+          }
+        }
+      });
+      img.addEventListener("error", function () {
+        box.classList.add("is-missing");
+        img.remove();
+      });
+
+      box.appendChild(img);
+      card.appendChild(box);
+
+      if (m.label) {
+        var cap = document.createElement("figcaption");
+        cap.className = "polaroid__cap";
+        cap.textContent = m.label;
+        card.appendChild(cap);
+      }
+      if (m.caption) {
+        var note = document.createElement("span");
+        note.className = "polaroid__note";
+        note.textContent = m.caption;
+        card.appendChild(note);
+      }
+
+      rail.appendChild(card);
+    });
+
+    updateCounter();
+    rail.addEventListener("scroll", onRailScroll, { passive: true });
+    rail.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { rail.scrollBy({ left: -240, behavior: "smooth" }); }
+      if (e.key === "ArrowRight") { rail.scrollBy({ left: 240, behavior: "smooth" }); }
+    });
+    window.addEventListener("resize", updateCounter);
+  }
+
+  var railRaf = null;
+  function onRailScroll() {
+    if (railRaf) return;
+    railRaf = requestAnimationFrame(function () {
+      railRaf = null;
+      updateCounter();
+    });
+  }
+
+  function updateCounter() {
+    var rail = $("#rail");
+    var cards = rail ? rail.children : [];
+    if (!cards.length) return;
+
+    var mid = rail.getBoundingClientRect().left + rail.clientWidth / 2;
+    var best = 0, bestDist = Infinity;
+
+    for (var i = 0; i < cards.length; i++) {
+      var r = cards[i].getBoundingClientRect();
+      var c = r.left + r.width / 2;
+      var d = Math.abs(c - mid);
+      if (d < bestDist) { bestDist = d; best = i; }
+    }
+
+    for (var j = 0; j < cards.length; j++) {
+      cards[j].classList.toggle("is-current", j === best);
+    }
+
+    var counter = $("#counter");
+    if (counter) counter.textContent = (best + 1) + " / " + cards.length;
+    var fill = $("#bar-fill");
+    if (fill) fill.style.width = ((best + 1) / cards.length * 100).toFixed(2) + "%";
+  }
+
+  /* ======================================================================
+     ٨ · مشغّل الأغنية
+     ====================================================================== */
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var m = Math.floor(t / 60);
+    var s = Math.floor(t % 60);
+    return m + ":" + pad(s);
+  }
+
+  function initPlayer() {
+    var audio = $("#audio");
+    var player = $("#player");
+    var seek = $("#seek");
+    var btnPlay = $("#btn-play");
+    var btnRestart = $("#btn-restart");
+    var btnMute = $("#btn-mute");
+    var tNow = $("#t-now");
+    var tDur = $("#t-dur");
+    var note = $("#song-note");
+    var S = cfg.song || {};
+
+    if (!S.src) {
+      note.hidden = false;
+      return;
+    }
+    audio.src = S.src;
+
+    audio.addEventListener("loadedmetadata", function () {
+      tDur.textContent = fmt(audio.duration);
+    });
+
+    audio.addEventListener("timeupdate", function () {
+      tNow.textContent = fmt(audio.currentTime);
+      var pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+      seek.value = pct;
+      seek.style.setProperty("--p", pct.toFixed(2) + "%");
+    });
+
+    audio.addEventListener("play", function () { player.classList.add("is-playing"); });
+    audio.addEventListener("pause", function () { player.classList.remove("is-playing"); });
+
+    audio.addEventListener("error", function () {
+      note.hidden = false;
+      player.classList.add("is-broken");
+      btnPlay.disabled = true;
+    });
+
+    seek.addEventListener("input", function () {
+      if (!audio.duration) return;
+      audio.currentTime = (seek.value / 100) * audio.duration;
+      seek.style.setProperty("--p", seek.value + "%");
+    });
+
+    btnPlay.addEventListener("click", function () {
+      if (audio.paused) {
+        audio.play().catch(function () { note.hidden = false; });
+      } else {
+        audio.pause();
+      }
+    });
+
+    btnRestart.addEventListener("click", function () {
+      audio.currentTime = 0;
+    });
+
+    btnMute.addEventListener("click", function () {
+      audio.muted = !audio.muted;
+      player.classList.toggle("is-muted", audio.muted);
+    });
+  }
+
+  function tryAutoPlay() {
+    /* بنحاول نشغّل الأغنية لوحدها، ولو المتصفح رفض بنسيبها لضغطة منها */
+    var audio = $("#audio");
+    if (!audio || !audio.src) return;
+    audio.volume = 0.85;
+    var p = audio.play();
+    if (p && p.catch) p.catch(function () { /* تفضل مستنية الضغط */ });
+  }
+
+  /* ======================================================================
+     التشغيل
+     ====================================================================== */
+
+  function boot() {
+    fillText();
+    buildStars();
+    initPlayer();
+    startCountdown();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
+
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

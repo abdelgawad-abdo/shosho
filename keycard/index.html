@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<title>كارت الغرفة</title>
+<meta name="description" content="هدية لشوشو">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1117'/%3E%3Crect x='6' y='10' width='20' height='13' rx='2.4' fill='%231b2430' stroke='%23c9a86a'/%3E%3Crect x='9' y='14' width='6' height='4' rx='1' fill='%23c9a86a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="a/72c26f2c-fonts.css?v=2">
+<link rel="stylesheet" href="a/e47c6f85-common.css?v=2">
+<link rel="stylesheet" href="a/ee988f18-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل الأغنية</span>
+</button>
+<audio id="audio" src="../media/audio/song-08.mp3" loop preload="none"></audio>
+
+<main class="page">
+
+  <header class="head">
+    <p class="head__kicker">من عبوده لشوشو</p>
+    <h1 class="head__title">كارت الغرفة</h1>
+    <p class="head__lead">حجزت لنا أوضة.<br>الكارت في إيدي، وأنا واقف على الباب.</p>
+  </header>
+
+  <section class="card" id="card">
+    <div class="card__top">
+      <p class="card__brand">فندق سرّ<span>SIRR HOTEL · القاهرة</span></p>
+      <div class="card__chip" aria-hidden="true"></div>
+    </div>
+    <div class="card__room">
+      <div><span>الغرفة</span><b>707</b></div>
+      <div><span>الضيوف</span><b>اتنين</b></div>
+    </div>
+    <div class="card__rows">
+      <div>الوصول<b>أول يوم شفتك</b></div>
+      <div>المغادرة<b>مش عايزين</b></div>
+      <div>الطابق<b>السابع</b></div>
+    </div>
+    <span class="card__led" aria-hidden="true"></span>
+  </section>
+
+  <div class="doorwrap">
+    <div class="door" id="door">
+      <div class="door__room"><p>أهلاً بيكِ في أوضتنا.<br>محدش بيدخل هنا غيرنا.</p></div>
+      <div class="leaf">
+        <div class="leaf__panel leaf__panel--a"></div>
+        <div class="leaf__panel leaf__panel--b"></div>
+        <div class="leaf__plate"><b>707</b><span>DO NOT DISTURB</span></div>
+        <div class="leaf__slot"><i></i></div>
+        <div class="leaf__handle"></div>
+      </div>
+      <p class="door__hint">الباب مقفول · قرّب الكارت</p>
+    </div>
+  </div>
+
+  <button class="tap" id="tap" type="button">قرّب الكارت من الباب</button>
+
+  <section class="room" id="room" hidden>
+    <p class="room__k">جوه الأوضة</p>
+    <article class="item">
+      <h2 class="item__t">أول حاجة: النور</h2>
+      <p class="item__p">فتحت الباب قبلك وشلت الشنطة، وانتِ قلتِ إن الأوضة صغيرة. قلتلك الصغير أحلى، لأني ببقى جنبك في خطوتين.</p>
+    </article>
+    <article class="item">
+      <h2 class="item__t">الشباك</h2>
+      <p class="item__p">فتحتِ الشباك والستارة اتحركت، وأنا بصيت عليك من ورا الستارة وانتِ مش واخدة بالك. لحظة صغيرة، بس أنا فاكرها أكتر من الرحلة كلها.</p><img src="../media/photos/memory-22.jpg" alt="صورة من الأوضة">
+    </article>
+    <article class="item">
+      <h2 class="item__t">السرير</h2>
+      <p class="item__p">سرير واحد. قلتلك أنا هنام على الكرسي، وانتِ ضحكتي وقلتِ لا. أنا نمت على الطرف، وصحيت في النص.</p>
+    </article>
+    <article class="item">
+      <h2 class="item__t">التليفزيون</h2>
+      <p class="item__p">شغلنا حاجة ومحدش بص عليها. صوت التليفزيون بقى صوت خلفية لحكايتنا، ولحد دلوقتي لما أسمعه بفتكر الأوضة.</p>
+    </article>
+    <section class="end">
+      <p class="end__k">المغادرة</p>
+      <h2 class="end__t">مش عايزين نسيب الأوضة</h2>
+      <p class="end__p">بس الحقيقة إن الأوضة دي مش مكان. الأوضة دي أي مكان بتقعدي فيه جنبي، حتى لو أوضتنا.</p>
+      <p class="end__sign">— حبيبك</p>
+    </section>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__mark">من عبّوده <span>لشوشو</span></p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var card = document.getElementById('card');
+  var door = document.getElementById('door');
+  var tap = document.getElementById('tap');
+  var room = document.getElementById('room');
+
+  tap.addEventListener('click', function () {
+    card.classList.add('on');
+    setTimeout(function () { door.classList.add('open'); }, 420);
+    setTimeout(function () {
+      room.hidden = false;
+      room.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      tap.hidden = true;
+    }, 1350);
+  });
+
+  var audio = document.getElementById('audio');
+  var player = document.getElementById('player');
+  var plabel = document.getElementById('plabel');
+  player.addEventListener('click', function () {
+    if (audio.paused) {
+      audio.play().then(function () {
+        player.setAttribute('aria-pressed', 'true');
+        plabel.textContent = 'اقفل الأغنية';
+      }).catch(function () {});
+    } else {
+      audio.pause();
+      player.setAttribute('aria-pressed', 'false');
+      plabel.textContent = 'شغّل الأغنية';
+    }
+  });
+})();
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

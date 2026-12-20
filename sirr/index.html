@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0908">
+<title>الركن</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--gold:#e2c48b;--gold2:#c9a86a;--ink:#0b0908}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(120% 80% at 50% 0%,#171210 0%,#0b0908 55%,#070605 100%);color:#f2ece2;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,-apple-system,sans-serif;line-height:2;-webkit-font-smoothing:antialiased}
+.wrap{max-width:620px;margin:0 auto;padding:56px 22px 90px}
+.kicker{text-align:center;color:var(--gold);letter-spacing:.14em;font-size:11.5px;opacity:.8}
+h1{text-align:center;font-size:34px;margin:10px 0 6px;font-weight:600;color:var(--gold);letter-spacing:.02em}
+.rule{width:52px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);margin:14px auto 26px}
+.lead{font-size:16.5px;color:rgba(255,255,255,.8);margin:0 0 18px}
+.counter{margin:26px 0 6px;text-align:center;border:1px solid rgba(226,196,139,.18);border-radius:20px;padding:20px 16px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015))}
+.counter b{display:block;font-size:40px;color:var(--gold);line-height:1.1}
+.counter span{font-size:12.5px;color:rgba(255,255,255,.55)}
+.days{margin:26px 0 0;display:grid;gap:10px}
+.day{border:1px solid rgba(226,196,139,.14);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.02)}
+.day i{display:block;font-style:normal;font-size:12px;color:var(--gold);opacity:.85;margin-bottom:2px}
+.day p{margin:0;font-size:15px;color:rgba(255,255,255,.78)}
+p.sig{margin:34px 0 0;text-align:left;font-size:15px;color:var(--gold)}
+.lock{max-width:420px;margin:60px auto 0;text-align:center}
+.lock input{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(226,196,139,.28);border-radius:14px;color:#fff;padding:15px;font-size:17px;text-align:center;outline:none;font-family:inherit}
+.lock input:focus{border-color:var(--gold)}
+.lock button{margin-top:12px;width:100%;padding:14px;border:0;border-radius:14px;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer}
+.lock .err{min-height:20px;margin:10px 0 0;font-size:13px;color:#e0907f}
+.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.back{position:fixed;top:12px;left:12px;font-size:13px;color:var(--gold);text-decoration:none;background:rgba(10,8,7,.55);border:1px solid rgba(226,196,139,.3);border-radius:999px;padding:6px 14px;backdrop-filter:blur(6px)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<a class="back" href="../">→ كل الستايلات</a>
+
+<div class="lock" id="lock">
+  <div class="kicker">مش في القايمة</div>
+  <h1>الركن</h1>
+  <div class="rule"></div>
+  <p class="lead" style="text-align:center;font-size:14.5px;color:rgba(255,255,255,.55)">الكود اللي بينّا، بيه يفتح</p>
+  <input id="code" type="text" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="••••••">
+  <button id="go">افتحي</button>
+  <p class="err" id="err"></p>
+</div>
+
+<main class="wrap hide" id="corner">
+  <div class="kicker">من عبّوده</div>
+  <h1>الركن</h1>
+  <div class="rule"></div>
+
+  <p class="lead">شوشو، الركن ده مش ستايل ولا صفحة من القايمة. ده الجزء اللي مكنتش عارف أحطه فين، فحطّيته هنا وقفلته بكود بينّا.</p>
+
+  <div class="counter">
+    <b id="days">٠</b>
+    <span>يوم من ١ يوليو ٢٠٢٦، وأنا بعدّهم واحد واحد</span>
+  </div>
+
+  <div class="days">
+    <div class="day"><i>٨ يناير ٢٠٢٦</i><p>أول خروجة لينا سوا. اللب، واللودو، وحلقة الميدترم اللي كنت بذاكرها وأنا معاك.</p></div>
+    <div class="day"><i>١٣ سبتمبر ٢٠٢٦</i><p>يوم الحفلة. اليوم اللي شفتك فيه مبسوطة، وده أحلى حاجة عملتها في السنة.</p></div>
+    <div class="day"><i>الشااااكيت</i><p>الشاكت لوحده يستاهل صفحة كاملة، بس سيبتها هنا عشان تفضل بينّا.</p></div>
+  </div>
+
+  <p class="lead" style="margin-top:26px">وجانب عبّودة ده المكان اللي بتقعدي فيه، وهو أحسن مكان في أي أوضة. وZeroPing282 ده اسمي في اللعب، بقى معناه حاجة تانية بعد ما لعبتي معايا أوفرنو وبابجي.</p>
+
+  <p class="sig">— عبّوده</p>
+</main>
+
+<script>
+(function(){
+  var lock=document.getElementById('lock'), corner=document.getElementById('corner');
+  function N(s){
+    s=(s||'');
+    s=s.replace(/[\u0660-\u0669]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-0x0660+48)});
+    s=s.replace(/[\u06F0-\u06F9]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-0x06F0+48)});
+    s=s.replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A');
+    s=s.replace(/\u0627{2,}/g,'\u0627');
+    s=s.replace(/[^0-9A-Za-z\u0600-\u06FF]/g,'');
+    return s.toLowerCase();
+  }
+  var CODES=['282','2822','الشاكت','جانبعبوده','اوفرنو','اللودو','zeroping282','جانبعبود'].map(N);
+  function open(){
+    try{sessionStorage.setItem('sirr-ok','1')}catch(e){}
+    lock.classList.add('hide'); corner.classList.remove('hide');
+    var start=new Date('2026-07-01T00:00:00+03:00');
+    var d=Math.floor((Date.now()-start.getTime())/86400000)+1;
+    document.getElementById('days').textContent=d.toLocaleString('ar-EG');
+    window.scrollTo(0,0);
+  }
+  var saved=false; try{saved=sessionStorage.getItem('sirr-ok')==='1'}catch(e){}
+  if(saved){open();return;}
+  var input=document.getElementById('code'), err=document.getElementById('err'), btn=document.getElementById('go');
+  function tryCode(){
+    if(CODES.indexOf(N(input.value))>=0){err.textContent='';open();return;}
+    err.textContent='الكود ده مش بيّا. جرّبي تاني.';
+    lock.classList.add('shake'); setTimeout(function(){lock.classList.remove('shake')},420);
+  }
+  btn.addEventListener('click',tryCode);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();tryCode();}});
+  input.addEventListener('input',function(){err.textContent=''});
+})();
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

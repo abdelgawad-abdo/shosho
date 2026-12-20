@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3ecdf">
+<title>الأتوبيس</title>
+<meta name="description" content="هدية لشوشو">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3ecdf'/%3E%3Crect x='6' y='10' width='20' height='12' rx='3' fill='%23b8402f'/%3E%3Crect x='9' y='13' width='6' height='4' rx='1' fill='%23fdf8ee'/%3E%3Crect x='17' y='13' width='6' height='4' rx='1' fill='%23fdf8ee'/%3E%3Ccircle cx='11' cy='24' r='2.4' fill='%232e2620'/%3E%3Ccircle cx='21' cy='24' r='2.4' fill='%232e2620'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="a/2d218cbc-fonts.css?v=2">
+<link rel="stylesheet" href="a/fc7ee5d8-common.css?v=2">
+<link rel="stylesheet" href="a/8146c939-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل الأغنية</span>
+</button>
+<audio id="audio" src="../media/audio/song-07.mp3" loop preload="none"></audio>
+
+<main class="page">
+
+  <header class="head">
+    <p class="head__kicker">من عبوده لشوشو</p>
+    <h1 class="head__title">الأتوبيس</h1>
+    <p class="head__lead">خط واحد، خمس محطات.<br>وأنا حافظ مواعيده أحسن من مواعيدي.</p>
+  </header>
+
+  <section class="ticket">
+    <div class="ticket__top">
+      <p class="ticket__brand">تذكرة رحلة<span>SIRR LINES · CAIRO</span></p>
+      <p class="ticket__no">رقم الخط<b>٧٧٧</b></p>
+    </div>
+    <div class="ticket__mid">
+      <div class="ticket__cell">من<b>عندي</b></div>
+      <div class="ticket__cell">إلى<b>بيتك</b></div>
+      <div class="ticket__cell">السعر<b>مدفوع بالكامل</b></div>
+    </div>
+    <div class="ticket__foot">
+      <span>صالحة · العمر كله</span>
+      <span class="punch" id="punch">اخرم</span>
+    </div>
+  </section>
+
+  <div class="punchwrap"><button class="punchbtn" id="punchbtn" type="button">اخرم التذكرة</button></div>
+
+  <ul class="route">
+  <li class="stop">
+    <button class="stop__btn" type="button" aria-expanded="false">
+      <p class="stop__k">المحطة الأولى · تحت بيتي</p>
+      <h2 class="stop__t">ركبت وأنا مش عارف أرجع إزاي</h2>
+    </button>
+    <div class="stop__body"><p class="stop__p">أول مرة ركبت الخط ده، كنت حاسب إني هتوه. عرفت الطريق من أول مرة، وعرفت ساعتها إن الحكاية جد.</p></div>
+  </li>
+  <li class="stop">
+    <button class="stop__btn" type="button" aria-expanded="false">
+      <p class="stop__k">المحطة التانية · الميدان</p>
+      <h2 class="stop__t">الزحمة بقت نعمة</h2>
+    </button>
+    <div class="stop__body"><p class="stop__p">الأتوبيس بيقف نص ساعة في الميدان، وأنا بستغل النص ساعة دي عشان أسمع صوتك وأنا واقف في نص الشارع.</p></div>
+  </li>
+  <li class="stop">
+    <button class="stop__btn" type="button" aria-expanded="false">
+      <p class="stop__k">المحطة التالتة · قدام الجامعة</p>
+      <h2 class="stop__t">وقفت على الناحية الغلط</h2>
+    </button>
+    <div class="stop__body"><p class="stop__p">مرة وقفت على الناحية الغلط، وشفتك بتضحكي من بعيد، ونسيت إني واقف غلط أصلاً.</p></div>
+  </li>
+  <li class="stop">
+    <button class="stop__btn" type="button" aria-expanded="false">
+      <p class="stop__k">المحطة الرابعة · الكوبري</p>
+      <h2 class="stop__t">أحلى دقيقتين في الخط</h2>
+    </button>
+    <div class="stop__body"><p class="stop__p">الكوبري أحلى دقيقتين. أنا بعمل نفسي ببص على المدينة، وببص عليك في انعكاس الشباك.</p></div>
+  </li>
+  <li class="stop">
+    <button class="stop__btn" type="button" aria-expanded="false">
+      <p class="stop__k">المحطة الأخيرة · بيتك</p>
+      <h2 class="stop__t">آخر محطة</h2>
+    </button>
+    <div class="stop__body"><p class="stop__p">بنزل، وبمشي وراك لحد الباب، وبعدين بستنى الأتوبيس اللي بعده. مفيش أتوبيس بيمشي ورا حد، بس أنا بعمل كده.</p></div>
+  </li>
+  </ul>
+
+  <section class="end" id="end" hidden>
+    <p class="end__k">التذكرة اتخرمت</p>
+    <h2 class="end__t">الخط ده مش بيروح مكان، بيروح لواحدة</h2>
+    <p class="end__p">مهما ركبت خط تاني، هفضل عارف الخط اللي بيوصل لبابك، والمحطة اللي بنزل فيها.</p>
+    <p class="end__sign">— حبيبك</p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__mark">من عبّوده <span>لشوشو</span></p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  [].slice.call(document.querySelectorAll('.stop__btn')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var li = btn.parentNode, open = li.classList.contains('open');
+      [].slice.call(document.querySelectorAll('.stop')).forEach(function (s) {
+        s.classList.remove('open');
+        s.querySelector('.stop__btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!open) { li.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
+  var punch = document.getElementById('punch');
+  var punchbtn = document.getElementById('punchbtn');
+  var end = document.getElementById('end');
+  punchbtn.addEventListener('click', function () {
+    punch.classList.add('done');
+    punchbtn.hidden = true;
+    end.hidden = false;
+    end.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  var audio = document.getElementById('audio');
+  var player = document.getElementById('player');
+  var plabel = document.getElementById('plabel');
+  player.addEventListener('click', function () {
+    if (audio.paused) {
+      audio.play().then(function () {
+        player.setAttribute('aria-pressed', 'true');
+        plabel.textContent = 'اقفل الأغنية';
+      }).catch(function () {});
+    } else {
+      audio.pause();
+      player.setAttribute('aria-pressed', 'false');
+      plabel.textContent = 'شغّل الأغنية';
+    }
+  });
+})();
+</script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff6f2">
+<title>هدية عيد ميلاد</title>
+<meta name="description" content="هدية لشوشو">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="a/67c1897e-favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="a/a3e7b9c8-fonts.css?v=2">
+<link rel="stylesheet" href="a/43ef3e0c-style.css?v=2">
+<link rel="stylesheet" href="../_shahd.css">
+</head>
+<body>
+<a class="shahd-back" href="../">كل الستايلات</a>
+
+<button class="player" id="player" type="button" aria-pressed="false" aria-label="شغّل الأغنية">
+  <span class="player__icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="player__label" id="plabel">شغّل الأغنية</span>
+</button>
+<audio id="audio" src="../media/audio/song-05.mp3" loop preload="none"></audio>
+<main class="app">
+
+  <!-- ================= ١ · المقدمة ================= -->
+  <section class="stage stage--intro is-on" id="s-intro">
+    <div class="intro__glow" aria-hidden="true"></div>
+    <div class="intro__in">
+      <p class="eyebrow">هدية صغيرة على قد قلبي</p>
+      <h1 class="intro__title">كل سنة وإنتي طيبة<br><span>يا نور</span></h1>
+      <p class="intro__lead">قبل ما الهدية تتفتح، عندي خمس أسئلة صغيرة.<br>جاوبي بسرعة، من غير ما تفكري كتير.</p>
+      <button class="btn btn--main" id="start" type="button">يلا نبدأ</button>
+      <p class="intro__hint">خمس أسئلة · أقل من دقيقة</p>
+    </div>
+    <div class="hearts" aria-hidden="true"></div>
+  </section>
+
+  <!-- ================= ٢ · الأسئلة ================= -->
+  <section class="stage stage--quiz" id="s-quiz" aria-live="polite">
+    <div class="quiz__top">
+      <span class="quiz__count" id="qcount">١ / ٥</span>
+      <span class="quiz__dots" id="qdots"></span>
+    </div>
+    <div class="quiz__body">
+      <h2 class="quiz__q" id="qtext">لو الأسبوع كله معايا، تختاري إيه؟</h2>
+      <div class="quiz__answers" id="qans"></div>
+      <p class="quiz__react" id="qreact"></p>
+    </div>
+  </section>
+
+  <!-- ================= ٣ · صندوق الهدية ================= -->
+  <section class="stage stage--gift" id="s-gift">
+    <p class="gift__line" id="giftline">خلاص، اقفلي عينيكي</p>
+    <button class="box" id="box" type="button" aria-label="افتحي الهدية">
+      <span class="box__glow" aria-hidden="true"></span>
+      <span class="box__rays" aria-hidden="true"></span>
+      <span class="box__body" aria-hidden="true">
+        <span class="box__shine"></span>
+        <span class="box__ribbon"></span>
+        <span class="box__inner"></span>
+      </span>
+      <span class="box__lid" aria-hidden="true">
+        <span class="box__lidribbon"></span>
+        <span class="box__bow"><i></i><i></i></span>
+      </span>
+    </button>
+    <p class="gift__hint" id="gifthint">دوسي على العلبة</p>
+  </section>
+
+  <!-- ================= ٤ · الكارت ================= -->
+  <section class="stage stage--card" id="s-card">
+    <article class="card">
+      <div class="card__photo">
+        <img src="../media/photos/memory-11.jpg" alt="إحنا الاتنين بنعمل قلب بإيدينا وقت الغروب" width="900" height="1200">
+        <span class="card__photo-fade" aria-hidden="true"></span>
+      </div>
+      <div class="card__body">
+        <p class="card__kicker">عيد ميلاد سعيد</p>
+        <h2 class="card__name">نور</h2>
+        <p class="card__msg">كل سنة وإنتي الحاجة الحلوة اللي بتحصل في يومي.<br>
+        سنة عدّت وإحنا بنكبر مع بعض، وكل يوم فيها كان بيشبه اللي قبله في حاجة واحدة بس: إنك معايا.<br>
+        ربنا يخليكي ليا، ويخلي كل سنة جاية أحلى من اللي قبلها.</p>
+        <p class="card__date">١٢ مارس</p>
+        <p class="card__sign">دايماً، عبوده</p>
+      </div>
+    </article>
+
+    <div class="after">
+      <p class="after__note">في نسختك بيتغير الاسم والتاريخ والصور والكلام، والشكل والحركة بيفضلوا زي ما هما.</p>
+      <a class="btn btn--main btn--wide" id="wa2" href="https://wa.me/201125516289" target="_blank" rel="noopener">اعمل هدية زيها على واتساب</a>
+      <button class="again" id="again" type="button">شوفها من الأول تاني</button>
+    </div>
+  </section>
+
+</main>
+
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<script src="a/f1435b6a-app.js?v=2"></script>
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>

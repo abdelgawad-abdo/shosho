@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#150a0e">
+<title>لشوشو</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="لشوشو">
+<meta property="og:description" content="كل حاجة هنا ليكي.">
+<style>
+
+@font-face{font-family:"Aref Ruqaa";src:url("media/fonts/aref-ruqaa-ar.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url("media/fonts/amiri-700-ar.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Cairo";src:url("media/fonts/cairo-400-ar.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cairo";src:url("media/fonts/cairo-600-ar.woff2") format("woff2");font-weight:600;font-display:swap}
+:root{--ink:#150a0e;--ink2:#1e0f14;--cream:#f4e8d5;--gold:#e2c48b;--rose:#c9576b}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(120% 80% at 50% -10%,#3a1620 0%,#1c0d12 45%,#120a0d 100%);
+ color:var(--cream);font-family:"Cairo","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+ min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+ background-image:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1px);background-size:3px 3px}
+.wrap{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:0 20px 80px}
+.hero{min-height:86vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 0 30px}
+.kick{font-size:13px;letter-spacing:.28em;color:var(--gold);opacity:.85;margin:0 0 14px}
+h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(64px,17vw,150px);line-height:.95;margin:0;
+ background:linear-gradient(180deg,#fff4e2,#e2c48b 55%,#a97c46);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 10px 30px rgba(0,0,0,.45))}
+.lead{max-width:520px;margin:26px auto 0;font-size:17px;line-height:2;color:#e8d9c4;opacity:.92}
+.counter{margin:34px 0 0;font-size:15px;color:var(--gold);letter-spacing:.06em}
+.counter b{font-size:30px;font-family:"Cairo";display:block;line-height:1.4}
+.scroll{display:flex;justify-content:center;margin-top:36px;font-size:13px;color:#c9b79f;opacity:.8}
+.scroll span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+h2{font-family:"Aref Ruqaa",serif;font-size:clamp(26px,5vw,38px);margin:70px 0 8px;color:var(--gold);text-align:center;font-weight:400}
+.sub{text-align:center;color:#c9b79f;font-size:14px;margin:0 0 26px}
+.words{max-width:640px;margin:0 auto;display:grid;gap:18px}
+.words p{margin:0;padding:20px 22px;border:1px solid rgba(226,196,139,.22);border-radius:16px;
+ background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));font-size:17px;line-height:2;color:#f0e3cf}
+.catch{text-align:center;font-family:"Aref Ruqaa",serif;font-size:clamp(30px,7vw,52px);color:var(--rose);letter-spacing:.04em;padding:14px 0 0!important;border:0!important;background:none!important}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;max-width:640px;margin:0 auto}
+.day{border:1px solid rgba(226,196,139,.22);border-radius:16px;padding:18px 20px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.day b{display:block;font-family:"Aref Ruqaa",serif;font-size:22px;color:var(--gold);font-weight:400}
+.day span{display:block;margin-top:8px;font-size:14px;color:#cbb9a4}
+.strip{display:flex;gap:12px;overflow-x:auto;padding:8px 4px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.strip img{height:260px;width:auto;border-radius:14px;scroll-snap-align:center;flex:0 0 auto;
+ box-shadow:0 14px 34px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.09);object-fit:cover}
+
+.snaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;max-width:920px;margin:20px auto 0;padding:0 16px}
+.snap{margin:0;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));border:1px solid rgba(226,196,139,.16);border-radius:18px;padding:10px 10px 2px;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.snap img{width:100%;height:200px;object-fit:contain;background:rgba(0,0,0,.35);border-radius:12px;filter:saturate(.9) contrast(1.02)}
+.snap figcaption{display:flex;flex-direction:column;gap:2px;text-align:center;padding:0 2px 10px}
+.snap figcaption b{font-size:13.5px;color:var(--gold);font-weight:600;line-height:1.5}
+.snap figcaption span{font-size:11.5px;color:rgba(255,255,255,.55);direction:ltr}
+.lead.small{font-size:14.5px;opacity:.72;margin-top:8px}
+.hint{max-width:640px;margin:34px auto 0;text-align:center;font-size:14px;color:rgba(255,255,255,.5);padding:0 20px}
+.hint a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(226,196,139,.35);padding-bottom:1px}
+.old{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;max-width:720px;margin:18px auto 6px;padding:0 16px}
+.oldc{display:flex;flex-direction:column;gap:6px;text-decoration:none;padding:18px;border-radius:18px;border:1px solid rgba(226,196,139,.18);background:linear-gradient(180deg,rgba(226,196,139,.08),rgba(226,196,139,.02))}
+.oldc b{color:var(--gold);font-size:16px}
+.oldc span{color:rgba(255,255,255,.55);font-size:12.5px;line-height:1.7}
+.closing{max-width:640px;margin:38px auto 30px;text-align:center;font-size:15px;line-height:2;color:rgba(255,255,255,.62);padding:0 20px}
+.strip::-webkit-scrollbar{height:6px}
+.strip::-webkit-scrollbar-thumb{background:rgba(226,196,139,.35);border-radius:9px}
+ul.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card__a{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px 18px 16px;border-radius:16px;text-decoration:none;
+ border:1px solid rgba(226,196,139,.18);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.012));
+ transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.card__a:hover,.card__a:focus{transform:translateY(-3px);border-color:rgba(226,196,139,.5);background:linear-gradient(180deg,rgba(226,196,139,.12),rgba(255,255,255,.02))}
+.card__t{font-family:"Aref Ruqaa",serif;font-size:21px;color:#fff2df}
+.card__d{font-size:13.5px;line-height:1.9;color:#cbb9a4;flex:1}
+.card__go{font-size:12.5px;color:var(--gold);letter-spacing:.04em}
+.picks ul.cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+footer{text-align:center;margin-top:70px;color:#b9a48c;font-size:13px;line-height:2}
+.play{position:fixed;inset-inline-start:16px;bottom:16px;z-index:9;display:flex;align-items:center;gap:9px;
+ padding:11px 16px;border-radius:999px;border:1px solid rgba(226,196,139,.4);background:rgba(24,12,16,.82);
+ color:var(--cream);font-family:"Cairo";font-size:13px;cursor:pointer;backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.play .bars{display:flex;gap:2px;align-items:flex-end;height:14px}
+.play .bars i{width:3px;background:var(--gold);border-radius:2px;height:6px;transition:height .2s}
+.play.on .bars i:nth-child(1){animation:eq .9s ease-in-out infinite}
+.play.on .bars i:nth-child(2){animation:eq 1.1s ease-in-out infinite .1s}
+.play.on .bars i:nth-child(3){animation:eq .8s ease-in-out infinite .2s}
+@keyframes eq{0%,100%{height:5px}50%{height:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <p class="kick">من عبّوده</p>
+    <h1>لشوشو</h1>
+    <p class="lead">٦٤ صفحة، كل واحدة معمولة على مزاجك. افتحي اللي يعجبك الأول، والباقي مستنيكي. مفيش ترتيب، ومفيش استعجال.</p>
+    <p class="lead small">٥١ صورة من يومنا، وعشرة أغاني بحبها، و٦٤ طريقة أقولك بيها اللي مش عارف أقوله. افتحي أي واحدة بالصوت.</p>
+    <p class="counter" id="counter"><b>—</b>بقالنا مع بعض</p>
+    <p class="scroll"><span>انزلي تحت ↓</span></p>
+  </section>
+
+  <h2>كلام قلته قبل كده</h2>
+  <p class="sub">من كلامي أنا، مش منقول</p>
+  <div class="words">
+    <p>«اول خروجه لينا سوا اللي مستحيل انساها — اللب الذيذ واللودو وحلقة ميدترم»</p>
+    <p>«يوم الحفله من الايام المقربه لقلبي لاني فرحتك فيها»</p>
+    <p>«وفي لحظات كتير كتيييييير لحظاتك معايا كلها لا تنسي»</p>
+    <p class="catch">الشااااااااكيت</p>
+  </div>
+
+  <h2>أيام بعينها</h2>
+  <p class="sub">يومين مش بنساهم</p>
+  <div class="days">
+    <div class="day"><b>٨ يناير ٢٠٢٦</b><span>أول خروجة لينا سوا</span></div>
+    <div class="day"><b>١٣ سبتمبر ٢٠٢٦</b><span>يوم الحفلة</span></div>
+  </div>
+
+  <h2>صورنا</h2>
+  <p class="sub">اسحبي بصباعك</p>
+  <div class="strip"><img src="media/photos/memory-01.jpg" alt="" loading="lazy"><img src="media/photos/memory-02.jpg" alt="" loading="lazy"><img src="media/photos/memory-03.jpg" alt="" loading="lazy"><img src="media/photos/memory-04.jpg" alt="" loading="lazy"><img src="media/photos/memory-05.jpg" alt="" loading="lazy"><img src="media/photos/memory-06.jpg" alt="" loading="lazy"><img src="media/photos/memory-07.jpg" alt="" loading="lazy"><img src="media/photos/memory-08.jpg" alt="" loading="lazy"><img src="media/photos/memory-09.jpg" alt="" loading="lazy"><img src="media/photos/memory-10.jpg" alt="" loading="lazy"><img src="media/photos/memory-11.jpg" alt="" loading="lazy"><img src="media/photos/memory-12.jpg" alt="" loading="lazy"><img src="media/photos/memory-13.jpg" alt="" loading="lazy"><img src="media/photos/memory-14.jpg" alt="" loading="lazy"><img src="media/photos/memory-15.jpg" alt="" loading="lazy"><img src="media/photos/memory-16.jpg" alt="" loading="lazy"><img src="media/photos/memory-17.jpg" alt="" loading="lazy"><img src="media/photos/memory-18.jpg" alt="" loading="lazy"><img src="media/photos/memory-19.jpg" alt="" loading="lazy"><img src="media/photos/memory-20.jpg" alt="" loading="lazy"><img src="media/photos/memory-21.jpg" alt="" loading="lazy"><img src="media/photos/memory-22.jpg" alt="" loading="lazy"><img src="media/photos/memory-23.jpg" alt="" loading="lazy"><img src="media/photos/memory-24.jpg" alt="" loading="lazy"><img src="media/photos/memory-25.jpg" alt="" loading="lazy"><img src="media/photos/memory-26.jpg" alt="" loading="lazy"><img src="media/photos/memory-27.jpg" alt="" loading="lazy"><img src="media/photos/memory-28.jpg" alt="" loading="lazy"><img src="media/photos/memory-29.jpg" alt="" loading="lazy"><img src="media/photos/memory-30.jpg" alt="" loading="lazy"><img src="media/photos/memory-31.jpg" alt="" loading="lazy"><img src="media/photos/memory-32.jpg" alt="" loading="lazy"><img src="media/photos/memory-33.jpg" alt="" loading="lazy"><img src="media/photos/memory-34.jpg" alt="" loading="lazy"><img src="media/photos/memory-35.jpg" alt="" loading="lazy"><img src="media/photos/memory-36.jpg" alt="" loading="lazy"><img src="media/photos/memory-37.jpg" alt="" loading="lazy"><img src="media/photos/memory-38.jpg" alt="" loading="lazy"><img src="media/photos/memory-39.jpg" alt="" loading="lazy"><img src="media/photos/memory-40.jpg" alt="" loading="lazy"></div>
+
+  <h2>مش كلها صور</h2>
+  <p class="sub">لقطات من الموبايل، وكل واحدة فيها حكاية</p>
+  <div class="snaps">    <figure class="snap"><img src="media/snaps/snap-01.jpg" alt="" loading="lazy"><figcaption><b>كسبنا اللعبة</b><span>الأول من ٩</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-02.jpg" alt="" loading="lazy"><figcaption><b>لعبنا سوا</b><span>بابجي</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-03.jpg" alt="" loading="lazy"><figcaption><b>كتبتلها جوه لعبة</b><span>To my dear wife</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-04.jpg" alt="" loading="lazy"><figcaption><b>لعبة حلوة</b><span>اسمها شوشو جوه اللعبة</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-05.jpg" alt="" loading="lazy"><figcaption><b>من فوق</b><span>سنة ٢٠٢٦ من السما</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-06.jpg" alt="" loading="lazy"><figcaption><b>مذاكرة</b><span>بعد نص الليل</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-07.jpg" alt="" loading="lazy"><figcaption><b>مكالمة</b><span>١٧:٤٠</span></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-08.jpg" alt="" loading="lazy"><figcaption><b>حاجة ساقعة</b></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-09.jpg" alt="" loading="lazy"><figcaption><b>الخاتم</b></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-10.jpg" alt="" loading="lazy"><figcaption><b>قعدة في القهوة</b></figcaption></figure>
+    <figure class="snap"><img src="media/snaps/snap-11.jpg" alt="" loading="lazy"><figcaption><b>محفظة مكتوب عليها اسمي</b><span>عبّوده</span></figcaption></figure></div>
+
+  <section class="picks">
+    <h2>لو مش عارفة تبدأي منين</h2>
+    <p class="sub">أربعة أنا بحبهم</p>
+    <ul class="cards">      <li class="card">
+        <a class="card__a" href="ghorfa/">
+          <span class="card__t">الغرفة</span>
+          <span class="card__d">أوضة مرسومة تدوسيي على أي حاجة فيها (الشباك، الاسطوانة، اللمبة) تفتح حكايتها وصورتها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="shahada/">
+          <span class="card__t">الشهادة</span>
+          <span class="card__d">نفس الشهادة بختم الشمع، بس الاسم اسمها هي والجواب ليها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="3aqd/">
+          <span class="card__t">عقد الإيجار</span>
+          <span class="card__d">عقد إيجار قانوني: بنود ومدة وإيجار شهري وتوقيع. القلب بيتأجر مرة واحدة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="our-story/">
+          <span class="card__t">أنت وأنا</span>
+          <span class="card__d">أربع تابات تحت: البداية ووعودي ورسائل وصورنا، وكل حاجة في مكانها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li></ul>
+  </section>
+
+  <p class="hint">وفي حاجة واحدة مش في القايمة… لو عارفة الكود اللي بينّا، <a href="sirr/">هتلاقيها هنا</a>.</p>
+  <h2>اللي فات، واللي لسه معانا</h2>
+  <p class="sub">حاجتين عملتهم قبل كده، وعمرهم ما كانوا بعيد عنك</p>
+  <div class="old">
+    <a class="oldc" href="christmas/"><b>علبة الكريسماس</b><span>العلبة الحمرا، جواب سانتا، والأغنية</span></a>
+    <a class="oldc" href="ehna/"><b>إحنا</b><span>أول حاجة عملتها ليكي، من ١ يوليو</span></a>
+  </div>
+  <h2>كل الستايلات</h2>
+  <p class="sub">اختاري على مزاجك، وكل واحدة بتفتح على أغنية</p>
+  <p class="sub">64 صفحة، كل واحدة ليكي</p>
+  <ul class="cards">
+      <li class="card">
+        <a class="card__a" href="ghorfa/">
+          <span class="card__t">الغرفة</span>
+          <span class="card__d">أوضة مرسومة تدوسيي على أي حاجة فيها (الشباك، الاسطوانة، اللمبة) تفتح حكايتها وصورتها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="mathaf/">
+          <span class="card__t">متحفنا</span>
+          <span class="card__d">تلات قاعات وست معروضات، كل واحدة في برواز وتحتها لوحة بتاريخها وحكايتها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="kamira/">
+          <span class="card__t">بكرة الفيلم</span>
+          <span class="card__d">شريط صور بتسحبه بإيدك، وكل صورة بتتحمّض قدامك من ضباب لألوان كاملة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="nogoum/">
+          <span class="card__t">نجومنا</span>
+          <span class="card__d">خريطة سما بثمان نجوم. كل نجمة بتفتح سطر، ولما تخلصيهم بيترسم قلب كامل.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="khareeta/">
+          <span class="card__t">خريطة الأماكن</span>
+          <span class="card__d">خريطة مرسومة بخمس دبابيس. كل دبوس مكان بحكايته وصورته وتاريخه.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="shahada/">
+          <span class="card__t">الشهادة</span>
+          <span class="card__d">نفس الشهادة بختم الشمع، بس الاسم اسمها هي والجواب ليها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="lo3ba/">
+          <span class="card__t">اللعبة</span>
+          <span class="card__d">نفس اللعبة ب٢٥ ثانية، والأسطر اللي بتطلع ليها هي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="qadiya/">
+          <span class="card__t">ملف القضية</span>
+          <span class="card__d">نفس التحقيق والأدلة، بس المحكوم عليها هي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="radio/">
+          <span class="card__t">الراديو</span>
+          <span class="card__d">نفس الراديو بأربع محطات، والحكايات عنها هي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="fatoura/">
+          <span class="card__t">الفاتورة</span>
+          <span class="card__d">نفس الإيصال، والكوبون مكتوب لها هي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="wasfa/">
+          <span class="card__t">الوصفة</span>
+          <span class="card__d">نفس كارت الوصفة بالمقادير والخطوات، بس الكلام والتوقيع مكتوبين لها هي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="tayara/">
+          <span class="card__t">بطاقة الصعود</span>
+          <span class="card__d">بطاقة صعود طيران: من الزحمة لجانبه، وبوابة اسمها قلبه. اقطعيها وشوفي المستخبي.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="taqreer/">
+          <span class="card__t">التقرير</span>
+          <span class="card__d">تقرير مدرسة: درجات في الحنية والصبر والهزار، وملاحظة من المدرسة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="3aqd/">
+          <span class="card__t">عقد الإيجار</span>
+          <span class="card__d">عقد إيجار قانوني: بنود ومدة وإيجار شهري وتوقيع. القلب بيتأجر مرة واحدة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="boleesa/">
+          <span class="card__t">البوليصة</span>
+          <span class="card__d">بوليصة تأمين: تغطية للزعل والشوق والوحدة، وقسط شهري بكلمة حلوة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="maktaba/">
+          <span class="card__t">كارت المكتبة</span>
+          <span class="card__d">كارت مكتبة: عضوية وكتب مستعارة من غير تاريخ إرجاع، وجدّده يبقى مدى الحياة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="kalimat/">
+          <span class="card__t">الكلمات المتقاطعة</span>
+          <span class="card__d">صفحة ألغاز في جورنال قديم: خمس كلمات من يومكم، والعمود اللي في النص بيطلع اسمه.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="sandoq/">
+          <span class="card__t">الصندوق</span>
+          <span class="card__d">صندوق خشب بقفل تلات أرقام، والأرقام مخبية في لغز مكتوب على ورقة. افتحيه تلاقي اللي جواه.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="bazl/">
+          <span class="card__t">البازل</span>
+          <span class="card__d">تسع قطع من صورة بتتبدّل مكان بعضها. لما الصورة تكمّلي، الكلام بيطلع.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="kanz/">
+          <span class="card__t">الكنز</span>
+          <span class="card__d">خريطة على ورق قديم بخمس محطات. كل علامة حكاية، ولما تجمع الخمسة الـX بتفتح على الكنز.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="kash6/">
+          <span class="card__t">الكشط</span>
+          <span class="card__d">كارت كشط بغطا فضي بيتشال بالصبع، وتحته صورة وجايزة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="taqwim/">
+          <span class="card__t">التقويم</span>
+          <span class="card__d">ورقة تقويم على الحيطة، ١٢ يوم، وكل يوم بيتفتح على سطر حصل فعلاً.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="sa3a/">
+          <span class="card__t">الساعة</span>
+          <span class="card__d">ساعة وقفت على الحيطة. حرّكي العقرب ووقّفيه على الساعة اللي بدأتوا فيها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="alghaz/">
+          <span class="card__t">الألغاز</span>
+          <span class="card__d">خمس ألغاز ورا بعض. كل حل بيكتب سطر من الرسالة ويفتح البطاقة اللي بعدها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="makinat/">
+          <span class="card__t">ماكينة الحظ</span>
+          <span class="card__d">ماكينة بكرات: كل سحبة تطلع جملة من يومكم على تذكرة، وخمس سحبات بس.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="zakera/">
+          <span class="card__t">الذاكرة</span>
+          <span class="card__d">لعبة ذاكرة بصوركم: اتناشر كارت وستة أزواج، وكل زوج بيتفتح بياخد سطر.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="jawaz/">
+          <span class="card__t">جواز السفر</span>
+          <span class="card__d">جواز سفر بصفحة بيانات وتأشيرات وأختام دخول لقلب واحد.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="roshata/">
+          <span class="card__t">الروشتة</span>
+          <span class="card__d">روشتة دكتور: تشخيص ودوا مكتوب بحب، وإعادة مفتوحة مدى الحياة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="kashf/">
+          <span class="card__t">كشف الحساب</span>
+          <span class="card__d">كشف حساب بنك: كل حرّكية بينكم مسجلة بالتاريخ، والرصيد في الآخر مفاجأة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="waseya/">
+          <span class="card__t">الوصية</span>
+          <span class="card__d">وصية بخط اليد ومختومة بالشمع، فيها كل حاجة مش هينفع تتخبى.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="lista/">
+          <span class="card__t">قائمة المشتريات</span>
+          <span class="card__d">قائمة مشتريات على ورق المطبخ: صبر وحنية وهزار وكلام قبل النوم. شطّبي عليهم وشوفي آخر سطر.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="mokhalafa/">
+          <span class="card__t">المخالفة</span>
+          <span class="card__d">مخالفة مرور: سرقة قلب من غير ترخيص، والعقوبة حب من غير مدة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="share3/">
+          <span class="card__t">الشارع</span>
+          <span class="card__d">شارع بالليل وسنادرة نور بتولّع واحدة ورا التانية، وكل سنادة ليها حكايتكم.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="balkona/">
+          <span class="card__t">البلكونة</span>
+          <span class="card__d">بلكونة وشمس بتتحرّكي بإيدك من قبل الغروب لآخر الليل، وكل نور قعدة وحكاية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="3etr/">
+          <span class="card__t">العطر</span>
+          <span class="card__d">زجاجة عطر بتلات طبقات، وكل طبقة ريحة وحكاية. دوسيي على النوتة تطلع.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="ta2s/">
+          <span class="card__t">الطقس</span>
+          <span class="card__d">نشرة جوية لعلاقتكم: خمس أيام، وكل يوم طقسه وحكايته.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="otobis/">
+          <span class="card__t">الأتوبيس</span>
+          <span class="card__d">تذكرة رحلة وخط واحد بخمس محطات، وكل محطة فيها حكاية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="keycard/">
+          <span class="card__t">كارت الغرفة</span>
+          <span class="card__d">كارت فندق بيعدّي على الباب، والباب بيفتح على أوضة فيها حكاياتكم.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="manara/">
+          <span class="card__t">المنارة</span>
+          <span class="card__d">منارة على البحر وشعاع نور بيلف على أربع اتجاهات، وكل اتجاه حكاية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="geneina/">
+          <span class="card__t">الجنينة</span>
+          <span class="card__d">مقعد في جنينة، وأربع فصول بتتغير حواليه، وكل فصل ليه حكاية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="qahwa/">
+          <span class="card__t">القهوة</span>
+          <span class="card__d">ترابيزة قهوة ومنيو: كل حاجة تطلبها بتتكتب في الحساب، والحساب عمره ما بيتدفع.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="sawt/">
+          <span class="card__t">الفويس</span>
+          <span class="card__d">رسالة صوتية بتتفتح سطر سطر، وكل سطر بيقولي حاجة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="bahr/">
+          <span class="card__t">البحر</span>
+          <span class="card__d">حاجة مكتوبة على الرمل، وانت اللي بتمسح الرمل بإيدك عشان تقراها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="talaga/">
+          <span class="card__t">باب التلاجة</span>
+          <span class="card__d">باب التلاجة بمغناطيسات وورق معلق، وكل ورقة معلقة وراها سطر.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="forsha/">
+          <span class="card__t">الكوباية</span>
+          <span class="card__d">كوباية فيها فرشاتين ومعجون على رف الحمام، وكل فرشاة ليها حكايتها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="shower/">
+          <span class="card__t">بلايليست الشاور</span>
+          <span class="card__d">بلايليست في حامل موبايل على حيطة الحمام، وخمس تراكات كل واحد اسمه لحظة مش اسم أغنية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="mafateeh/">
+          <span class="card__t">حلقة المفاتيح</span>
+          <span class="card__d">حلقة مفاتيح على الحيطة بخمس مفاتيح، وكل مفتاح بيقولي بيفتح إيه.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="shibshib/">
+          <span class="card__t">الشبشب</span>
+          <span class="card__d">شبشب مركون جنب الباب، وكل خطوة بتفتح سطر لحد ما الباب يفتح.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="dawa/">
+          <span class="card__t">رف الدوا</span>
+          <span class="card__d">دولاب دوا صغير بيتفتح، وكل علبة فيه دوا لحالة مزاجية: قرص الصبح، وكبسولة الضهر، وشراب المسا.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="tikit/">
+          <span class="card__t">تيكيت الغسيل</span>
+          <span class="card__d">تيكيت عناية جوه قميص: مقاس وتعليمات غسيل وكي، وكل رمز فيه بيقرا حاجة في العلاقة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="lockscreen/">
+          <span class="card__t">شاشة مقفولة</span>
+          <span class="card__d">موبايل مقفول بإشعارات وثلاث رسائل. اسحبي لفوق والرسايل توصل واحدة واحدة.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="meraya/">
+          <span class="card__t">المراية</span>
+          <span class="card__d">مراية مشبورة كل صباح، والكلام مكتوب تحت الشبورة. امسحيها بإيدك واقري.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="dorg/">
+          <span class="card__t">درج الكومودينو</span>
+          <span class="card__d">درج بيتسحب، وجواه خمس حاجات ملهاش لازمة — توكة وشاحن قديم وتذكرة سينما — وكل واحدة ليها حكاية.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="wasda/">
+          <span class="card__t">المخدة</span>
+          <span class="card__d">مخدة بتتقلب، وتحتها ورقتين: واحدة بتتقرا كل ليلة وواحدة بتتكتب كل صباح.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="birthday-surprise/">
+          <span class="card__t">مفاجأة عيد الميلاد</span>
+          <span class="card__d">خمس أسئلة صغيرة، وبعدها علبة هدية بتتفتح على كارت فيه صورة وجواب.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="key-to-my-heart/">
+          <span class="card__t">مفتاح قلبي</span>
+          <span class="card__d">مفتاح بيتلف ويفتح الحكاية، وبعدها حكايتنا بالتواريخ وكروت «حاجات بحبها» وجواب على ورق.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="gift-file/">
+          <span class="card__t">ملف الهدية</span>
+          <span class="card__d">ملف واحد يتبعت على واتساب، مقفول بكلمة سر بجد، وبيتفتح من غير أي تطبيق.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="neon-story/">
+          <span class="card__t">حكايتنا نيون</span>
+          <span class="card__d">عدّاد بيمشي بالثانية من يوم ما عرفتوا بعض، ولحظاتكم بإضاءة نيون.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="our-story/">
+          <span class="card__t">أنت وأنا</span>
+          <span class="card__d">أربع تابات تحت: البداية ووعودي ورسائل وصورنا، وكل حاجة في مكانها.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="moments-open-gift-01/">
+          <span class="card__t">أيامنا</span>
+          <span class="card__d">ست صور، كل واحدة باسم اليوم اللي فيها، وفي الآخر جواب صغير.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="moments-open-gift-02/">
+          <span class="card__t">الشات</span>
+          <span class="card__d">بتبدأ بشات واتساب بينكم، وأول ما تفتح الظرف بتلاقي صوركم.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="moments-open-gift-03/">
+          <span class="card__t">الجواب</span>
+          <span class="card__d">ظرف بيتفتح على جواب مكتوب، وبعده صوركم وعدّاد من يوم ما عرفتوا بعض.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="moments-open-gift-04/">
+          <span class="card__t">عالمنا الوردي</span>
+          <span class="card__d">عالم وردي بخمس تابات: وقتنا وذكرياتنا وخمس أسئلة عنكم، ورسالة في الآخر.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+      <li class="card">
+        <a class="card__a" href="moments-open-new-year/">
+          <span class="card__t">هدية رأس السنة</span>
+          <span class="card__d">عدّاد لليلة ٣١ ديسمبر، و١٢ شهر من ذكرياتكم بيتقلبوا واحد ورا التاني.</span>
+          <span class="card__go">افتحيها ←</span>
+        </a>
+      </li>
+  </ul>
+
+  <footer>
+    من عبّوده، بحب.<br>
+    الشااااااااكيت ❤️
+  </footer>
+</div>
+
+<button class="play" id="play" type="button" aria-pressed="false">
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل الموسيقى</span>
+</button>
+<audio id="au" preload="none"></audio>
+<script>
+(function(){
+  var start=new Date(2026,6,1);
+  var d=Math.floor((Date.now()-start.getTime())/86400000);
+  var el=document.getElementById('counter');
+  if(el) el.innerHTML='<b>'+d+'</b>بقالنا مع بعض · من ١ يوليو ٢٠٢٦';
+
+  var tracks=["media/audio/song-01.mp3",
+    "media/audio/song-02.mp3",
+    "media/audio/song-03.mp3",
+    "media/audio/song-04.mp3",
+    "media/audio/song-05.mp3",
+    "media/audio/song-06.mp3",
+    "media/audio/song-07.mp3",
+    "media/audio/song-08.mp3",
+    "media/audio/song-09.mp3",
+    "media/audio/song-10.mp3"];
+  var au=document.getElementById('au'), btn=document.getElementById('play'), lab=document.getElementById('plabel');
+  var i=Math.floor(Math.random()*tracks.length);
+  function load(){ au.src=tracks[i]; }
+  function play(){ load(); au.play().then(function(){btn.classList.add('on');btn.setAttribute('aria-pressed','true');lab.textContent='وقّف الموسيقى';}).catch(function(){}); }
+  btn.addEventListener('click',function(){
+    if(au.paused){ play(); } else { au.pause(); btn.classList.remove('on'); btn.setAttribute('aria-pressed','false'); lab.textContent='شغّل الموسيقى'; }
+  });
+  au.addEventListener('ended',function(){ i=(i+1)%tracks.length; play(); });
+})();
+</script>
+  <p class="closing">كل اللي هنا ليكي. ارجعي وقت ما تحبي، هتلاقيني مستني.</p>
+
+
+<style>
+#shg{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(circle at 50% 30%,#1b1410,#0a0807 70%);display:flex;align-items:center;justify-content:center;font-family:"Noto Naskh Arabic","Segoe UI",system-ui,sans-serif;direction:rtl}
+#shg.off{display:none}
+#shg .b{width:min(90vw,360px);text-align:center;padding:34px 24px 28px;border:1px solid rgba(226,196,139,.22);border-radius:22px;background:linear-gradient(180deg,rgba(226,196,139,.07),rgba(226,196,139,.015));box-shadow:0 24px 60px rgba(0,0,0,.55)}
+#shg h2{margin:0 0 6px;font-size:19px;color:#e2c48b;font-weight:600}
+#shg p.s{margin:0 0 20px;font-size:12.5px;color:rgba(255,255,255,.5)}
+#shg input{width:100%;box-sizing:border-box;background:rgba(255,255,255,.05);border:1px solid rgba(226,196,139,.28);border-radius:12px;color:#fff;padding:13px 14px;font-size:16px;text-align:center;letter-spacing:.08em;outline:none}
+#shg input:focus{border-color:#e2c48b}
+#shg button{margin-top:12px;width:100%;padding:12px;border-radius:12px;border:0;background:linear-gradient(180deg,#e8cd97,#c9a86a);color:#241a10;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+#shg .e{min-height:16px;margin:10px 0 0;font-size:12px;color:#e0907f}
+#shg.sh{animation:shgsh .4s}
+@keyframes shgsh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+</style>
+<div id="shg"><form class="b" onsubmit="return false"><h2>سرّ</h2><p class="s">اكتبي كلمة السر اللي بينّا</p><input id="shg-i" type="password" autocomplete="off" placeholder="••••••"><button id="shg-b">افتحي</button><p class="e" id="shg-e"></p></form></div>
+<script>
+(function(){function N(s){return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A').replace(/\s+/g,'').toLowerCase();}
+var K=['172026','shahd','lovee','love','\u0634\u0647\u062F'].map(N),g=document.getElementById('shg'),i=document.getElementById('shg-i'),b=document.getElementById('shg-b'),e=document.getElementById('shg-e');
+function ok(){try{return sessionStorage.getItem('shosho-ok')==='1'}catch(_){return false}}
+if(ok()){g.className='off';document.documentElement.style.overflow='';}else{document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},300);}
+function go(){var v=N(i.value);if(K.indexOf(v)>=0){try{sessionStorage.setItem('shosho-ok','1')}catch(_){}
+e.textContent='';g.className='off';document.documentElement.style.overflow='';}else{e.textContent='\u0645\u0634 \u062F\u064A.. \u062C\u0631\u0651\u0628\u064A \u062A\u0627\u0646\u064A';g.classList.add('sh');setTimeout(function(){g.classList.remove('sh')},420);i.select();}}
+b.addEventListener('click',go);i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go();}});i.addEventListener('input',function(){e.textContent=''});
+})();
+</script>
+
+</body>
+</html>
