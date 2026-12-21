@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b100e">
+<meta name="robots" content="noindex, nofollow">
+<title>متحف حكايتنا</title>
+<meta property="og:title" content="متحف حكايتنا">
+<meta property="og:description" content="أربع قاعات. تلاتة عشناهم، والرابعة لسه.">
+<meta property="og:image" content="https://abdelgawad-abdo.github.io/shosho/media/photos/memory-19.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b100e'/%3E%3Crect x='7' y='8' width='18' height='16' fill='none' stroke='%23d8b26a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../geneina/a/09ffeda8-fonts.css">
+<style>
+:root{
+  --hall:#0b100e; --hall2:#121a16; --hall3:#18211c;
+  --velvet:#6b1420; --velvet2:#8e1c2b;
+  --gold:#d8b26a; --gold2:#f0d9a4; --gold3:#8d6f2c;
+  --cream:#f3ead9; --cream2:#cfc3ad;
+  --messiri:'El Messiri','Cairo',system-ui,sans-serif;
+  --amiri:'Amiri','Noto Naskh Arabic',serif;
+  --cairo:'Cairo','Noto Naskh Arabic',system-ui,sans-serif;
+  --ruqaa:'Aref Ruqaa','El Messiri',serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--hall);color:var(--cream);font-family:var(--cairo);font-size:17px;line-height:1.95;overflow-x:hidden;
+  background-image:
+    radial-gradient(900px 620px at 50% -10%, rgba(107,20,32,.35), rgba(11,16,14,0) 62%),
+    radial-gradient(700px 500px at 88% 30%, rgba(216,178,106,.10), rgba(11,16,14,0) 60%),
+    radial-gradient(800px 700px at 6% 80%, rgba(107,20,32,.16), rgba(11,16,14,0) 62%);
+}
+img{display:block;max-width:100%}
+.wrap{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:0 22px 130px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+html.no-anim .reveal{opacity:1;transform:none}
+
+/* ------- المدخل ------- */
+.entry{text-align:center;padding:70px 0 10px}
+.entry__kicker{font-family:var(--messiri);font-size:11.5px;letter-spacing:.34em;color:var(--gold3);margin:0 0 18px}
+.entry__title{font-family:var(--ruqaa);font-size:clamp(34px,10vw,48px);line-height:1.4;margin:0;color:#f7ecd6;
+  text-shadow:0 0 40px rgba(216,178,106,.25)}
+.entry__rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0;color:var(--gold)}
+.entry__rule::before,.entry__rule::after{content:"";height:1px;width:74px;background:linear-gradient(90deg,rgba(216,178,106,0),rgba(216,178,106,.7))}
+.entry__rule::after{background:linear-gradient(270deg,rgba(216,178,106,0),rgba(216,178,106,.7))}
+.entry__lead{font-family:var(--amiri);font-size:18px;color:#c7bba6;margin:0 auto;max-width:24ch;line-height:2}
+.entry__to{font-family:var(--messiri);font-size:13px;letter-spacing:.26em;color:var(--gold2);margin:26px 0 0}
+.ticket{margin:24px auto 0;max-width:280px;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:11px 15px;border:1px dashed rgba(216,178,106,.45);border-radius:2px;background:rgba(216,178,106,.05)}
+.ticket span{font-family:var(--messiri);font-size:10.5px;letter-spacing:.16em;color:var(--gold2);white-space:nowrap}
+.ticket i{width:1px;height:14px;background:rgba(216,178,106,.35)}
+
+/* ------- قاعة ------- */
+.room{position:relative;margin:74px 0 0;padding:34px 22px 30px;border-radius:3px;
+  background:linear-gradient(180deg,rgba(24,33,28,.9),rgba(12,17,14,.9));
+  border:1px solid rgba(216,178,106,.22);
+  box-shadow:0 34px 70px -30px #000, inset 0 1px 0 rgba(216,178,106,.18);
+  overflow:hidden;
+}
+.room::before{ /* بقعة ضوء */
+  content:"";position:absolute;top:-70px;right:50%;transform:translateX(50%);
+  width:320px;height:250px;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(216,178,106,.22),rgba(216,178,106,0) 72%);
+  filter:blur(6px);
+}
+.room__no{position:absolute;top:14px;left:16px;font-family:var(--messiri);font-size:12px;letter-spacing:.24em;color:var(--gold3)}
+.room__head{position:relative;text-align:center;margin:0 0 18px}
+.room__kicker{font-family:var(--messiri);font-size:11px;letter-spacing:.3em;color:var(--gold3);margin:0 0 8px}
+.room__title{font-family:var(--messiri);font-size:26px;margin:0;color:#f6ecd8}
+.room__date{display:inline-block;margin:12px 0 0;font-family:var(--messiri);font-size:12.5px;letter-spacing:.16em;
+  color:var(--gold2);border:1px solid rgba(216,178,106,.4);border-radius:100px;padding:5px 16px}
+.room p{font-family:var(--amiri);font-size:18.5px;line-height:2.05;color:#ded3bd;margin:0 0 14px;position:relative}
+.room p:last-child{margin-bottom:0}
+.room--velvet{background:linear-gradient(180deg,rgba(107,20,32,.42),rgba(20,12,14,.92));border-color:rgba(216,178,106,.3)}
+.room--velvet p{color:#eee2cb}
+
+/* لوحة الاعتذار */
+.plaque{position:relative;margin:0 0 18px;padding:26px 20px;border-radius:2px;
+  background:linear-gradient(180deg,#e9dcbe,#d9c69c 60%,#cbb488);
+  color:#241a10;
+  box-shadow:inset 0 0 0 1px rgba(90,64,26,.35), inset 0 0 40px rgba(120,90,40,.22), 0 20px 40px -22px #000;
+}
+.plaque::before{content:"";position:absolute;inset:7px;border:1px solid rgba(90,64,26,.35);pointer-events:none}
+.plaque p{font-family:var(--amiri);font-size:18.5px;line-height:2.05;color:#241a10;margin:0 0 14px}
+.plaque p:last-child{margin:0}
+.plaque .lead{font-family:var(--ruqaa);font-size:24px;color:#3d1a12;margin:0 0 12px}
+
+/* الجدار */
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:6px}
+.exhibit{position:relative;padding:9px;border-radius:2px;
+  background:linear-gradient(150deg,#e2c689,#a5813a 45%,#f2ddaa 72%,#8d6f2c);
+  box-shadow:0 20px 36px -18px #000}
+.exhibit img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;filter:saturate(.92) contrast(1.05)}
+.exhibit--wide{grid-column:1/-1}
+.exhibit--wide img{aspect-ratio:4/3}
+.exhibit figcaption{margin-top:8px;font-family:var(--messiri);font-size:10.5px;letter-spacing:.16em;color:#3a2c14;text-align:center}
+
+/* القاعة الفاضية */
+.empty{position:relative;margin:22px auto 0;max-width:300px;padding:12px;
+  background:linear-gradient(150deg,#e2c689,#a5813a 45%,#f2ddaa 72%,#8d6f2c)}
+.empty__inner{aspect-ratio:3/4;display:grid;place-items:center;text-align:center;padding:18px;
+  background:
+    repeating-linear-gradient(45deg,rgba(11,16,14,.06) 0 8px,rgba(11,16,14,.12) 8px 16px),
+    linear-gradient(180deg,#1b241f,#0d1210);
+  border:1px dashed rgba(216,178,106,.45);
+}
+.empty__inner span{font-family:var(--messiri);font-size:14px;letter-spacing:.14em;color:#8d8271;line-height:2}
+
+/* الخاتمة */
+.end{margin:80px 0 0;text-align:center}
+.end__big{font-family:var(--ruqaa);font-size:clamp(25px,7vw,32px);line-height:1.6;color:#f7ecd6;margin:0 0 16px}
+.end__p{font-family:var(--amiri);font-size:17.5px;color:#bfb49e;margin:0 auto 30px;max-width:25ch;line-height:2}
+.counter{display:inline-flex;align-items:baseline;gap:10px;padding:15px 26px;border-radius:2px;
+  border:1px solid rgba(216,178,106,.35);background:rgba(216,178,106,.06)}
+.counter b{font-family:var(--messiri);font-size:30px;color:var(--gold2);line-height:1}
+.counter span{font-family:var(--messiri);font-size:13px;color:#a1967f}
+.sign{margin:32px 0 0;font-family:var(--ruqaa);font-size:26px;color:var(--gold2)}
+.sign small{display:block;margin-top:12px;font-family:var(--messiri);font-size:11.5px;letter-spacing:.24em;color:#7d7361}
+
+/* المشغل */
+.player{position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:15;display:inline-flex;align-items:center;gap:10px;
+  padding:10px 18px;border-radius:100px;border:1px solid rgba(216,178,106,.45);background:rgba(11,16,14,.85);backdrop-filter:blur(10px);
+  color:var(--gold2);font-family:var(--messiri);font-size:13px;cursor:pointer;box-shadow:0 12px 30px -12px #000}
+.player__bars{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
+.player__bars i{width:2.5px;background:var(--gold2);height:5px;border-radius:2px}
+.player.on .player__bars i{animation:eq .9s ease-in-out infinite}
+.player.on .player__bars i:nth-child(2){animation-delay:.15s}
+.player.on .player__bars i:nth-child(3){animation-delay:.3s}
+.player.on .player__bars i:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="entry">
+    <p class="entry__kicker">متحف صغير · دخول بلا تذاكر</p>
+    <h1 class="entry__title">متحف حكايتنا</h1>
+    <div class="entry__rule" aria-hidden="true">✦</div>
+    <p class="entry__lead">أربع قاعات. تلاتة عشناهم، والرابعة لسه مستنية.</p>
+    <p class="entry__to">لشوشو</p>
+    <div class="ticket" aria-hidden="true"><span>تذكرة دخول</span><i></i><span>لشخص واحد</span><i></i><span>صالحة للأبد</span></div>
+  </header>
+
+  <section class="room reveal">
+    <span class="room__no">قاعة ١</span>
+    <div class="room__head">
+      <p class="room__kicker">المعروض الأول</p>
+      <h2 class="room__title">أول مرة شفتك</h2>
+      <span class="room__date">بداية الجامعة</span>
+    </div>
+    <p>دكتور طلّعنا من محاضرة مش بتاعتنا. أنا طلعت منها وأنا كسبان.</p>
+  </section>
+
+  <section class="room reveal">
+    <span class="room__no">قاعة ٢</span>
+    <div class="room__head">
+      <p class="room__kicker">يوم كامل في خزانة واحدة</p>
+      <h2 class="room__title">أول خروجة</h2>
+      <span class="room__date">٨ يناير ٢٠٢٦</span>
+    </div>
+    <p>اللب الذيذ، واللودو، وحلقة الميدتيرم. مستحيل أنساها.</p>
+  </section>
+
+  <section class="room reveal">
+    <span class="room__no">قاعة ٣</span>
+    <div class="room__head">
+      <p class="room__kicker">أقرب يوم لقلبي</p>
+      <h2 class="room__title">يوم الحفلة</h2>
+      <span class="room__date">١٣ سبتمبر ٢٠٢٦</span>
+    </div>
+    <p>أنا فرحتك فيه. وده كان أحلى حاجة في اليوم كله.</p>
+  </section>
+
+  <section class="room room--velvet reveal">
+    <span class="room__no">قاعة الاعتذار</span>
+    <div class="room__head">
+      <p class="room__kicker">المعروض الأساسي</p>
+      <h2 class="room__title">أنا آسف</h2>
+    </div>
+    <div class="plaque">
+      <p class="lead">شوشو،</p>
+      <p>أنا آسف. مش عشان الكلام يخلص وخلاص، ولا عشان ترجعي تكلميني — عشان إنتي تستاهلي حد يخاف على زعلك قبل ما يكبر، مش يستنى لما يكبر ويجيب ورد.</p>
+      <p>وأنا المرة دي ما كنتش ده.</p>
+      <p>مش هقول «مقصدش»، ومش هقول «إنتي فهماني غلط». أنا عملت اللي عملته، وشايف إنه وجعك، ومش مستني منك حاجة مقابل إني أقول آسف.</p>
+    </div>
+    <p>اللي عايزة تعرفيه: إني شايفك، وشايف اللي عملته، ومش ههرب منه.</p>
+  </section>
+
+  <section class="room reveal">
+    <span class="room__no">قاعة الصور</span>
+    <div class="room__head">
+      <p class="room__kicker">من أيامنا</p>
+      <h2 class="room__title">الجدار</h2>
+    </div>
+    <div class="wall">
+      <figure class="exhibit"><img src="../media/photos/memory-19.jpg" alt="" loading="lazy" width="1080" height="1332"><figcaption>من زمان أوي</figcaption></figure>
+      <figure class="exhibit"><img src="../media/photos/memory-13.jpg" alt="" loading="lazy" width="899" height="1482"><figcaption>قهوتنا</figcaption></figure>
+      <figure class="exhibit"><img src="../media/photos/memory-18.jpg" alt="" loading="lazy" width="752" height="1304"><figcaption>إيدك في إيدي</figcaption></figure>
+      <figure class="exhibit"><img src="../media/photos/memory-23.jpg" alt="" loading="lazy" width="1500" height="1261"><figcaption>يوم حلو</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="room reveal">
+    <span class="room__no">قاعة ٤</span>
+    <div class="room__head">
+      <p class="room__kicker">لسه</p>
+      <h2 class="room__title">فاضية</h2>
+    </div>
+    <p>مش هحط فيها حاجة غير لما ترجعي.</p>
+    <div class="empty">
+      <div class="empty__inner"><span>قاعة ٤<br>تحت الإنشاء<br>بإيدك إنتي</span></div>
+    </div>
+  </section>
+
+  <section class="end">
+    <p class="end__big reveal">وأنا عايز أرجع أسمع الشاااااكيت</p>
+    <p class="end__p reveal">مش مستعجل. خدي وقتك. بس متخليش الزعل يبقى هو اللي بينا.</p>
+    <div class="counter reveal"><b id="days">—</b><span>يوم من أول يوليو</span></div>
+    <p class="sign reveal">من عبّوده<small>اللي بيحبك، والنفسه يرضيكي</small></p>
+  </section>
+</div>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل أغنيتنا</span>
+</button>
+<audio id="audio" src="../media/audio/song-10.mp3" loop preload="none"></audio>
+
+<script>
+(function(){
+  var params=new URLSearchParams(location.search);
+  if(params.has('static')) document.documentElement.classList.add('no-anim');
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -10% 0px',threshold:.06}):null;
+  [].forEach.call(document.querySelectorAll('.reveal'),function(el){ if(io) io.observe(el); else el.classList.add('in'); });
+
+  var start=Date.UTC(2026,6,1), now=new Date();
+  var today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+  var d=Math.round((today-start)/86400000);
+  document.getElementById('days').textContent=(d>0?d:0).toLocaleString('ar-EG');
+
+  var a=document.getElementById('audio'), b=document.getElementById('player'), l=document.getElementById('plabel');
+  b.addEventListener('click',function(){
+    if(a.paused){ a.volume=.85; a.play().then(function(){ b.classList.add('on'); b.setAttribute('aria-pressed','true'); l.textContent='سكّت الأغنية'; }).catch(function(){ l.textContent='دوسي تاني'; }); }
+    else { a.pause(); b.classList.remove('on'); b.setAttribute('aria-pressed','false'); l.textContent='شغّل أغنيتنا'; }
+  });
+})();
+</script>
+</body>
+</html>

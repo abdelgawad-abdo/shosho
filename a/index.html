@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0d18">
+<meta name="robots" content="noindex, nofollow">
+<title>شوشو</title>
+<meta property="og:title" content="شوشو">
+<meta property="og:description" content="في حاجة مكتوبة، ومش عايزة تستنى.">
+<meta property="og:image" content="https://abdelgawad-abdo.github.io/shosho/media/photos/memory-11.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0d18'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23c9a227' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23c9a227'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../geneina/a/09ffeda8-fonts.css">
+<style>
+:root{
+  --night:#080b14; --night2:#0f1424; --night3:#161d33;
+  --gold:#c9a227; --gold2:#e7cd85; --gold3:#8d6f1c;
+  --paper:#f6eedb; --paper2:#efe3c8; --ink:#2a2118; --ink2:#5a4a35;
+  --wine:#6d1a26;
+  --cairo:'Cairo','Noto Naskh Arabic',system-ui,sans-serif;
+  --messiri:'El Messiri','Cairo',system-ui,sans-serif;
+  --ruqaa:'Aref Ruqaa','El Messiri',serif;
+  --amiri:'Amiri','Noto Naskh Arabic',serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--night); color:var(--paper); font-family:var(--cairo);
+  font-size:17px; line-height:1.95; overflow-x:hidden;
+  background-image:
+    radial-gradient(1100px 620px at 78% -8%, #1d2747 0%, rgba(29,39,71,0) 62%),
+    radial-gradient(760px 520px at 12% 12%, #241a2e 0%, rgba(36,26,46,0) 60%),
+    radial-gradient(900px 700px at 50% 108%, #10182c 0%, rgba(16,24,44,0) 66%);
+}
+body.locked{overflow:hidden;height:100dvh}
+a{color:var(--gold2)}
+img{display:block;max-width:100%}
+
+/* ---------- نجوم وغبار ذهبي ---------- */
+.stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--gold2);opacity:.5;
+  box-shadow:0 0 6px 1px rgba(231,205,133,.45);animation:tw 6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.18;transform:scale(.7)}50%{opacity:.85;transform:scale(1.15)}}
+
+/* ---------- الغلاف ---------- */
+.cover{
+  position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:0;padding:32px 26px;
+  background:
+    radial-gradient(720px 520px at 50% 34%, #1b2440 0%, rgba(8,11,20,.2) 55%, rgba(8,11,20,.96) 100%),
+    linear-gradient(180deg,#0b0f1b 0%,#070a12 100%);
+  transition:opacity .9s ease, visibility .9s ease;
+}
+.cover.gone{opacity:0;visibility:hidden}
+.cover::before{content:"";position:absolute;inset:16px;border:1px solid rgba(201,162,39,.22);border-radius:2px;pointer-events:none}
+.cover::after{content:"";position:absolute;inset:23px;border:1px solid rgba(201,162,39,.09);border-radius:1px;pointer-events:none}
+.cover__kicker{font-family:var(--messiri);font-size:13px;letter-spacing:.32em;color:var(--gold3);margin:0 0 18px}
+.cover__name{
+  font-family:var(--ruqaa);font-size:clamp(56px,19vw,92px);line-height:1.15;margin:0;
+  color:#f7e9c6;
+  text-shadow:0 0 34px rgba(201,162,39,.35), 0 2px 0 rgba(0,0,0,.5);
+}
+.cover__lead{font-family:var(--amiri);font-size:17.5px;color:#cbbd9c;margin:20px 0 0;text-align:center;max-width:20ch;line-height:1.85}
+.seal{
+  margin-top:44px;width:126px;height:126px;border:0;background:transparent;cursor:pointer;
+  position:relative;display:grid;place-items:center;padding:0;
+}
+.seal svg{width:126px;height:126px;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55))}
+.seal__txt{
+  position:absolute;inset:0;display:grid;place-items:center;font-family:var(--messiri);
+  font-size:15px;color:#f2e2bb;letter-spacing:.05em;pointer-events:none;
+}
+.seal:active{transform:scale(.96)}
+.seal::after{
+  content:"";position:absolute;inset:-18px;border-radius:50%;
+  border:1px solid rgba(201,162,39,.28);animation:pulse 3.4s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(.9);opacity:.9}70%{transform:scale(1.18);opacity:0}100%{opacity:0}}
+.cover__hint{margin-top:26px;font-size:12.5px;color:#8b7f66;letter-spacing:.18em}
+
+/* ---------- الحاوية ---------- */
+.page{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:0 22px 120px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+html.no-anim .reveal{opacity:1;transform:none}
+
+/* ---------- الورقة ---------- */
+.letter{
+  position:relative;margin:26px 0 0;padding:34px 26px 30px;border-radius:6px;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0) 30%),
+    radial-gradient(120% 80% at 50% 0%, #fbf5e7 0%, var(--paper) 45%, var(--paper2) 100%);
+  color:var(--ink);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.75), 0 0 0 1px rgba(201,162,39,.35), inset 0 0 60px rgba(150,120,60,.14);
+}
+.letter::before{
+  content:"";position:absolute;inset:9px;border:1px solid rgba(140,110,40,.28);border-radius:3px;pointer-events:none;
+}
+.letter__head{font-family:var(--ruqaa);font-size:34px;line-height:1.3;margin:0 0 6px;color:#3a2a15;text-align:center}
+.letter__rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 22px;color:var(--gold3)}
+.letter__rule::before,.letter__rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(141,111,28,0),rgba(141,111,28,.6))}
+.letter__rule::after{background:linear-gradient(270deg,rgba(141,111,28,0),rgba(141,111,28,.6))}
+.letter p{font-family:var(--amiri);font-size:19px;line-height:2.05;margin:0 0 18px;color:#3a2f22}
+.letter p:last-child{margin-bottom:0}
+.letter .big{font-size:20.5px;color:#2a2118}
+.letter em{font-style:normal;color:var(--wine)}
+
+/* ---------- عنوان قسم ---------- */
+.sec{margin:78px 0 0}
+.sec__kicker{font-family:var(--messiri);font-size:12.5px;letter-spacing:.3em;color:var(--gold3);text-align:center;margin:0 0 12px}
+.sec__title{font-family:var(--messiri);font-size:27px;text-align:center;margin:0 0 8px;color:#f3e6c4}
+.sec__sub{font-family:var(--amiri);text-align:center;color:#a99b7d;margin:0 auto 26px;max-width:26ch;font-size:16.5px;line-height:1.9}
+
+/* ---------- المشطوب ---------- */
+.cross{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cross li{
+  position:relative;font-family:var(--messiri);font-size:20px;color:#8f846c;
+  padding:12px 18px;border:1px dashed rgba(201,162,39,.22);border-radius:4px;
+}
+.cross li span{position:relative;display:inline-block}
+.cross li span::after{
+  content:"";position:absolute;right:-4px;left:-4px;top:52%;height:2px;background:var(--wine);
+  transform:scaleX(0);transform-origin:right;transition:transform .7s ease .2s;
+}
+.cross li:nth-child(1) span::after{transition-delay:.25s}
+.cross li:nth-child(2) span::after{transition-delay:.6s}
+.cross li:nth-child(3) span::after{transition-delay:.95s}
+.reveal.in .cross li span::after,.cross li.in span::after{transform:scaleX(1)}
+html.no-anim .cross li span::after{transform:scaleX(1)}
+.cross__after{font-family:var(--amiri);text-align:center;font-size:18px;color:#d9c9a6;margin:24px 0 0}
+
+/* ---------- الذكريات ---------- */
+.mem{list-style:none;margin:0;padding:0;position:relative}
+.mem::before{content:"";position:absolute;top:10px;bottom:10px;right:11px;width:1px;background:linear-gradient(180deg,rgba(201,162,39,.05),rgba(201,162,39,.5),rgba(201,162,39,.05))}
+.mem li{position:relative;padding:0 40px 30px 0}
+.mem li::before{
+  content:"";position:absolute;right:6px;top:11px;width:11px;height:11px;border-radius:50%;
+  background:var(--night);border:1.5px solid var(--gold);box-shadow:0 0 12px rgba(201,162,39,.6);
+}
+.mem__date{font-family:var(--messiri);font-size:13.5px;letter-spacing:.14em;color:var(--gold2);margin:0 0 6px}
+.mem__txt{font-family:var(--amiri);font-size:18px;line-height:1.95;color:#ded0b2;margin:0}
+
+/* ---------- الصور ---------- */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0}
+.frame{
+  position:relative;padding:8px;border-radius:3px;
+  background:linear-gradient(145deg,#d9b866,#8d6f1c 45%,#f0dda2 70%,#a5842a);
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.8);
+}
+.frame img{width:100%;height:100%;object-fit:cover;border-radius:1px;filter:saturate(.96) contrast(1.03)}
+.frame--a{grid-row:span 2;aspect-ratio:3/4.6}
+.frame--b{aspect-ratio:1/1}
+.frame--c{aspect-ratio:1/1}
+.frame--d{grid-column:1/-1;aspect-ratio:4/3}
+.frame figcaption{
+  position:absolute;bottom:-26px;right:0;left:0;text-align:center;font-family:var(--messiri);
+  font-size:12px;color:#8c8069;letter-spacing:.1em;
+}
+.gal{padding-bottom:22px}
+
+/* ---------- الوعود ---------- */
+.vows{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.vow{
+  display:flex;gap:14px;align-items:flex-start;padding:20px 18px;border-radius:4px;
+  background:linear-gradient(135deg,rgba(201,162,39,.09),rgba(201,162,39,.02));
+  border:1px solid rgba(201,162,39,.22);
+}
+.vow b{
+  flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--messiri);font-size:15px;color:#0b0f1b;background:linear-gradient(150deg,var(--gold2),var(--gold));
+}
+.vow p{margin:0;font-family:var(--amiri);font-size:17.5px;line-height:1.9;color:#e3d5b6}
+
+/* ---------- الخاتمة ---------- */
+.end{margin:90px 0 0;text-align:center}
+.end__big{font-family:var(--ruqaa);font-size:clamp(26px,7.4vw,34px);line-height:1.6;color:#f7e9c6;margin:0 0 18px}
+.end__p{font-family:var(--amiri);font-size:18px;color:#bfb096;margin:0 auto 30px;max-width:24ch;line-height:1.95}
+.counter{
+  display:inline-flex;align-items:baseline;gap:10px;padding:16px 26px;border-radius:100px;
+  border:1px solid rgba(201,162,39,.3);background:rgba(201,162,39,.06);
+}
+.counter b{font-family:var(--messiri);font-size:30px;color:var(--gold2);line-height:1}
+.counter span{font-family:var(--messiri);font-size:14px;color:#a2957a}
+.sign{margin:34px 0 0;font-family:var(--ruqaa);font-size:26px;color:var(--gold2)}
+.sign small{display:block;font-family:var(--messiri);font-size:12px;letter-spacing:.24em;color:#7d735f;margin-top:12px}
+
+/* ---------- المشغل ---------- */
+.player{
+  position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:15;
+  display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:100px;
+  border:1px solid rgba(201,162,39,.35);background:rgba(10,13,24,.82);backdrop-filter:blur(10px);
+  color:var(--gold2);font-family:var(--messiri);font-size:13.5px;cursor:pointer;
+  box-shadow:0 12px 30px -10px rgba(0,0,0,.9);
+}
+.player__bars{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
+.player__bars i{width:2.5px;background:var(--gold2);height:5px;border-radius:2px;transition:height .2s}
+.player.on .player__bars i{animation:eq .9s ease-in-out infinite}
+.player.on .player__bars i:nth-child(2){animation-delay:.15s}
+.player.on .player__bars i:nth-child(3){animation-delay:.3s}
+.player.on .player__bars i:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+
+<div class="stars" aria-hidden="true">
+  <i style="top:12%;right:14%;animation-delay:.2s"></i><i style="top:22%;right:38%;animation-delay:1.4s"></i>
+  <i style="top:8%;right:62%;animation-delay:2.6s"></i><i style="top:34%;right:80%;animation-delay:.9s"></i>
+  <i style="top:46%;right:22%;animation-delay:3.1s"></i><i style="top:58%;right:68%;animation-delay:1.9s"></i>
+  <i style="top:70%;right:34%;animation-delay:2.2s"></i><i style="top:80%;right:86%;animation-delay:.5s"></i>
+  <i style="top:88%;right:52%;animation-delay:3.6s"></i><i style="top:64%;right:8%;animation-delay:1.1s"></i>
+</div>
+
+<div class="cover" id="cover">
+  <p class="cover__kicker">من عبّوده · لشوشو</p>
+  <h1 class="cover__name">شوشو،</h1>
+  <p class="cover__lead">في حاجة مكتوبة، ومش عايزة تستنى لبكرة.</p>
+  <button class="seal" id="seal" type="button" aria-label="افتحي الرسالة">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <radialGradient id="wax" cx="38%" cy="30%" r="78%">
+          <stop offset="0" stop-color="#a5283a"/><stop offset="55%" stop-color="#7a1826"/><stop offset="100%" stop-color="#4d0d17"/>
+        </radialGradient>
+      </defs>
+      <circle cx="60" cy="60" r="46" fill="url(#wax)"/>
+      <circle cx="60" cy="60" r="46" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1.2"/>
+      <circle cx="60" cy="60" r="37" fill="none" stroke="rgba(255,235,200,.32)" stroke-width="1" stroke-dasharray="2 4"/>
+      <text x="60" y="72" text-anchor="middle" font-family="serif" font-size="34" fill="rgba(255,235,205,.9)">ع</text>
+    </svg>
+    <span class="seal__txt" style="align-content:end;padding-bottom:6px"></span>
+  </button>
+  <p class="cover__hint">دوسي على الختم</p>
+</div>
+
+<main class="page">
+
+  <section class="letter reveal">
+    <h2 class="letter__head">أنا آسف</h2>
+    <div class="letter__rule" aria-hidden="true">✦</div>
+    <p class="big">آسف بجد. مش عشان الكلام يخلص وخلاص، ولا عشان أرجع وأنا مرتاح — عشان إنتي تستاهلي حد يخاف على زعلك قبل ما يكبر، مش يستنى لما يكبر ويجيب ورد.</p>
+    <p>وأنا المرة دي ما كنتش ده.</p>
+    <p>مش هطلب منك تفهميني، ولا هقعد أشرح لك. اللي محتاج تعرفيه حاجة واحدة: إني شايف اللي عملته، وشايف إنه وجعك، ومش مستني منك حاجة مقابل إني أقول <em>آسف</em>.</p>
+  </section>
+
+  <section class="sec reveal">
+    <p class="sec__kicker">حاجات</p>
+    <h2 class="sec__title">مش هقولها</h2>
+    <ul class="cross">
+      <li><span>مقصدش</span></li>
+      <li><span>إنتي فهماني غلط</span></li>
+      <li><span>أنا بس كنت...</span></li>
+    </ul>
+    <p class="cross__after">ولا واحدة من دول. أنا عملت اللي عملته، وأنا آسف عليه.</p>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">وأنا فاكر</p>
+    <h2 class="sec__title">حكايتنا مش من النهاردة</h2>
+    <p class="sec__sub">ده اللي بيخلّي الزعل تقيل عليّا.</p>
+    <ul class="mem">
+      <li class="reveal">
+        <p class="mem__date">١ يوليو ٢٠٢٦</p>
+        <p class="mem__txt">اليوم اللي بقى ليه رقم عندنا. من يومها وأنا عندي تاريخ بحتفل بيه، مش بس بفتكره.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">أول مرة شفتك</p>
+        <p class="mem__txt">دكتور طلّعنا من محاضرة مش بتاعتنا. أنا طلعت منها وأنا كسبان.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">٨ يناير ٢٠٢٦</p>
+        <p class="mem__txt">اللب الذيذ، واللودو، وحلقة الميدتيرم. مستحيل أنساها.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">١٣ سبتمبر ٢٠٢٦</p>
+        <p class="mem__txt">يوم الحفلة. أنا فرحتك فيه، وده كان أحلى حاجة في اليوم كله.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">من أيامنا</p>
+    <h2 class="sec__title">صور صغيرة، حكايات كبيرة</h2>
+    <div class="gal">
+      <figure class="frame frame--a reveal">
+        <img src="../media/photos/memory-11.jpg" alt="" loading="lazy" width="719" height="1280">
+      </figure>
+      <figure class="frame frame--b reveal">
+        <img src="../media/photos/memory-38.jpg" alt="" loading="lazy" width="750" height="1291">
+      </figure>
+      <figure class="frame frame--c reveal">
+        <img src="../media/photos/memory-23.jpg" alt="" loading="lazy" width="1500" height="1261">
+      </figure>
+      <figure class="frame frame--d reveal">
+        <img src="../media/photos/memory-36.jpg" alt="" loading="lazy" width="752" height="1334">
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">وأوعدك</p>
+    <h2 class="sec__title">مش كلام، أربع حاجات</h2>
+    <ul class="vows">
+      <li class="vow reveal"><b>١</b><p>لو زعلانة، هسمعك للآخر. من غير ما أقطّع كلامك ولا أرد قبل ما تخلصي.</p></li>
+      <li class="vow reveal"><b>٢</b><p>لو غلطت، هقول غلطت. من غير «بس إنتي كمان».</p></li>
+      <li class="vow reveal"><b>٣</b><p>مش هسيب الزعل يبات لوحده تاني.</p></li>
+      <li class="vow reveal"><b>٤</b><p>ومش هطلب منك تنسي بسرعة. اللي أنا عايزه إنك متشيلهوش لوحدك.</p></li>
+    </ul>
+  </section>
+
+  <section class="end reveal">
+    <p class="end__big">وأنا عايز أرجع أسمع الشاااااكيت</p>
+    <p class="end__p">مش مستعجل. خدي وقتك. بس متخليش الزعل يبقى هو اللي بينا.</p>
+    <div class="counter"><b id="days">—</b><span>يوم من أول يوليو</span></div>
+    <p class="sign">من عبّوده<small>اللي بيحبك، والنفسه يرضيكي</small></p>
+  </section>
+</main>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل أغنيتنا</span>
+</button>
+<audio id="audio" src="../media/audio/song-10.mp3" loop preload="none"></audio>
+
+<script>
+(function(){
+  var cover=document.getElementById('cover'), seal=document.getElementById('seal');
+  var params=new URLSearchParams(location.search);
+  if(params.has('static')){document.documentElement.classList.add('no-anim');}
+  seal.addEventListener('click',function(){
+    cover.classList.add('gone');
+    document.body.classList.remove('locked');
+    setTimeout(function(){cover.style.display='none';},900);
+    setTimeout(revealAll,60);
+  });
+  if(params.has('static')){cover.style.display='none';document.body.classList.remove('locked');}
+
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{rootMargin:'0px 0px -12% 0px',threshold:.08}):null;
+  function bind(){ [].forEach.call(document.querySelectorAll('.reveal'),function(el){ if(io) io.observe(el); else el.classList.add('in'); }); }
+  function revealAll(){ [].forEach.call(document.querySelectorAll('.reveal'),function(el){ el.classList.add('in'); }); }
+  bind();
+
+  // العدّاد
+  var start=Date.UTC(2026,6,1);
+  var now=new Date();
+  var today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+  var d=Math.round((today-start)/86400000);
+  document.getElementById('days').textContent=(d>0?d:0).toLocaleString('ar-EG');
+
+  // الأغنية
+  var a=document.getElementById('audio'), b=document.getElementById('player'), l=document.getElementById('plabel');
+  b.addEventListener('click',function(){
+    if(a.paused){ a.volume=.85; a.play().then(function(){ b.classList.add('on'); b.setAttribute('aria-pressed','true'); l.textContent='سكّت الأغنية'; }).catch(function(){ l.textContent='دوسي تاني'; }); }
+    else { a.pause(); b.classList.remove('on'); b.setAttribute('aria-pressed','false'); l.textContent='شغّل أغنيتنا'; }
+  });
+})();
+</script>
+</body>
+</html>
