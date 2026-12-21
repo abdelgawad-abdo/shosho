@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07070f">
+<meta name="robots" content="noindex, nofollow">
+<title>لشوشو</title>
+<meta property="og:title" content="لشوشو">
+<meta property="og:description" content="الباب مقفول بكلمة إنتي بس تعرفيها.">
+<meta property="og:image" content="https://abdelgawad-abdo.github.io/shosho/media/photos/memory-11.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307070f'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23d9b26a' stroke-width='2'/%3E%3Ccircle cx='16' cy='13' r='2.6' fill='%23ff3d7f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../geneina/a/09ffeda8-fonts.css">
+<style>
+:root{
+  --ink:#f6f0e6; --dim:#a89bb2;
+  --gold:#d9b26a; --gold2:#f2dca6; --gold3:#8d6f2c;
+  --pink:#ff3d7f; --cyan:#35e6ff; --violet:#a06bff; --lime:#9dff7a;
+  --paper:#f7efdc; --paper2:#eee0c4; --paperink:#2b2118;
+  --bg:#07070f;
+  --ruqaa:'Aref Ruqaa','El Messiri',serif;
+  --messiri:'El Messiri','Cairo',system-ui,sans-serif;
+  --amiri:'Amiri','Noto Naskh Arabic',serif;
+  --cairo:'Cairo','Noto Naskh Arabic',system-ui,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink); font-family:var(--cairo); font-size:17px; line-height:1.95;
+  overflow-x:hidden;
+  background-image:
+    radial-gradient(900px 620px at 84% -6%, rgba(160,107,255,.22), rgba(7,7,15,0) 62%),
+    radial-gradient(760px 560px at 6% 18%, rgba(53,230,255,.12), rgba(7,7,15,0) 60%),
+    radial-gradient(900px 720px at 50% 52%, rgba(255,61,127,.10), rgba(7,7,15,0) 62%),
+    radial-gradient(820px 700px at 50% 106%, rgba(217,178,106,.14), rgba(7,7,15,0) 62%);
+}
+body.locked{overflow:hidden;height:100dvh}
+img{display:block;max-width:100%}
+.wrap{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:0 20px 132px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+html.no-anim .reveal{opacity:1;transform:none}
+
+/* ====================== الباب ====================== */
+.gate{
+  position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:26px;
+  background:
+    radial-gradient(700px 520px at 50% 34%, #171326 0%, rgba(7,7,15,.35) 58%, rgba(7,7,15,.97) 100%),
+    linear-gradient(180deg,#0a0912,#06060c);
+  transition:opacity .9s ease, visibility .9s ease;
+}
+.gate.gone{opacity:0;visibility:hidden}
+.gate__inner{width:100%;max-width:380px;text-align:center;position:relative;z-index:2}
+.gate__kicker{font-family:var(--messiri);font-size:11.5px;letter-spacing:.3em;color:var(--gold3);margin:0 0 6px}
+.gate__title{font-family:var(--ruqaa);font-size:clamp(26px,7.6vw,34px);line-height:1.5;margin:0 0 26px;color:#f7e9c6;
+  text-shadow:0 0 34px rgba(217,178,106,.28)}
+/* الباب */
+.door{position:relative;width:150px;height:212px;margin:0 auto 26px;perspective:900px}
+.door__frame{position:absolute;inset:0;border-radius:76px 76px 4px 4px;
+  border:2px solid rgba(217,178,106,.55);
+  box-shadow:0 0 0 6px rgba(217,178,106,.07), 0 0 44px -6px rgba(255,61,127,.55), inset 0 0 40px rgba(0,0,0,.8);
+  overflow:hidden;background:#0b0a13}
+.door__leaf{position:absolute;inset:6px;border-radius:70px 70px 2px 2px;transform-origin:right center;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 18px),
+    linear-gradient(160deg,#1b1524,#0d0b14 60%,#171022);
+  border:1px solid rgba(217,178,106,.35);
+  transition:transform 1.1s cubic-bezier(.6,.05,.3,1);
+  display:grid;place-items:center;
+}
+.door__leaf::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,178,106,.28);border-radius:56px 56px 2px 2px}
+.door__glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 62%, rgba(255,61,127,.55), rgba(255,61,127,0) 62%);opacity:.85;animation:breathe 3.6s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:.95}}
+.door__hole{position:relative;width:14px;height:14px;border-radius:50%;background:#05050a;border:2px solid var(--gold);
+  box-shadow:0 0 14px rgba(217,178,106,.9)}
+.door__hole::after{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:5px;height:12px;
+  background:var(--gold);border-radius:0 0 3px 3px;opacity:.8}
+.gate.open .door__leaf{transform:rotateY(-108deg)}
+.gate.open .door__glow{opacity:0}
+/* خانة الكلمة */
+.field{display:flex;gap:8px;align-items:stretch;margin:0 auto;max-width:330px}
+.field input{
+  flex:1;min-width:0;padding:14px 16px;border-radius:100px;border:1px solid rgba(217,178,106,.4);
+  background:rgba(255,255,255,.04);color:#fff;font-family:var(--messiri);font-size:16px;text-align:center;
+  outline:none;transition:border-color .2s, box-shadow .2s;
+}
+.field input::placeholder{color:#6f6680}
+.field input:focus{border-color:var(--pink);box-shadow:0 0 0 3px rgba(255,61,127,.14)}
+.field button{
+  flex:0 0 auto;padding:0 20px;border-radius:100px;border:0;cursor:pointer;
+  font-family:var(--messiri);font-size:15px;color:#160a10;
+  background:linear-gradient(150deg,var(--gold2),var(--gold));
+  box-shadow:0 10px 24px -10px rgba(217,178,106,.9);
+}
+.field button:active{transform:scale(.97)}
+.gate__hint{margin:16px 0 0;font-family:var(--amiri);font-size:15px;color:#b9aecb;min-height:24px;line-height:1.9}
+.gate__err{color:#ff8098}
+.shake{animation:shake .45s}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
+
+/* ====================== الهيرو ====================== */
+.hero{position:relative;text-align:center;padding:64px 0 10px}
+.hero__to{font-family:var(--messiri);font-size:12px;letter-spacing:.32em;color:var(--gold3);margin:0 0 16px}
+.hero__name{font-family:var(--ruqaa);font-size:clamp(52px,17vw,84px);line-height:1.15;margin:0;color:#f9edcb;
+  text-shadow:0 0 40px rgba(217,178,106,.3),0 2px 0 rgba(0,0,0,.45)}
+.hero__sorry{
+  font-family:var(--messiri);font-weight:700;font-size:clamp(58px,20vw,96px);line-height:1;margin:6px 0 0;color:#fff;
+  text-shadow:0 0 5px #fff,0 0 14px var(--pink),0 0 34px var(--pink),0 0 74px rgba(255,61,127,.7);
+  animation:flick 8s infinite;
+}
+@keyframes flick{0%,16%,18%,20%,52%,54%,100%{opacity:1}17%,19%,53%{opacity:.58}}
+.hero__lead{font-family:var(--amiri);font-size:18px;color:#cfc3da;margin:16px auto 0;max-width:22ch;line-height:1.95}
+.hero__orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px 0 0;color:var(--gold);font-size:12px;letter-spacing:.3em}
+.hero__orn::before,.hero__orn::after{content:"";height:1px;width:64px;background:linear-gradient(90deg,rgba(217,178,106,0),rgba(217,178,106,.7))}
+.hero__orn::after{background:linear-gradient(270deg,rgba(217,178,106,0),rgba(217,178,106,.7))}
+
+/* ====================== أقسام ====================== */
+.sec{margin:76px 0 0}
+.sec__kicker{font-family:var(--messiri);font-size:11.5px;letter-spacing:.3em;text-align:center;margin:0 0 10px;color:var(--violet);
+  text-shadow:0 0 14px rgba(160,107,255,.7)}
+.sec__title{font-family:var(--messiri);font-size:27px;text-align:center;margin:0 0 8px;color:#fff;text-shadow:0 0 22px rgba(255,255,255,.18)}
+.sec__sub{font-family:var(--amiri);text-align:center;color:#a99bb8;margin:0 auto 26px;max-width:26ch;font-size:16.5px;line-height:1.9}
+
+/* الورقة */
+.letter{
+  position:relative;margin:34px 0 0;padding:32px 24px 28px;border-radius:5px;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 26%),
+    radial-gradient(120% 80% at 50% 0%, #fcf7ea 0%, var(--paper) 46%, var(--paper2) 100%);
+  color:var(--paperink);
+  box-shadow:0 34px 64px -26px rgba(0,0,0,.85), 0 0 0 1px rgba(217,178,106,.4), inset 0 0 60px rgba(150,120,60,.13);
+}
+.letter::before{content:"";position:absolute;inset:9px;border:1px solid rgba(140,110,40,.26);border-radius:3px;pointer-events:none}
+.letter__head{font-family:var(--ruqaa);font-size:32px;line-height:1.3;margin:0 0 4px;color:#3a2a15;text-align:center}
+.letter__rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px 0 20px;color:var(--gold3)}
+.letter__rule::before,.letter__rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(141,111,28,0),rgba(141,111,28,.6))}
+.letter__rule::after{background:linear-gradient(270deg,rgba(141,111,28,0),rgba(141,111,28,.6))}
+.letter p{font-family:var(--amiri);font-size:18.5px;line-height:2.05;margin:0 0 16px;color:#3a2f22}
+.letter p:last-child{margin:0}
+.letter em{font-style:normal;color:#6d1a26}
+
+/* المشطوب */
+.cross{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cross li{position:relative;font-family:var(--messiri);font-size:20px;color:#8f84a0;
+  padding:12px 18px;border:1px dashed rgba(217,178,106,.24);border-radius:4px;background:rgba(255,255,255,.015)}
+.cross li span{position:relative;display:inline-block}
+.cross li span::after{content:"";position:absolute;right:-4px;left:-4px;top:52%;height:2px;background:var(--pink);
+  box-shadow:0 0 12px rgba(255,61,127,.8);transform:scaleX(0);transform-origin:right;transition:transform .7s ease .15s}
+.cross li:nth-child(2) span::after{transition-delay:.5s}
+.cross li:nth-child(3) span::after{transition-delay:.85s}
+.reveal.in .cross li span::after,.cross li.in span::after{transform:scaleX(1)}
+html.no-anim .cross li span::after{transform:scaleX(1)}
+.cross__after{font-family:var(--amiri);text-align:center;font-size:18px;color:#dccfb4;margin:24px 0 0;line-height:1.95}
+
+/* الذكريات */
+.mem{list-style:none;margin:0;padding:0;position:relative}
+.mem::before{content:"";position:absolute;top:12px;bottom:12px;right:11px;width:1px;
+  background:linear-gradient(180deg,rgba(53,230,255,.05),rgba(53,230,255,.6),rgba(255,61,127,.6),rgba(255,61,127,.05))}
+.mem li{position:relative;padding:0 40px 30px 0}
+.mem li::before{content:"";position:absolute;right:5px;top:11px;width:13px;height:13px;border-radius:50%;
+  background:#0a0913;border:2px solid var(--cyan);box-shadow:0 0 16px rgba(53,230,255,.85)}
+.mem li:nth-child(2)::before{border-color:var(--pink);box-shadow:0 0 16px rgba(255,61,127,.85)}
+.mem li:nth-child(3)::before{border-color:var(--gold);box-shadow:0 0 16px rgba(217,178,106,.85)}
+.mem li:nth-child(4)::before{border-color:var(--violet);box-shadow:0 0 16px rgba(160,107,255,.85)}
+.mem__date{font-family:var(--messiri);font-size:13.5px;letter-spacing:.14em;color:var(--gold2);margin:0 0 6px}
+.mem__txt{font-family:var(--amiri);font-size:18px;line-height:1.95;color:#ded2bd;margin:0}
+
+/* الصور */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-bottom:4px}
+.frame{position:relative;padding:7px;border-radius:3px;
+  background:linear-gradient(145deg,#e2c689,#a5813a 45%,#f2ddaa 70%,#8d6f2c);
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.9), 0 0 24px -12px var(--pink)}
+.frame img{width:100%;height:100%;object-fit:cover;border-radius:1px}
+.frame--tall{grid-row:span 2;aspect-ratio:3/4.7}
+.frame--sq{aspect-ratio:1/1}
+.frame--wide{grid-column:1/-1;aspect-ratio:4/3}
+
+/* الوعود النيون */
+.vows{display:grid;gap:18px}
+.vow{position:relative;padding:22px 18px;border-radius:14px;text-align:center;background:rgba(255,255,255,.028);
+  border:1.5px solid currentColor;box-shadow:0 0 18px -3px currentColor, inset 0 0 26px -14px currentColor}
+.vow b{display:block;font-family:var(--messiri);font-size:clamp(19px,5.2vw,23px);color:#fff;line-height:1.6;
+  text-shadow:0 0 10px currentColor,0 0 26px currentColor}
+.vow small{display:block;margin-top:9px;font-family:var(--amiri);font-size:15px;color:#c2b8d0;line-height:1.85}
+.vow::after{content:"";position:absolute;inset:6px;border-radius:10px;border:1px solid currentColor;opacity:.16;pointer-events:none}
+.vow.c1{color:var(--pink)} .vow.c2{color:var(--cyan)} .vow.c3{color:var(--gold)} .vow.c4{color:var(--violet)}
+
+/* القاعة الفاضية */
+.room{margin:34px 0 0;padding:30px 20px 26px;border-radius:4px;text-align:center;
+  background:linear-gradient(180deg,rgba(28,22,34,.9),rgba(9,8,14,.94));
+  border:1px solid rgba(217,178,106,.26);box-shadow:0 34px 70px -30px #000, inset 0 1px 0 rgba(217,178,106,.16)}
+.room__no{font-family:var(--messiri);font-size:11px;letter-spacing:.3em;color:var(--gold3);margin:0 0 8px}
+.room__title{font-family:var(--ruqaa);font-size:30px;margin:0 0 12px;color:#f7ecd6}
+.room__p{font-family:var(--amiri);font-size:17.5px;color:#cfc2d6;margin:0 auto 22px;max-width:24ch;line-height:1.95}
+.emptyframe{position:relative;max-width:270px;margin:0 auto;padding:11px;
+  background:linear-gradient(150deg,#e2c689,#a5813a 45%,#f2ddaa 72%,#8d6f2c);
+  box-shadow:0 22px 40px -20px #000}
+.emptyframe__inner{position:relative;aspect-ratio:3/4;overflow:hidden;background:
+    repeating-linear-gradient(45deg,rgba(217,178,106,.05) 0 9px,rgba(217,178,106,.1) 9px 18px),
+    linear-gradient(180deg,#15111c,#0a0810);
+  border:1px dashed rgba(217,178,106,.45);display:grid;place-items:center;padding:18px}
+.emptyframe__txt{font-family:var(--messiri);font-size:13px;letter-spacing:.14em;color:#8b8098;line-height:2.1;transition:opacity .5s}
+.emptyframe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease}
+.emptyframe.filled img{opacity:1}
+.emptyframe.filled .emptyframe__txt{opacity:0}
+.emptyframe.filled .emptyframe__inner{border-style:solid;border-color:rgba(217,178,106,.6)}
+.accept{margin:22px 0 0;padding:13px 26px;border-radius:100px;border:1px solid rgba(255,61,127,.5);cursor:pointer;
+  background:rgba(255,61,127,.08);color:#ffd9e4;font-family:var(--messiri);font-size:15px;
+  box-shadow:0 0 26px -8px rgba(255,61,127,.9)}
+.accept:active{transform:scale(.97)}
+.accept.done{border-color:rgba(157,255,122,.5);color:#dfffd4;background:rgba(157,255,122,.08);box-shadow:0 0 26px -8px rgba(157,255,122,.8)}
+.room__after{margin:16px 0 0;font-family:var(--amiri);font-size:16px;color:#a99bb8;min-height:22px}
+.heart{position:absolute;font-size:16px;pointer-events:none;animation:fly 1.5s ease-out forwards;color:var(--pink)}
+@keyframes fly{0%{opacity:1;transform:translateY(0) scale(.6)}100%{opacity:0;transform:translateY(-90px) scale(1.25)}}
+
+/* الخاتمة */
+.end{margin:86px 0 0;text-align:center}
+.end__big{font-family:var(--ruqaa);font-size:clamp(25px,7.2vw,33px);line-height:1.6;color:#f7e9c6;margin:0 0 16px}
+.end__p{font-family:var(--amiri);font-size:17.5px;color:#bfb2c9;margin:0 auto 28px;max-width:25ch;line-height:1.95}
+.counter{display:inline-flex;align-items:baseline;gap:10px;padding:15px 26px;border-radius:100px;
+  border:1px solid rgba(217,178,106,.4);background:rgba(217,178,106,.06);box-shadow:0 0 30px -14px rgba(217,178,106,.9)}
+.counter b{font-family:var(--messiri);font-size:30px;color:var(--gold2);line-height:1}
+.counter span{font-family:var(--messiri);font-size:13px;color:#a1967f}
+.sign{margin:32px 0 0;font-family:var(--ruqaa);font-size:26px;color:var(--gold2)}
+.sign small{display:block;margin-top:12px;font-family:var(--messiri);font-size:11.5px;letter-spacing:.24em;color:#7d7361}
+
+/* المشغل */
+.player{position:fixed;bottom:16px;right:50%;transform:translateX(50%);z-index:15;display:inline-flex;align-items:center;gap:10px;
+  padding:10px 18px;border-radius:100px;border:1px solid rgba(217,178,106,.42);background:rgba(7,7,15,.86);backdrop-filter:blur(10px);
+  color:var(--gold2);font-family:var(--messiri);font-size:13px;cursor:pointer;box-shadow:0 12px 30px -12px #000}
+.player__bars{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
+.player__bars i{width:2.5px;background:var(--gold2);height:5px;border-radius:2px}
+.player.on .player__bars i{animation:eq .9s ease-in-out infinite}
+.player.on .player__bars i:nth-child(2){animation-delay:.15s}
+.player.on .player__bars i:nth-child(3){animation-delay:.3s}
+.player.on .player__bars i:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+
+<div class="gate" id="gate">
+  <div class="gate__inner">
+    <p class="gate__kicker">الباب مقفول</p>
+    <h1 class="gate__title">بكلمة إنتي بس تعرفيها</h1>
+    <div class="door" aria-hidden="true">
+      <div class="door__frame"><div class="door__glow"></div></div>
+      <div class="door__leaf"><span class="door__hole"></span></div>
+    </div>
+    <form class="field" id="gateForm" autocomplete="off">
+      <input id="gateInput" type="text" inputmode="text" placeholder="اكتبي الكلمة" aria-label="الكلمة السرية">
+      <button type="submit">افتحي</button>
+    </form>
+    <p class="gate__hint" id="gateHint"></p>
+  </div>
+</div>
+
+<main class="wrap" id="page">
+
+  <header class="hero">
+    <p class="hero__to">لشوشو · من عبّوده</p>
+    <h1 class="hero__name">شوشو،</h1>
+    <p class="hero__sorry">آسف</p>
+    <p class="hero__lead">النهاردة زعّلتك. ومش هلف حول الكلام.</p>
+    <p class="hero__orn" aria-hidden="true">✦</p>
+  </header>
+
+  <section class="letter reveal">
+    <h2 class="letter__head">أنا آسف</h2>
+    <div class="letter__rule" aria-hidden="true">✦</div>
+    <p>آسف بجد. مش عشان الكلام يخلص وخلاص، ولا عشان أرجع وأنا مرتاح — عشان إنتي تستاهلي حد يخاف على زعلك وهو لسه صغير، مش يستنى لما يكبّر عشان يجي يعتذر.</p>
+    <p>وأنا المرة دي ما كنتش ده.</p>
+    <p>مش هطلب منك تفهميني، ولا هقعد أشرحلك. اللي محتاج تعرفه حاجة واحدة: إني شايف اللي عملته، وشايف إنه وجعك، ومش مستني منك حاجة مقابل إني أقول <em>آسف</em>.</p>
+  </section>
+
+  <section class="sec reveal">
+    <p class="sec__kicker">حاجات</p>
+    <h2 class="sec__title">مش هقولها</h2>
+    <ul class="cross">
+      <li><span>مقصدش</span></li>
+      <li><span>إنتي فهماني غلط</span></li>
+      <li><span>أنا بس كنت...</span></li>
+    </ul>
+    <p class="cross__after">ولا واحدة من دول. أنا عملت اللي عملته، وأنا آسف عليه.</p>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">وأنا فاكر</p>
+    <h2 class="sec__title">حكايتنا مش من النهاردة</h2>
+    <p class="sec__sub">ده اللي بيخلّي الزعل تقيل عليّا.</p>
+    <ul class="mem">
+      <li class="reveal">
+        <p class="mem__date">١ يوليو ٢٠٢٦</p>
+        <p class="mem__txt">اليوم اللي بقى ليه رقم عندنا. من يومها وأنا عندي تاريخ بحتفل بيه، مش بس بفتكره.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">أول مرة شفتك</p>
+        <p class="mem__txt">دكتور طلّعنا من محاضرة مش بتاعتنا. أنا طلعت منها وأنا كسبان.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">٨ يناير ٢٠٢٦</p>
+        <p class="mem__txt">اللب الذيذ، واللودو، وحلقة الميدتيرم. مستحيل أنساها.</p>
+      </li>
+      <li class="reveal">
+        <p class="mem__date">١٣ سبتمبر ٢٠٢٦</p>
+        <p class="mem__txt">يوم الحفلة. أنا فرحتك فيه، وده كان أحلى حاجة في اليوم كله.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">من أيامنا</p>
+    <h2 class="sec__title">صور صغيرة، حكايات كبيرة</h2>
+    <div class="gal">
+      <figure class="frame frame--tall reveal"><img src="../media/photos/memory-11.jpg" alt="" loading="lazy" width="719" height="1280"></figure>
+      <figure class="frame frame--sq reveal"><img src="../media/photos/memory-13.jpg" alt="" loading="lazy" width="899" height="1482"></figure>
+      <figure class="frame frame--sq reveal"><img src="../media/photos/memory-18.jpg" alt="" loading="lazy" width="752" height="1304"></figure>
+      <figure class="frame frame--wide reveal"><img src="../media/photos/memory-23.jpg" alt="" loading="lazy" width="1500" height="1261"></figure>
+      <figure class="frame frame--sq reveal"><img src="../media/photos/memory-29.jpg" alt="" loading="lazy" width="751" height="1247"></figure>
+      <figure class="frame frame--sq reveal"><img src="../media/photos/memory-36.jpg" alt="" loading="lazy" width="752" height="1334"></figure>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="sec__kicker">وأوعدك</p>
+    <h2 class="sec__title">مش كلام، أربع حاجات</h2>
+    <div class="vows">
+      <div class="vow c1 reveal"><b>هسمعك للآخر</b><small>من غير ما أقطّع كلامك، ومن غير ما أرد قبل ما تخلصي.</small></div>
+      <div class="vow c2 reveal"><b>مش هبرّر</b><small>مش هقول «مقصدش» ولا «إنتي فهماني غلط». غلطت، وأنا عارف.</small></div>
+      <div class="vow c3 reveal"><b>مش هسيب الزعل يبات لوحده</b><small>ولا هسيبك تزعلي من غير ما أعرف.</small></div>
+      <div class="vow c4 reveal"><b>مش هرتاح غير لما أشوف ضحكتك</b><small>مش مستعجل. بس مش هبعد.</small></div>
+    </div>
+  </section>
+
+  <section class="room reveal">
+    <p class="room__no">قاعة ٤</p>
+    <h2 class="room__title">لسه فاضية</h2>
+    <p class="room__p">حجزت لك قاعة في حكايتنا، ومش هحط فيها حاجة غير لما ترجعي.</p>
+    <div class="emptyframe" id="emptyFrame">
+      <div class="emptyframe__inner">
+        <img src="../media/photos/memory-26.jpg" alt="" loading="lazy" width="750" height="1001">
+        <span class="emptyframe__txt">قاعة ٤<br>تحت الإنشاء<br>بإيدك إنتي</span>
+      </div>
+    </div>
+    <button class="accept" id="acceptBtn" type="button">اقبلي الاعتذار</button>
+    <p class="room__after" id="roomAfter"></p>
+  </section>
+
+  <section class="end">
+    <p class="end__big reveal">وأنا عايز أرجع أسمع الشاااااكيت</p>
+    <p class="end__p reveal">مش مستعجل. خدي وقتك. بس متخليش الزعل يبقى هو اللي بينا.</p>
+    <div class="counter reveal"><b id="days">—</b><span>يوم من أول يوليو</span></div>
+    <p class="sign reveal">من عبّوده<small>اللي بيحبك، والنفسه يرضيكي</small></p>
+  </section>
+</main>
+
+<button class="player" id="player" type="button" aria-pressed="false">
+  <span class="player__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span id="plabel">شغّل أغنيتنا</span>
+</button>
+<audio id="audio" src="../media/audio/ehna.mp3" loop preload="none"></audio>
+
+<script>
+(function(){
+  var params=new URLSearchParams(location.search);
+  if(params.has('static')) document.documentElement.classList.add('no-anim');
+
+  /* ---------- الباب ---------- */
+  var gate=document.getElementById('gate'), form=document.getElementById('gateForm'),
+      input=document.getElementById('gateInput'), hint=document.getElementById('gateHint');
+  function norm(s){
+    return (s||'')
+      .replace(/[\u064B-\u065F\u0670\u0640]/g,'')      // تشكيل وتطويل
+      .replace(/[^\u0621-\u064A]/g,'')                  // حروف عربية بس
+      .replace(/(.)\1+/g,'$1')                          // تكرار الحرف يتحول لحرف واحد
+      .replace(/^ال/,'');
+  }
+  var KEYS=['شاكيت','شاكت','شكيت'];
+  var tries=0;
+  function openDoor(){
+    gate.classList.add('open');
+    setTimeout(function(){ gate.classList.add('gone'); document.body.classList.remove('locked'); },520);
+    setTimeout(function(){ gate.style.display='none'; },1500);
+    try{ sessionStorage.setItem('baba','1'); }catch(e){}
+  }
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(KEYS.indexOf(norm(input.value))>-1){ hint.textContent=''; openDoor(); return; }
+    tries++;
+    gate.classList.add('shake');
+    setTimeout(function(){ gate.classList.remove('shake'); },500);
+    hint.className='gate__hint gate__err';
+    hint.textContent = tries===1 ? 'مش دي.' : 'الكلمة اللي بتقوليها لما تتحمسي… وفيها حاجة على وشك تتقطع.';
+    if(tries>=3) hint.textContent='الكلمة اللي بتقوليها لما تتحمسي — الشاااااكيت.';
+    input.select();
+  });
+  var seen=false; try{ seen = sessionStorage.getItem('baba')==='1'; }catch(e){}
+  if(params.has('static') || seen){
+    gate.style.display='none'; document.body.classList.remove('locked');
+  } else { setTimeout(function(){ try{ input.focus(); }catch(e){} },600); }
+
+  /* ---------- ظهور ---------- */
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px -10% 0px',threshold:.06}):null;
+  [].forEach.call(document.querySelectorAll('.reveal'),function(el){ if(io) io.observe(el); else el.classList.add('in'); });
+
+  /* ---------- العدّاد ---------- */
+  var start=Date.UTC(2026,6,1), now=new Date();
+  var today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+  var d=Math.round((today-start)/86400000);
+  document.getElementById('days').textContent=(d>0?d:0).toLocaleString('ar-EG');
+
+  /* ---------- قبول الاعتذار ---------- */
+  var btn=document.getElementById('acceptBtn'), fr=document.getElementById('emptyFrame'),
+      after=document.getElementById('roomAfter');
+  btn.addEventListener('click',function(){
+    if(fr.classList.contains('filled')) return;
+    fr.classList.add('filled');
+    btn.classList.add('done');
+    btn.textContent='تم';
+    after.textContent='خلاص. القاعة بقت فيها حاجة.';
+    for(var i=0;i<9;i++){
+      var h=document.createElement('span');
+      h.className='heart'; h.textContent='♥';
+      h.style.left=(12+Math.random()*76)+'%'; h.style.top=(70+Math.random()*12)+'%';
+      h.style.animationDelay=(Math.random()*.5)+'s';
+      fr.appendChild(h);
+      setTimeout(function(el){ return function(){ el.remove(); }; }(h),2200);
+    }
+  });
+
+  /* ---------- الأغنية ---------- */
+  var a=document.getElementById('audio'), b=document.getElementById('player'), l=document.getElementById('plabel');
+  b.addEventListener('click',function(){
+    if(a.paused){ a.volume=.85; a.play().then(function(){ b.classList.add('on'); b.setAttribute('aria-pressed','true'); l.textContent='سكّت الأغنية'; }).catch(function(){ l.textContent='دوسي تاني'; }); }
+    else { a.pause(); b.classList.remove('on'); b.setAttribute('aria-pressed','false'); l.textContent='شغّل أغنيتنا'; }
+  });
+})();
+</script>
+</body>
+</html>
