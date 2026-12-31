@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وإنتي أجمل جزء في أيامي</title>
+<meta name="description" content="كل سنة وإنتي أجمل جزء في أيامي">
+<meta property="og:type" content="article">
+<meta property="og:title" content="كل سنة وإنتي أجمل جزء في أيامي">
+<meta name="theme-color" content="#1C0509">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 27S4 19.5 4 11.8A6.8 6.8 0 0 1 16 8a6.8 6.8 0 0 1 12 3.8C28 19.5 16 27 16 27z' fill='%23C9A24B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --wine:#1C0509;
+  --wine2:#2E0A12;
+  --wine3:#4A1220;
+  --cream:#F6EEDF;
+  --cream-dim:#E7D9C3;
+  --gold:#C9A24B;
+  --gold-l:#E8CE92;
+  --ink:#2A0C12;
+  --max:640px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;padding:0;
+  background:var(--wine);
+  color:var(--cream);
+  font-family:'Almarai',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-weight:300;
+  line-height:1.95;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(120% 70% at 50% -10%, #5A1725 0%, rgba(90,23,37,0) 60%),
+    radial-gradient(90% 60% at 50% 110%, #3A0D18 0%, rgba(58,13,24,0) 65%),
+    linear-gradient(180deg,#20060C 0%,#160407 100%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative;z-index:1}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+section{position:relative}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:64px 22px 92px;position:relative}
+.frame{position:absolute;inset:14px;border:1px solid rgba(201,162,75,.28);pointer-events:none}
+.frame::before,.frame::after{content:"";position:absolute;width:14px;height:14px;border:1px solid rgba(201,162,75,.65)}
+.frame::before{top:-1px;right:-1px;border-left:0;border-bottom:0}
+.frame::after{bottom:-1px;left:-1px;border-right:0;border-top:0}
+.kicker{font-size:.72rem;letter-spacing:.42em;color:var(--gold);opacity:.85;margin:0 0 26px;font-weight:400}
+h1{
+  font-family:'Aref Ruqaa',serif;font-weight:700;
+  font-size:clamp(2.15rem,10.4vw,3.35rem);line-height:1.62;margin:0;padding:0 .08em .14em;
+  background:linear-gradient(180deg,#FBEFCF 0%,#E7C888 48%,#C79F4E 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 1px 0 rgba(0,0,0,.25);
+}
+.rule{display:flex;align-items:center;gap:12px;width:min(260px,72%);margin:30px auto 34px}
+.rule i{flex:1;height:1px;background:linear-gradient(90deg,rgba(201,162,75,0),rgba(201,162,75,.75),rgba(201,162,75,0))}
+.rule b{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);display:block;box-shadow:0 0 8px rgba(201,162,75,.6)}
+.count-label{font-size:.78rem;letter-spacing:.16em;color:var(--cream-dim);opacity:.8;margin:0 0 6px}
+.count{font-family:'Aref Ruqaa',serif;font-size:clamp(3.2rem,17vw,4.6rem);line-height:1;color:var(--gold-l);display:block;font-variant-numeric:tabular-nums}
+.count-unit{font-size:.85rem;color:var(--cream-dim);letter-spacing:.12em;margin-top:2px}
+.tick{font-size:.78rem;color:rgba(231,217,195,.55);letter-spacing:.06em;margin-top:16px;font-variant-numeric:tabular-nums}
+.since{font-size:.72rem;color:rgba(231,217,195,.4);margin-top:26px;letter-spacing:.08em}
+.cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:22px;height:22px;opacity:.5}
+.cue::before{content:"";position:absolute;inset:0;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);transform:rotate(45deg) scale(.55);animation:cue 2.6s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.25;transform:rotate(45deg) scale(.5) translate(2px,2px)}50%{opacity:.9;transform:rotate(45deg) scale(.6) translate(4px,4px)}}
+
+/* letter */
+.letter{padding:10px 0 30px}
+.card{
+  background:linear-gradient(180deg,#FBF4E7 0%,#F2E7D4 100%);
+  color:var(--ink);
+  border:1px solid rgba(201,162,75,.55);
+  border-radius:3px;
+  padding:38px 26px 34px;
+  position:relative;
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.75), inset 0 0 0 1px rgba(255,255,255,.5);
+}
+.card::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,162,75,.28);pointer-events:none;border-radius:2px}
+.card p{text-align:right;margin:0 0 1.05em;font-size:1.02rem;line-height:2.12;font-weight:300}
+.card p:last-child{margin-bottom:0}
+.salut{font-family:'Aref Ruqaa',serif;font-size:1.5rem;color:#7A1B2A;margin:0 0 18px!important;line-height:1.4}
+.sign{font-family:'Aref Ruqaa',serif;font-size:1.25rem;color:#7A1B2A;margin-top:22px!important;text-align:left}
+
+/* moments */
+.moments{padding:38px 0 10px}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 18px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.shot{flex:0 0 auto;scroll-snap-align:center;background:linear-gradient(180deg,#FBF4E7,#F0E3CE);padding:8px 8px 26px;border:1px solid rgba(201,162,75,.45);box-shadow:0 16px 30px -18px rgba(0,0,0,.85)}
+.shot img{display:block;width:190px;height:236px;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+.shot:nth-child(odd){transform:rotate(-1.2deg)}
+.shot:nth-child(even){transform:rotate(1.4deg)}
+
+/* stream */
+.stream-sec{padding:56px 0 40px}
+.eyebrow{font-family:'Aref Ruqaa',serif;font-size:clamp(1.15rem,5.2vw,1.5rem);color:var(--gold-l);text-align:center;margin:0 0 8px;line-height:1.7}
+.eyebrow-sub{text-align:center;font-size:.72rem;letter-spacing:.3em;color:rgba(201,162,75,.6);margin:0 0 34px}
+#stream{font-size:1.16rem;line-height:2.35;color:var(--cream);margin:0;text-align:right;font-weight:300}
+#stream .w{opacity:.07;transition:opacity .7s ease,color .7s ease;color:#F6EEDF}
+#stream .w.on{opacity:1;color:#FBF3E4}
+.stream-end{display:flex;justify-content:center;margin:34px 0 0}
+.stream-end b{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 10px rgba(201,162,75,.8)}
+
+/* closing */
+.closing{padding:40px 0 120px;text-align:center}
+.closing .big{font-family:'Aref Ruqaa',serif;font-size:clamp(1.5rem,6.4vw,2rem);line-height:1.85;color:var(--gold-l);margin:0 0 12px}
+.closing p{font-size:1rem;color:var(--cream-dim);margin:0 0 6px;line-height:2}
+.closing p.love{font-family:'Aref Ruqaa',serif;font-size:clamp(1.9rem,8.4vw,2.5rem);line-height:1.6;color:#E8CE92;margin:30px 0 0;letter-spacing:.02em}
+.love span{color:#B23A48;filter:drop-shadow(0 0 10px rgba(178,58,72,.55))}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* audio */
+.player{position:fixed;z-index:20;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:11px 20px 11px 16px;border-radius:999px;background:rgba(28,5,9,.82);border:1px solid rgba(201,162,75,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--gold-l);font-family:'Almarai',sans-serif;font-size:.86rem;letter-spacing:.04em;box-shadow:0 12px 30px -12px rgba(0,0,0,.9);cursor:pointer;transition:border-color .3s,background .3s;user-select:none}
+.player:active{transform:translateX(-50%) scale(.97)}
+.player.playing{border-color:rgba(232,206,146,.9);background:rgba(74,18,32,.9)}
+.eq{display:flex;align-items:flex-end;gap:2.5px;height:14px;width:16px}
+.eq i{width:2.5px;background:var(--gold);height:4px;border-radius:2px;transition:height .2s}
+.player.playing .eq i{animation:eq .9s ease-in-out infinite}
+.player.playing .eq i:nth-child(2){animation-delay:.18s}
+.player.playing .eq i:nth-child(3){animation-delay:.36s}
+.player.playing .eq i:nth-child(4){animation-delay:.54s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  #stream .w{opacity:1!important;color:#FBF3E4!important;transition:none!important}
+  .cue::before{animation:none}
+  html{scroll-behavior:auto}
+}
+
+.top{padding:58px 22px 26px;text-align:center}
+.top h1{font-size:clamp(1.6rem,7.4vw,2.3rem)}
+.back{display:block;text-align:center;margin:0 auto 46px;color:rgba(201,162,75,.75);text-decoration:none;font-size:.82rem;letter-spacing:.14em;width:max-content;padding:9px 22px;border:1px solid rgba(201,162,75,.35);border-radius:999px}
+.back:active{background:rgba(201,162,75,.08)}
+</style>
+</head>
+<body>
+<main>
+<section class="top">
+  <p class="kicker rv">١ يناير ٢٠٢٧</p>
+  <h1 class="rv">كل سنة وإنتي أجمل جزء في أيامي</h1>
+  <div class="rule rv"><i></i><b></b><i></i></div>
+</section>
+<section class="letter" style="padding-top:0">
+  <div class="wrap">
+<div class="card rv">
+      <p class="salut">شوشو،</p>
+      <p>فاضل دقيقة والسنة تخلص، وقعدت أفكر أقولك إيه، وكل ما أبدأ أكتب ألاقي نفسي عايز أقول أكتر.</p>
+      <p>السنة دي كان فيها كل حاجة. أيام حلوة وأيام صعبة، وضحك وخروجات وكلام بالساعات. وكان فيها كمان زعل وسوء فهم ولحظات مش فاهمين بعض فيها. بس وسط كل ده فيه حاجة واحدة عارفها: إنك بقيتي مهمة في حياتي بشكل مش عارف أوصفه.</p>
+      <p>بحب تفاصيلنا. بحب كلامنا اللي ملوش موضوع، والهزار اللي بيطول، والمواقف الصغيرة اللي ساعتها بنعديها عادي وبعدين نفتكرها ونضحك. بحب إن يبقى عندي حد أحكيله يومي وأسمع يومه، وحد أستنى أكلمه حتى لو معنديش حاجة أقولها.</p>
+      <p>وفاكرة مشاويرنا؟ الخروجات اللي بننزل من غير ما نكون محتاجين نعمل حاجة؟ دي أكتر حاجة نفسي تفضل بينا. إننا نبقى مبسوطين بوجود بعض في الأيام العادية جداً.</p>
+      <p>أنا مش شايف إن علاقتنا لازم تبقى كلها أيام مثالية، ولا إننا عمرنا ما نختلف. إحنا بشر وطبيعي نفهم بعض غلط. اللي يهمني إننا نتعلم من كل موقف، ونسمع بعض، وما نخليش الزعل ينسينا إحنا بنحب بعض ليه.</p>
+      <p>نفسي أبقى شخص ترتاحي معاه، تتكلمي معاه من غير خوف، وتزعلي منه من غير ما تحسي إنك لو اتكلمتي هتخسريه. وأنا عايز نفس الحاجة معاكي.</p>
+      <p>مش هقولك السنة دي كانت أحلى سنة عشان إحنا فيها. هقولك إن وجودك خلّى فيها حاجات كتير تستاهل تتفتكر.</p>
+      <p>شكراً على كل مرة ضحكتيني، وكل مرة سمعتيلي، وكل مرة اهتميتي بتفصيلة صغيرة تخصني. وشكراً حتى على التفاصيل اللي إنتي نفسك مش واخدة بالك إنها بتفرق معايا.</p>
+      <p class="sign">بحبك يا شوشو.</p>
+    </div>
+  </div>
+</section>
+<section class="stream-sec">
+  <div class="wrap">
+    <h2 class="eyebrow rv">وبعدين قولت أقولك حاجة كمان</h2>
+    <p class="eyebrow-sub rv">···</p>
+<p id="stream">الجمال والرقي والنقاء والحنان القمر والشمس وكوكب الزهرة وعطارد ملكة جمال الشرقية الساحرة الطيبة العيون اللي بتحكي قبل ما تنطق الضحكة اللي بتقلب اليوم على آخره الوجه اللي الصبح بيتكسف منه الحلاوة والرقة والطيبة والذوق اللي لو شافتها الوردة تنسى تتفتح اللي بتمشي فالشارع فيقف الزمن اللي صوتها بيرجع الروح للجسم اللي ضحكتها بتفتح شبابيك القلب اللي قعدتها بتطمن اللي جانبها اللي كلامها بيرتب الدنيا اللي سكوتها أحلى من كلام الناس اللي طلتها عيد والجمعة معاها عيدين اللي لو غابت الشمس تستأذن تستنى اللي الحلاوة اتولدت يوم ما اتولدت اللي الجمال بياخد منها دروس اللي الرقة عندها مش حاجة بتتعلم اللي القلب عندها بيته اللي الطيبة فيها مش مجاملة اللي الأصل باين في كل حاجة بتعملها اللي الذوق عندها طبيعة مش تكلف اللي الاحترام بيسبق كلامها اللي الكلمة عندها ميزان اللي الوعد عندها دين اللي الناس بتتكلم عنها بالخير من غير ما تعرفها اللي سيرتها بتوصل قبلها اللي اسمها بيتقال بالحنية اللي حضنها بيوقف العالم اللي عنيها فيها بحر ومش أي بحر اللي نظرتها بتعدي الأسوار اللي ابتسامتها بترجع اللي زعلان اللي ضحكتها بتصالح اللي متخانق اللي هدوئها بيرتب الفوضى اللي طاقتها بتعدي أي حد جانبها اللي دمها خفيف على القلب اللي هزارها ما بيتقلش اللي جدها ما بيتوهش اللي عقلها بيسبق سنها اللي شاطرة في اللي بتعمله اللي بتخلص اللي في إيدها اللي بتتعلم بسرعة اللي بتفهم من نص كلمة اللي بتحس قبل ما تتقال اللي بتسند من غير ما تطلب اللي بتقف مع اللي بيحبها اللي ما بتتخلى عن حد اللي قلبها كبير على قد الدنيا اللي كل الناس بتحبها اللي الجمال عندها مش بس في الشكل اللي الجمال عندها في التصرف اللي الجمال عندها في الكلام اللي الجمال عندها في السكوت اللي الجمال عندها في العشرة اللي الجمال عندها في الأصل اللي الجمال عندها في التربية اللي الجمال عندها في القلب اللي الجمال عندها في العقل اللي الجمال عندها في كل حاجة اللي لو اتكلمت الناس تسكت تسمع اللي لو سكتت الناس تسأل مالها اللي لو ضحكت الدنيا تضحك معاها اللي لو زعلت القلوب تزعل اللي لو وعدت الناس تطمن اللي لو حبت تحب بجد اللي لو صاحبت تصاحب بجد اللي لو ساعدت تساعد من غير منة اللي لو سامحت تسامح من قلبها اللي لو افتقدتها تفتقدك هي كمان اللي زيها زي الماية للعطشان اللي زيها زي الشمس في الشتا اللي زيها زي الهوا في الحر اللي زيها زي البيت بعد مشوار طويل اللي زيها زي أول رشة مطر اللي زيها زي راحة البال اللي زيها زي الأمان اللي زيها زي الحلم اللي اتحقق اللي زيها زي الدعوة المستجابة اللي زيها مفيش اللي الفنانة بالغة الجمال اللي الحسن اتدلع عليها اللي القمر استلف منها اللي النجوم اتكسفت جانبها اللي الزهرة غارت منها اللي الجمال قالها أنا بتاعك اللي الحلاوة ساكنة فيها اللي الرقة بيتها اللي الطيبة عنوانها اللي الأصل جواز سفرها اللي قلبي اختارها من غير ما يسألني اللي عقلي وافق على اختيار قلبي اللي عنيها شافت وأنا اتأكدت اللي روحي ارتاحت من أول مرة اللي حياتي اتغيرت بعدها اللي أيامي بقى ليها طعم اللي وجودها نعمة اللي غيابها صعب اللي رجوعها فرحة اللي بحبها ومش عارف أقول غير إنها هي</p>
+    <div class="stream-end rv"><b></b></div>
+  </div>
+</section>
+<section class="closing" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="rule rv"><i></i><b></b><i></i></div>
+    <p class="big rv">كل سنة وإنتي بخير يا شوشو.</p>
+    <p class="rv">وربنا يحققلك كل حاجة نفسك فيها.</p>
+    <p class="love rv">بحبك <span>❤</span></p>
+  </div>
+</section>
+<a class="back" href="./">رجوع</a>
+</main>
+<script>
+(function(){
+  "use strict";
+  var p = document.getElementById("stream");
+  var words = p.textContent.trim().split(/\s+/);
+  var html = [];
+  for (var i=0;i<words.length;i++){ html.push('<span class="w">'+words[i]+'</span>'); }
+  p.innerHTML = html.join(" ");
+  var spans = p.querySelectorAll(".w");
+  var shown = 0;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function paint(){
+    if (reduce){ return; }
+    var vh = window.innerHeight || 640;
+    var r = p.getBoundingClientRect();
+    var top = vh * 0.88;
+    var bottom = vh * 0.46 - r.height;
+    var span = top - bottom;
+    var prog = span > 0 ? (top - r.top) / span : 1;
+    prog = Math.max(0, Math.min(1, prog));
+    var target = Math.round(prog * spans.length);
+    if (target === shown){ return; }
+    if (target > shown){ for (var i=shown;i<target;i++){ spans[i].classList.add("on"); } }
+    else { for (var j=shown-1;j>=target;j--){ spans[j].classList.remove("on"); } }
+    shown = target;
+  }
+  var rvs = Array.prototype.slice.call(document.querySelectorAll(".rv"));
+  rvs.forEach(function(el, i){ el.style.transitionDelay = Math.min(i*55, 400) + "ms"; });
+  function reveal(){
+    var vh = window.innerHeight || 640;
+    for (var i=0;i<rvs.length;i++){
+      var el = rvs[i];
+      if (el.classList.contains("in")) continue;
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.94 && r.bottom > -40){ el.classList.add("in"); }
+    }
+  }
+  reveal();
+  window.addEventListener("load", reveal);
+  setTimeout(reveal, 900);
+  var ticking = false;
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){ paint(); reveal(); ticking = false; });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  paint();
+})();
+</script>
+</body>
+</html>
